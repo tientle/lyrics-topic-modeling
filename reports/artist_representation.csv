@@ -1,0 +1,939 @@
+genre,artist,songs
+hip-hop,Eminem,37
+country,Elvis Presley,17
+country,George Strait,14
+r&b,Aretha Franklin,11
+hip-hop,Black Eyed Peas,10
+country,Garth Brooks,10
+r&b,Stevie Wonder,10
+hip-hop,JAY-Z,9
+country,Taylor Swift,9
+country,Anne Murray,8
+r&b,Alicia Keys,8
+country,George Jones,8
+country,Shania Twain,8
+pop,Pet Shop Boys,8
+hip-hop,Insane Clown Posse,8
+r&b,R. Kelly,8
+hip-hop,Dr. Dre,7
+r&b,Janet Jackson,7
+hip-hop,Will Smith,7
+r&b,Whitney Houston,7
+r&b,Usher,7
+country,Alabama,7
+r&b,Sade,7
+hip-hop,50 Cent,6
+hip-hop,Flo Rida,6
+country,Alan Jackson,6
+country,Patsy Cline,6
+rock,Van Halen,6
+country,Willie Nelson,6
+r&b,Diana Ross,6
+r&b,Otis Redding,6
+hip-hop,Cypress Hill,6
+country,Vince Gill,5
+hip-hop,Coolio,5
+hip-hop,Beastie Boys,5
+hip-hop,Snoop Dogg,5
+country,Don Williams,5
+country,Johnny Cash,5
+hip-hop,Limp Bizkit,5
+r&b,Chaka Khan,5
+hip-hop,The Notorious B.I.G.,5
+hip-hop,Twiztid,5
+rock,Muse,5
+rock,In Flames,5
+r&b,Prince,5
+rock,Oasis,4
+country,Johnny Horton,4
+pop,Depeche Mode,4
+hip-hop,Akon,4
+country,Keith Urban,4
+hip-hop,Bloodhound Gang,4
+country,Tracy Byrd,4
+country,Tim McGraw,4
+r&b,The Supremes,4
+r&b,The Jackson 5,4
+country,Sheryl Crow,4
+r&b,Tavares,4
+rock,Queen,4
+hip-hop,Blaze Ya Dead Homie,4
+rock,Kiss,4
+r&b,Brandy,4
+country,Conway Twitty,4
+country,Brenda Lee,4
+r&b,Barry White,4
+rock,Megadeth,4
+hip-hop,Lil Wayne,4
+hip-hop,Linkin Park,4
+hip-hop,Kanye West,4
+pop,Take That,4
+hip-hop,Ja Rule,4
+hip-hop,DC Talk,4
+country,Rascal Flatts,4
+country,Hank Williams,4
+rock,Electric Light Orchestra,4
+rock,Dream Theater,4
+hip-hop,Missy Elliott,4
+hip-hop,Kurtis Blow,3
+hip-hop,Bone Thugs-N-Harmony,3
+country,Sawyer Brown,3
+rock,Iron Maiden,3
+r&b,The Isley Brothers,3
+r&b,The Temptations,3
+rock,King Crimson,3
+hip-hop,Ne-Yo,3
+rock,Led Zeppelin,3
+hip-hop,Plan B,3
+r&b,Vanessa Williams,3
+r&b,Toni Braxton,3
+rock,Iced Earth,3
+hip-hop,C-Block,3
+hip-hop,Gorillaz,3
+rock,Marilyn Manson,3
+hip-hop,Fort Minor,3
+rock,Garbage,3
+hip-hop,Afroman,3
+rock,Millencolin,3
+rock,Misfits,3
+hip-hop,DMX,3
+rock,Black Sabbath,3
+rock,Bruce Springsteen,3
+rock,Dimmu Borgir,3
+rock,Radiohead,3
+rock,blink-182,3
+country,Jim Reeves,3
+country,Carrie Underwood,3
+r&b,Brian McKnight,3
+rock,Sonata Arctica,3
+country,Kenny Chesney,3
+country,Keith Whitley,3
+rock,The Script,3
+r&b,Destiny's Child,3
+r&b,Lionel Richie,3
+pop,Status Quo,3
+r&b,Dru Hill,3
+country,Dolly Parton,3
+r&b,Fats Domino,3
+country,John Denver,3
+country,Eagles,3
+country,John Anderson,3
+r&b,George Benson,3
+country,Jimmy Buffett,3
+pop,Simply Red,3
+country,Emmylou Harris,3
+r&b,James Brown,3
+country,LeAnn Rimes,3
+r&b,Mary J. Blige,3
+pop,Madonna,3
+country,Lorrie Morgan,3
+rock,Rainbow,3
+pop,Lady Gaga,3
+country,Billy Ray Cyrus,3
+country,Miranda Lambert,3
+rock,Scorpions,3
+rock,U2,3
+country,Buddy Holly,3
+country,Brad Paisley,3
+pop,Roxette,3
+r&b,Az Yet,2
+rock,Hatebreed,2
+hip-hop,Warren G,2
+rock,Incubus,2
+pop,Yes,2
+r&b,Isaac Hayes,2
+hip-hop,Twista,2
+hip-hop,Mystikal,2
+r&b,Groove Theory,2
+rock,Immortal,2
+hip-hop,N-Dubz,2
+hip-hop,Naughty By Nature,2
+r&b,Amy Winehouse,2
+r&b,Blackstreet,2
+hip-hop,Nelly,2
+r&b,Etta James,2
+hip-hop,Sister Act 2 Cast,2
+pop,They Might Be Giants,2
+r&b,Boyz II Men,2
+r&b,Anita Baker,2
+hip-hop,OutKast,2
+pop,The Kelly Family,2
+hip-hop,Shaggy,2
+pop,The Beatles,2
+r&b,Jamiroquai,2
+rock,Genesis,2
+hip-hop,Non Phixion,2
+hip-hop,Rage Against the Machine,2
+hip-hop,Salt-N-Pepa,2
+pop,Toto,2
+pop,Katy Perry,2
+pop,Roy Orbison,2
+hip-hop,Wyclef Jean,2
+pop,Ed Sheeran,2
+pop,One Direction,2
+rock,Aerosmith,2
+pop,Evanescence,2
+r&b,Mary Wells,2
+r&b,Monica,2
+r&b,Patti LaBelle,2
+pop,Frank Sinatra,2
+r&b,Tracy Chapman,2
+r&b,Percy Sledge,2
+pop,George Gershwin,2
+pop,Mariah Carey,2
+pop,Guy Mitchell,2
+pop,Louis Armstrong,2
+r&b,Raydio,2
+r&b,Rose Royce,2
+r&b,The Four Tops,2
+r&b,The Drifters,2
+r&b,SWV,2
+pop,Kylie Minogue,2
+pop,King Diamond,2
+rock,Alanis Morissette,2
+pop,Our Lady Peace,2
+rock,Bad Religion,2
+pop,Bon Jovi,2
+pop,Rod Stewart,2
+rock,Entombed,2
+rock,Elvis Presley,2
+rock,Elton John,2
+r&b,Kelis,2
+pop,Katie Melua,2
+pop,Robbie Williams,2
+pop,Rise Against,2
+rock,Deicide,2
+r&b,Keyshia Cole,2
+rock,Bee Gees,2
+pop,Boyzone,2
+rock,Cradle of Filth,2
+r&b,Kool & the Gang,2
+rock,Cannibal Corpse,2
+rock,Bryan Adams,2
+pop,Pink Floyd,2
+r&b,Luther Vandross,2
+r&b,Marvin Gaye,2
+pop,Danko Jones,2
+r&b,TLC,2
+r&b,Aaliyah,2
+country,Waylon Jennings,2
+rock,System of a Down,2
+country,Chris LeDoux,2
+hip-hop,Arrested Development,2
+rock,Metallica,2
+rock,Porcupine Tree,2
+rock,They Might Be Giants,2
+hip-hop,Down Low,2
+rock,Symphony X,2
+country,Lefty Frizzell,2
+rock,Placebo,2
+country,Crystal Gayle,2
+country,Toby Keith,2
+rock,Nirvana,2
+hip-hop,D12,2
+rock,Pantera,2
+rock,Pain of Salvation,2
+hip-hop,Black Rob,2
+rock,Pink Floyd,2
+hip-hop,Chingy,2
+rock,Neil Diamond,2
+country,Steve Earle,2
+country,Lady A,2
+rock,Slipknot,2
+country,Dwight Yoakam,2
+country,Sugarland,2
+rock,Soulfly,2
+rock,The Beatles,2
+country,Kacey Musgraves,2
+rock,Nightwish,2
+hip-hop,Gym Class Heroes,2
+hip-hop,Faithless,2
+hip-hop,Ice Cube,2
+rock,Korn,2
+hip-hop,Ludacris,2
+rock,Sentenced,2
+country,Randy Travis,2
+hip-hop,LMFAO,2
+country,Tracy Lawrence,2
+hip-hop,LL Cool J,2
+country,Bill Monroe,2
+hip-hop,MKTO,2
+country,Trisha Yearwood,2
+country,Martina McBride,2
+rock,Manowar,2
+country,Johnny Lee,2
+country,Jo Dee Messina,2
+rock,Strung Out,2
+rock,Red Hot Chili Peppers,2
+country,Lonestar,2
+hip-hop,Iggy Azalea,2
+country,Chad Brock,2
+rock,Relient K,2
+hip-hop,2Pac,2
+country,Travis Tritt,2
+rock,Rage Against the Machine,2
+r&b,Love Unlimited,1
+rock,Soundgarden,1
+rock,Starsailor,1
+r&b,Louis Prima,1
+r&b,Kelly Rowland,1
+rock,Stevie Nicks,1
+rock,Steve Vai,1
+r&b,Kirk Franklin,1
+r&b,Little Richard,1
+r&b,Laid Back,1
+r&b,Lisa Stansfield,1
+rock,Stereophonics,1
+r&b,Levert,1
+r&b,Madness,1
+r&b,Lianne La Havas,1
+r&b,Madeleine Peyroux,1
+rock,King Diamond,1
+r&b,Mantronix,1
+r&b,Olly Murs,1
+r&b,Roberta Flack,1
+rock,Rush,1
+r&b,Ray Parker Jr.,1
+r&b,Ray Charles,1
+r&b,R.B. Greaves,1
+rock,Sevendust,1
+rock,Shadows Fall,1
+r&b,Quincy Jones,1
+rock,Sheppard,1
+r&b,Pixie Lott,1
+rock,SikTh,1
+r&b,Patti Austin,1
+r&b,Patrice Rushen,1
+rock,Skid Row,1
+r&b,Oliver Cheatham,1
+r&b,Mark Morrison,1
+r&b,New Kids on the Block,1
+r&b,Natalie Cole,1
+r&b,Monifah,1
+r&b,Mis-Teeq,1
+r&b,Midnight Star,1
+r&b,Michael Jackson,1
+r&b,Mi Casa,1
+rock,Sting,1
+r&b,Mayer Hawthorne,1
+r&b,Maxi Priest,1
+r&b,Mass Production,1
+rock,Slayer,1
+rock,Social Distortion,1
+r&b,Mark Ronson,1
+r&b,Maze featuring Frankie Beverly,1
+r&b,James Ingram,1
+r&b,Katie Melua,1
+r&b,Billy Paul,1
+r&b,Blu Cantrell,1
+r&b,Bobby Brown,1
+r&b,Bobby McFerrin,1
+r&b,Bobby Thurston,1
+r&b,Boney M.,1
+rock,The Verve,1
+rock,The Tremeloes,1
+r&b,Bruno Mars,1
+rock,The Specials,1
+r&b,CeeLo Green,1
+r&b,Chairmen of the Board,1
+r&b,Change,1
+r&b,Childish Gambino,1
+r&b,Chris Brown,1
+rock,The Moody Blues,1
+r&b,Bloodstone,1
+rock,Tool,1
+r&b,Color Me Badd,1
+r&b,Billie Myers,1
+r&b,Al Jarreau,1
+r&b,Al Wilson,1
+rock,ZZ Top,1
+rock,Within Temptation,1
+r&b,All-4-One,1
+r&b,Aloe Blacc,1
+rock,Velvet Revolver,1
+rock,UNKLE,1
+r&b,Ariana Grande,1
+r&b,Arthur Conley,1
+r&b,Atlantic Starr,1
+rock,Type O Negative,1
+rock,Train,1
+r&b,Beyonc,1
+r&b,Bill Withers,1
+r&b,Clarence Carter,1
+r&b,Commodores,1
+r&b,Joss Stone,1
+r&b,Heatwave,1
+r&b,Imagination,1
+r&b,Isley Jasper Isley,1
+r&b,Jagged Edge,1
+rock,Switchfoot,1
+rock,Rise Against,1
+rock,Supergrass,1
+rock,Sum 41,1
+r&b,Jennifer Lopez,1
+r&b,Joe Simon,1
+rock,Suicidal Tendencies,1
+r&b,John Lee Hooker,1
+r&b,John Legend,1
+r&b,"Johnny ""Guitar"" Watson",1
+rock,Suffocation,1
+rock,Suede,1
+r&b,Hezekiah Walker,1
+rock,T. Rex,1
+rock,The Mindbenders,1
+rock,Taking Back Sunday,1
+r&b,Cover Drive,1
+r&b,Craig David,1
+r&b,Curtis Mayfield,1
+r&b,Debelah Morgan,1
+r&b,Dennis Lloyd,1
+rock,The Everly Brothers,1
+rock,The Doors,1
+r&b,Dionne Warwick,1
+r&b,Donell Jones,1
+r&b,Drake,1
+rock,Tesla,1
+r&b,Dusty Springfield,1
+r&b,"Earth, Wind & Fire",1
+rock,Talking Heads,1
+r&b,Freddie Jackson,1
+rock,Running Wild,1
+r&b,Stephanie Mills,1
+rock,Rhapsody of Fire,1
+rock,Fake,1
+rock,Dido,1
+rock,Nickelback,1
+rock,Dire Straits,1
+rock,Dissection,1
+rock,Disturbed,1
+rock,Dr. John,1
+rock,DragonForce,1
+rock,New Found Glory,1
+rock,NOFX,1
+rock,My Dying Bride,1
+r&b,Akon,1
+rock,Eurythmics,1
+rock,Evanescence,1
+rock,Everclear,1
+rock,My Chemical Romance,1
+rock,Derek and the Dominos,1
+rock,Deftones,1
+rock,Death,1
+rock,Nile,1
+rock,Candlemass,1
+rock,Chicago,1
+rock,Chubby Checker,1
+rock,Coal Chamber,1
+rock,Collective Soul,1
+rock,Counting Crows,1
+rock,Creedence Clearwater Revival,1
+rock,David Bowie,1
+rock,Crowded House,1
+rock,DC Talk,1
+rock,Danko Jones,1
+rock,Dark Tranquillity,1
+rock,Darkthrone,1
+rock,Dave Matthews Band,1
+rock,MxPx,1
+rock,Falconer,1
+r&b,Sam Cooke,1
+rock,Moonspell,1
+rock,Mad Caddies,1
+rock,Iggy Pop,1
+rock,Little River Band,1
+rock,Light Reflections,1
+rock,Lifehouse,1
+rock,Less Than Jake,1
+rock,Lenny Kravitz,1
+rock,Kyuss,1
+rock,Kreator,1
+rock,Janis Ian,1
+rock,Janis Joplin,1
+rock,Jet,1
+rock,Jethro Tull,1
+rock,John Lennon,1
+rock,John Sebastian,1
+rock,INXS,1
+rock,Helloween,1
+rock,Marillion,1
+rock,Funeral for a Friend,1
+rock,Modest Mouse,1
+rock,Fates Warning,1
+rock,Filter,1
+rock,Flogging Molly,1
+rock,Franz Ferdinand,1
+rock,Frenzal Rhomb,1
+rock,Gamma Ray,1
+rock,HammerFall,1
+rock,Mazzy Star,1
+rock,Marvin Gaye,1
+rock,Glenn Frey,1
+rock,Goanna,1
+rock,Good Charlotte,1
+rock,Green Day,1
+rock,Bullet for My Valentine,1
+rock,Olivia Newton-John,1
+rock,Operation Ivy,1
+rock,Breathe Carolina,1
+r&b,The Blues Brothers,1
+r&b,The Emotions,1
+r&b,The Floaters,1
+rock,Poison,1
+r&b,The Friends of Distinction,1
+r&b,The Hues Corporation,1
+rock,Pixies,1
+r&b,The Jacksons,1
+r&b,The Marvelettes,1
+r&b,The Moments,1
+r&b,The Persuaders,1
+r&b,The Pointer Sisters,1
+r&b,The Real Thing,1
+r&b,The Spinners,1
+r&b,The Sylvers,1
+r&b,The Animals,1
+rock,Portishead,1
+rock,Primus,1
+r&b,Sheryl Crow,1
+r&b,Sam Smith,1
+r&b,Sean Kingston,1
+rock,Ramones,1
+r&b,Shaggy,1
+r&b,Shakira,1
+r&b,Shanice,1
+r&b,Shontelle,1
+r&b,Surface,1
+r&b,Simply Red,1
+r&b,Sister Sledge,1
+r&b,Sly and the Family Stone,1
+r&b,Soul II Soul,1
+rock,Kelly Rowland,1
+rock,Queens of the Stone Age,1
+rock,Pearl Jam,1
+r&b,The Three Degrees,1
+r&b,The Weeknd,1
+rock,Otep,1
+rock,Annihilator,1
+rock,Antiskeptic,1
+rock,Arctic Monkeys,1
+rock,At the Gates,1
+rock,Audioslave,1
+rock,Biffy Clyro,1
+rock,Black Oak Arkansas,1
+rock,American Football,1
+rock,Opeth,1
+rock,Blackfoot,1
+rock,Blondie,1
+rock,Blur,1
+rock,Bob Dylan,1
+rock,Bob Seger,1
+rock,Angra,1
+rock,America,1
+r&b,The Whispers,1
+r&b,Village People,1
+r&b,Timmy Thomas,1
+rock,Pavement,1
+rock,Paul Simon,1
+rock,Passenger,1
+rock,Paradise Lost,1
+rock,Papa Roach,1
+r&b,Wham!,1
+rock,Ambrosia,1
+r&b,Wilbert Harrison,1
+r&b,Wilson Pickett,1
+rock,10 Years,1
+rock,A Perfect Circle,1
+rock,Accept,1
+rock,Alkaline Trio,1
+rock,Eric Clapton,1
+country,Aaron Pritchett,1
+r&b,Adele,1
+hip-hop,Tag Team,1
+hip-hop,Mike Posner,1
+hip-hop,Moby,1
+hip-hop,OMC,1
+hip-hop,Outlandish,1
+hip-hop,Paula Abdul,1
+hip-hop,Perry Como,1
+hip-hop,Pitbull,1
+hip-hop,Post Malone,1
+hip-hop,Q-Tip,1
+hip-hop,Quarashi,1
+hip-hop,Red Hot Chili Peppers,1
+hip-hop,Reel 2 Real,1
+hip-hop,Richard Hawley,1
+hip-hop,Rise Against,1
+hip-hop,Robbie Williams,1
+hip-hop,Sam and the Womp,1
+hip-hop,Sean Kingston,1
+hip-hop,Sir Mix-a-Lot,1
+hip-hop,Skee-Lo,1
+hip-hop,Sublime,1
+hip-hop,TLC,1
+hip-hop,Melanie C,1
+hip-hop,Mel Brooks,1
+hip-hop,Mayer Hawthorne,1
+hip-hop,Lauryn Hill,1
+hip-hop,Fantasia,1
+hip-hop,Fat Larry's Band,1
+hip-hop,Freak Nasty,1
+hip-hop,Fury In The Slaughterhouse,1
+hip-hop,Infinite Mass,1
+hip-hop,J-five,1
+hip-hop,Jay Sean,1
+hip-hop,K7,1
+hip-hop,Kid Rock,1
+hip-hop,Lemar,1
+hip-hop,Mattafix,1
+hip-hop,Lucie Silvas,1
+hip-hop,Lupe Fiasco,1
+hip-hop,MC Hammer,1
+hip-hop,MC Lyte,1
+hip-hop,Macklemore & Ryan Lewis,1
+hip-hop,Madcon,1
+hip-hop,Manu Chao,1
+hip-hop,Master P,1
+hip-hop,Matt Cardle,1
+hip-hop,TQ,1
+hip-hop,Thousand Foot Krutch,1
+hip-hop,Elen Levon,1
+hip-hop,Timbaland,1
+pop,Bette Midler,1
+pop,Billy Ray Cyrus,1
+pop,Birds of Tokyo,1
+pop,Bob Marley Vs. Funkstar De Luxe,1
+pop,Bowling for Soup,1
+pop,Boy George,1
+pop,Britney Spears,1
+pop,Bryan Ferry,1
+pop,Burt Bacharach,1
+pop,Calum Scott,1
+pop,Cameo,1
+pop,Carly Simon,1
+pop,Caro Emerald,1
+pop,Carole King,1
+pop,CeeLo Green,1
+pop,Chris Isaak,1
+pop,Chris Rea,1
+pop,Chris Tomlin,1
+pop,Clean Bandit,1
+pop,Cliff Richard,1
+pop,Collin Raye,1
+pop,Barathrum,1
+pop,Badlands,1
+pop,Backstreet Boys,1
+pop,Absolom,1
+hip-hop,Vanilla Ice,1
+hip-hop,War,1
+hip-hop,Xzibit,1
+hip-hop,Ziggy Marley,1
+hip-hop,dredg,1
+hip-hop,twenty one pilots,1
+pop,12 Stones,1
+pop,2 Brothers On The 4th Floor,1
+pop,A Flock of Seagulls,1
+pop,Adam Wade,1
+pop,Az Yet,1
+pop,Air Supply,1
+pop,Alma Cogan,1
+pop,Alvin Stardust,1
+pop,Amanda Marshall,1
+pop,Annie Lennox,1
+pop,Ariana Grande,1
+pop,Asia,1
+pop,Atomic Kitten,1
+pop,Avicii,1
+hip-hop,Etta James,1
+hip-hop,Dru Hill,1
+pop,Connie Francis,1
+country,Marty Robbins,1
+country,Elmore James,1
+country,Florida Georgia Line,1
+country,Gary Allan,1
+country,George Hamilton IV,1
+country,Glen Campbell,1
+country,Gretchen Wilson,1
+country,Hank Thompson,1
+country,Hank Williams Jr.,1
+country,Home Free,1
+country,John Berry,1
+country,John Michael Montgomery,1
+country,Johnny Tillotson,1
+country,Josh Gracin,1
+country,Judy Collins,1
+country,Kasey Chambers,1
+country,Kenny Rogers,1
+country,Kiefer Sutherland,1
+country,Kris Kristofferson,1
+country,Lee Roy Parnell,1
+country,Little Big Town,1
+country,Little Texas,1
+country,Eddy Arnold,1
+country,Eddie Rabbitt,1
+country,Easton Corbin,1
+country,Chris Stapleton,1
+country,Alison Krauss,1
+country,Andy Williams,1
+country,BlackHawk,1
+country,Blake Shelton,1
+country,Blind Blake,1
+country,Bobbie Gentry,1
+country,Brett Young,1
+country,Buck Owens,1
+country,Carl Perkins,1
+country,Clay Walker,1
+country,Don Gibson,1
+country,Clint Black,1
+country,Collin Raye,1
+country,Confederate Railroad,1
+country,Dan Seals,1
+country,Darius Rucker,1
+country,David Allan Coe,1
+country,Deana Carter,1
+country,Delmore Brothers,1
+country,Diamond Rio,1
+country,Mark Chesnutt,1
+country,Marty Stuart,1
+hip-hop,Delilah,1
+country,Mary Chapin Carpenter,1
+country,The Mavericks,1
+country,Thomas Rhett,1
+country,Thompson Square,1
+country,Tom T. Hall,1
+hip-hop,3rd Storee,1
+hip-hop,Amanda Perez,1
+hip-hop,Anathema,1
+hip-hop,Another Level,1
+hip-hop,Baha Men,1
+hip-hop,Beenie Man,1
+hip-hop,Bizzy Bone,1
+hip-hop,Blackstreet,1
+hip-hop,Calloway,1
+hip-hop,CeeLo Green,1
+hip-hop,Charlie Wilson,1
+hip-hop,Chuck Berry,1
+hip-hop,Collin Raye,1
+hip-hop,Crazy Town,1
+hip-hop,DJ Bobo,1
+hip-hop,Daniel Merriweather & Wale,1
+hip-hop,De La Soul,1
+country,The Bellamy Brothers,1
+country,Terry Stafford,1
+country,Tanya Tucker,1
+country,Ray Price,1
+country,Merle Haggard,1
+country,Montgomery Gentry,1
+country,Nat Stuckey,1
+country,Neal McCoy,1
+country,Ned Miller,1
+country,Pam Tillis,1
+country,Patti Page,1
+country,Patty Loveless,1
+country,Perry Como,1
+country,Reba McEntire,1
+country,Steve Holy,1
+country,Restless Heart,1
+country,Ricky Van Shelton,1
+country,Rodney Atkins,1
+country,Roy Acuff,1
+country,Sam Hunt,1
+country,Sara Evans,1
+country,Scotty McCreery,1
+country,Skeeter Davis,1
+country,Slim Whitman,1
+pop,Commodores,1
+pop,Cradle of Filth,1
+r&b,702,1
+pop,Snapcase,1
+pop,Rotting Christ,1
+pop,Rush,1
+pop,S Club 7,1
+pop,Sailor,1
+pop,Sandie Shaw,1
+pop,Sasha,1
+pop,Savatage,1
+pop,Scars Of Life,1
+pop,Scooter,1
+pop,Seal,1
+pop,Sesame Street,1
+pop,Shakespears Sister,1
+pop,Shania Twain,1
+pop,Shirley Bassey,1
+pop,Siam Shade,1
+pop,Sick of It All,1
+pop,Sister Hazel,1
+pop,Skyclad,1
+pop,Slade,1
+pop,Slayer,1
+pop,Slut,1
+pop,Rockets,1
+pop,Robyn,1
+pop,Rita Coolidge,1
+pop,Peter Andre,1
+pop,Norther,1
+pop,Olly Murs,1
+pop,Paolo Nutini,1
+pop,Patsy Cline,1
+pop,Paul Gilbert,1
+pop,Paul McCartney,1
+pop,Paul Simon,1
+pop,Peggy Lee,1
+pop,Pennywise,1
+pop,Phil Collins,1
+pop,Rick Astley,1
+pop,Pink Cream 69,1
+pop,Poison,1
+pop,Power Quest,1
+pop,Racer X,1
+pop,Rachel Stevens,1
+pop,Rare Bird,1
+pop,Red Hot Chili Peppers,1
+pop,Renee Olstead,1
+pop,Richard Marx,1
+pop,Snap!,1
+pop,Sonata Arctica,1
+pop,Natalie Cole,1
+pop,Sonny & Cher,1
+pop,Theatre of Tragedy,1
+pop,Thomas Tomkins,1
+pop,Timbaland,1
+pop,Tom Jones,1
+pop,Tony Christie,1
+pop,Topol,1
+pop,Trini Lopez,1
+pop,Trio Rio,1
+pop,Turbonegro,1
+pop,UB40,1
+pop,Urban Dance Squad,1
+pop,Van Morrison,1
+pop,Vanilla Ninja,1
+pop,Velvet Revolver,1
+pop,Vengaboys,1
+pop,Vonda Shepard,1
+pop,Westlife,1
+pop,Will to Power,1
+pop,William Billings,1
+pop,XTC,1
+pop,that dog.,1
+pop,The Specials,1
+pop,The Searchers,1
+pop,The Rattles,1
+pop,Ted Nugent,1
+pop,Soulsister,1
+pop,Spice Girls,1
+pop,Staind,1
+pop,Steel Dragon,1
+pop,Steve Brookstein,1
+pop,Sting,1
+pop,Suicidal Tendencies,1
+pop,Syd Matters,1
+pop,T-Spoon,1
+pop,Tesla,1
+pop,The Ordinary Boys,1
+pop,The Angels,1
+pop,The Beautiful South,1
+pop,The Bells,1
+pop,The Chainsmokers,1
+pop,The Everly Brothers,1
+pop,The Grass Roots,1
+pop,The Hollies,1
+pop,The Monkees,1
+pop,The Motels,1
+pop,Neil Young,1
+pop,"Nat ""King"" Cole",1
+pop,Crionics,1
+pop,Jennifer Love Hewitt,1
+pop,Fontella Bass,1
+pop,Franz Ferdinand,1
+pop,Freddie Mercury,1
+pop,French Affair,1
+pop,Gabrielle,1
+pop,George Benson,1
+pop,George Michael,1
+pop,Gloria Estefan,1
+pop,Gluecifer,1
+pop,Gob,1
+pop,Godspell,1
+pop,Gwen Guthrie,1
+pop,Halford,1
+pop,Halsey,1
+pop,Highway 101,1
+pop,Home Town Hero,1
+pop,Howard Jones,1
+pop,Iggy Pop,1
+pop,Inspection 12,1
+pop,Israel Vibration,1
+pop,James Blunt,1
+pop,Fleetwood Mac,1
+pop,Finger Eleven,1
+pop,Fay Lovsky,1
+pop,Donots,1
+pop,David Gates,1
+pop,David Gray,1
+pop,David Sneddon,1
+pop,Dead to Fall,1
+pop,Death Angel,1
+pop,Demoniac,1
+pop,Devo,1
+pop,Diana Ross,1
+pop,Don Williams,1
+pop,Donovan,1
+pop,Extreme,1
+pop,Dream Theater,1
+pop,Dusty Springfield,1
+pop,Echosmith,1
+pop,Elliott Smith,1
+pop,Elton John,1
+pop,Emmylou Harris,1
+pop,Enrique Iglesias,1
+pop,Eurythmics,1
+pop,Evergrey,1
+pop,Jax Jones,1
+pop,Jewel,1
+pop,Nasty Savage,1
+pop,Jimi Hendrix,1
+pop,Lou Bega,1
+pop,Loudness,1
+pop,Madness,1
+pop,Manfred Mann,1
+pop,Manowar,1
+pop,Marco Borsato,1
+pop,Mark Knopfler,1
+pop,Maroon 5,1
+pop,Martine McCutcheon,1
+pop,Melody Gardot,1
+pop,Mercyful Fate,1
+pop,Mi-Sex,1
+pop,Michael Jackson,1
+pop,Michelle Branch,1
+pop,Milk Inc.,1
+pop,Millencolin,1
+pop,Missy Higgins,1
+pop,Modern Talking,1
+pop,Modjo,1
+pop,Mourning Beloveth,1
+pop,N-Trance,1
+pop,Lorenzo Fragola,1
+pop,Lobo,1
+pop,Linkin Park,1
+pop,KC and the Sunshine Band,1
+pop,Joe McElderry,1
+pop,John Denver,1
+pop,Johnny Diesel And The Injectors,1
+pop,Johnny Nash,1
+pop,Johnny Winter,1
+pop,Jon English,1
+pop,Jordin Sparks,1
+pop,Julie Rogers,1
+pop,Julio Iglesias,1
+pop,KOREANA,1
+pop,Limbonic Art,1
+pop,Karen Ramirez,1
+pop,Katatonia,1
+pop,Kate Bush,1
+pop,Kathy Mattea,1
+pop,Keane,1
+pop,Kula Shaker,1
+pop,LeAnn Rimes,1
+pop,Lenny Kravitz,1
+pop,Leona Lewis,1
+pop,Sammy Kershaw,1

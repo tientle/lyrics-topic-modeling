@@ -1,0 +1,37 @@
+{
+  "source": {
+    "dataset_id": "asigalov61/Lyrics-MIDI-Dataset",
+    "revision": "371cbd7289030f997c7d5912f57f0f003ff68de5",
+    "filename": "Lyrics-MIDI-Genius-Cleaned-Subset-CC-BY-NC-SA.zip",
+    "sha256": "9e7e692c5753c0aa87c427b3ba97b685a085bd975781e0c7ce75c24dacab17ce"
+  },
+  "config": {
+    "seed": 42,
+    "genres": [
+      "pop",
+      "rock",
+      "country",
+      "r&b",
+      "hip-hop"
+    ],
+    "songs_per_genre_cap": 500,
+    "min_words": 50,
+    "min_english_probability": 0.9,
+    "topic_counts": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "model_seeds": [
+      42,
+      77
+    ],
+    "max_iter": 30,
+    "max_features": 6000,
+    "min_df": 3,
+    "max_df": 0.9,
+    "validation_fraction": 0.2,
+    "top_words": 10
+  }
+}

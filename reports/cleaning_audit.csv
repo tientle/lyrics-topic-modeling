@@ -1,0 +1,10 @@
+stage,songs
+source_matches,28036
+required_fields_present,28036
+selected_genres,28036
+minimum_lyric_length,27844
+unique_artist_title,27844
+unique_normalized_lyrics,27583
+english_filter,27277
+at_least_10_lda_tokens,27275
+balanced_shared_sample,1595

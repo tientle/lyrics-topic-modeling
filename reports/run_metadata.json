@@ -1,0 +1,52 @@
+{
+  "selected_k": 4,
+  "selected_seed": 77,
+  "songs": 1595,
+  "modeled_songs": 1595,
+  "vocabulary_size": 5128,
+  "train_nonzero": 1256,
+  "validation_nonzero": 339,
+  "train_empty": 0,
+  "validation_empty": 0,
+  "selection": "Highest mean artist-disjoint validation document NPMI across two seeds; diversity and smaller K break ties.",
+  "selected_validation_metrics": {
+    "n_topics": 4.0,
+    "mean_npmi": 0.11486089387278278,
+    "sd_npmi": 0.002334314442041621,
+    "mean_diversity": 0.7875000000000001,
+    "mean_perplexity": 1932.9848653406825,
+    "matched_cosine_stability": 0.8101101038590858
+  },
+  "config": {
+    "seed": 42,
+    "genres": [
+      "pop",
+      "rock",
+      "country",
+      "r&b",
+      "hip-hop"
+    ],
+    "songs_per_genre_cap": 500,
+    "min_words": 50,
+    "min_english_probability": 0.9,
+    "topic_counts": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "model_seeds": [
+      42,
+      77
+    ],
+    "max_iter": 30,
+    "max_features": 6000,
+    "min_df": 3,
+    "max_df": 0.9,
+    "validation_fraction": 0.2,
+    "top_words": 10
+  },
+  "cleaned_csv_sha256": "30821fae77731bc38d80fc888d06ad6736e74a6554a3618b131dbdf9efbb5af9",
+  "python": "3.13.14",
+  "sklearn": "1.9.1"
+}

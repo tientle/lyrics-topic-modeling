@@ -1,0 +1,5 @@
+topic_id,suggested_label,top_words,corpus_document_npmi,human_label,interpretation_notes
+0,dont / aint / cause,"dont, aint, cause, shit, fuck, rock, yall, bitch, wild, party",0.24506267840540777,,
+1,baby / love / want,"baby, love, want, girl, make, right, dont, man, cause, ill",0.11297191581364402,,
+2,love / dont / time,"love, dont, time, way, heart, let, away, world, cause, day",0.06714922892452004,,
+3,life / god / old,"life, god, old, man, soul, rain, away, night, light, sky",0.05615542814848394,,

@@ -1,0 +1,21 @@
+topic_id,rank,song_id,artist,title,genre,topic_probability
+0,1,song_ae2bea4e7742eee9c30252de,Twiztid,Hound Dogs,hip-hop,0.9984348164670477
+0,2,song_0b47818eadc0fbb6de68b033,Will Smith,Wild Wild West,hip-hop,0.9981895671556046
+0,3,song_1bb76f097a875903e705b6a8,Moby,Bodyrock,hip-hop,0.9978108843430058
+0,4,song_dcd413c207370a02489335ae,Blaze Ya Dead Homie,Juggalo Anthem,hip-hop,0.9976035221175337
+0,5,song_7f82eb1d170b3a570fd6cc19,Blaze Ya Dead Homie,Nasty,hip-hop,0.9972219239642656
+1,1,song_a75f83eb07d27c4b4153d1c4,Flo Rida,Whistle,hip-hop,0.9965384892812811
+1,2,song_ee0a3c6028e324a8fd9f49a4,Ariana Grande,Dangerous Woman,r&b,0.9963366080180567
+1,3,song_9ef4027e952c14fca1e43100,Usher,You Make Me Wanna... Extended Version,r&b,0.9957606431739288
+1,4,song_d17e7df4b63eee9d9a563eaf,Maxi Priest,Art of Seduction,r&b,0.9954971502108663
+1,5,song_5518689adbc77069f581760e,Reel 2 Real,I Like to Move It,hip-hop,0.9954683837912373
+2,1,song_d98a7de1139919939f5827da,Janet Jackson,Thats the Way Love Goes,r&b,0.9961958372184166
+2,2,song_5eda0acf931d20d70527a6b0,The Isley Brothers,Shout Live,r&b,0.9957603548594531
+2,3,song_3c5db6e9665230b7dd4a9079,Mantronix,Got to Have Your Love,r&b,0.9954716073429972
+2,4,song_bc4fe6d44304641eeaaae98d,Keyshia Cole,Shoulda Let You Go,r&b,0.9953552514732269
+2,5,song_32fbd830ba625ff5b9321fb4,Az Yet,Last Night,r&b,0.9953516059394828
+3,1,song_f700ae7eca729a0e37dd8bd4,Cradle of Filth,Of Mist and Midnight Skies,pop,0.9943502557878922
+3,2,song_53d479f9fa46436c6cf2da00,Black Sabbath,Headless Cross,rock,0.9940331566320278
+3,3,song_acd364d42b26495a4144c4c0,Rhapsody of Fire,Dargor Shadowlord of the Black Mountain Extended,rock,0.9936374014421613
+3,4,song_f2f748139c036b8533011875,UB40,The earth dies screaming - edit,pop,0.9927773745592479
+3,5,song_9cb4a7dfbb7a3ecf29d9292f,HammerFall,Trailblazers,rock,0.9925799247758641

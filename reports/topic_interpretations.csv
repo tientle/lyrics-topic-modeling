@@ -1,0 +1,5 @@
+topic_id,interpretive_label,interpretation_notes,representative_examples,sample_sha256,selected_k,selected_seed
+0,Assertive language and party/performance,Slang/profanity and party/performance terms; partly lexical register rather than a unified theme.,Wild Wild West — Will Smith; Bodyrock — Moby,30821fae77731bc38d80fc888d06ad6736e74a6554a3618b131dbdf9efbb5af9,4,77
+1,"Attraction, desire, and direct address",Direct romantic/sexual address and dance-oriented language. Overlaps with Topic 2.,Whistle — Flo Rida; Dangerous Woman — Ariana Grande,30821fae77731bc38d80fc888d06ad6736e74a6554a3618b131dbdf9efbb5af9,4,77
+2,Love and relationship feelings,Broad relationship language; top words overlap with attraction and general lyric vocabulary.,Thats the Way Love Goes — Janet Jackson; Got to Have Your Love — Mantronix,30821fae77731bc38d80fc888d06ad6736e74a6554a3618b131dbdf9efbb5af9,4,77
+3,"Life, mortality, and dark/spiritual imagery","Existential, dark, and fantasy narratives; does not mean religious belief alone.",Headless Cross — Black Sabbath; Of Mist and Midnight Skies — Cradle of Filth,30821fae77731bc38d80fc888d06ad6736e74a6554a3618b131dbdf9efbb5af9,4,77

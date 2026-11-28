@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
+# Large original archive and rebuildable model binaries stay local.
+data/raw/*
+!data/raw/.gitkeep
+models/*
+!models/.gitkeep
+reports/.mplconfig/

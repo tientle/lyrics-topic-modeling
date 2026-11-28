@@ -1,0 +1,13 @@
+test_artist_split_and_manifest (test_person1.ExportChecks.test_artist_split_and_manifest) ... ok
+test_join_probabilities_and_dominant_topics (test_person1.ExportChecks.test_join_probabilities_and_dominant_topics) ... ok
+test_matrix_rows_and_representatives (test_person1.ExportChecks.test_matrix_rows_and_representatives) ... ok
+test_sample_and_identity (test_person1.ExportChecks.test_sample_and_identity) ... ok
+test_cleanup_preserves_readable_lyrics (test_person1.UnitChecks.test_cleanup_preserves_readable_lyrics) ... ok
+test_document_npmi_absent_pair (test_person1.UnitChecks.test_document_npmi_absent_pair) ... ok
+test_document_npmi_independent_pair (test_person1.UnitChecks.test_document_npmi_independent_pair) ... ok
+test_lda_tokens_drop_noise_keep_theme (test_person1.UnitChecks.test_lda_tokens_drop_noise_keep_theme) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.026s
+
+OK

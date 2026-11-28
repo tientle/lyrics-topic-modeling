@@ -1,0 +1,29 @@
+Source lyrics datasets (Hugging Face)
+
+https://www.kaggle.com/datasets/carlosgdcj/genius-song-lyrics-with-language-information
+
+#==================================================
+
+@misc{christopher_dickinson_2026,
+    author       = { Christopher Dickinson },
+    title        = { genius-lyrics-cleaned (Revision 9742989) },
+    year         = 2026,
+    url          = { https://huggingface.co/datasets/theelderemo/genius-lyrics-cleaned },
+    doi          = { 10.57967/hf/7978 },
+    publisher    = { Hugging Face }
+}
+
+#==================================================
+
+Source MIDI datasets (Hugging Face)
+
+NEXTLab-ZJU/popular-hook
+BreadAi/Sourdough-midi-dataset
+
+Source MIDI datasets (Other)
+
+https://colinraffel.com/projects/lmd/
+https://github.com/jeffreyjohnens/MetaMIDIDataset
+https://github.com/asigalov61/Tegridy-MIDI-Dataset
+
+#==================================================

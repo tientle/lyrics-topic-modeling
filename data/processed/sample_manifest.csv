@@ -1,0 +1,1596 @@
+song_id,genre,artist_key,split
+song_002c7d4966e886a0cb44ab3d,rock,sum 41,train
+song_00626cb6b39a29faa73c8c50,pop,sting,train
+song_00dce3d6cb9e7b9f0a2d52fc,pop,rachel stevens,train
+song_011491b4b4985c1068148c9f,rock,king diamond,train
+song_0158799d1b81062013145bac,hip-hop,twiztid,train
+song_015a253f77b54b2a7f6b5688,r&b,lionel richie,train
+song_0213585503f8af725fe6efb8,pop,rotting christ,train
+song_02260b26120f41de88f91361,pop,britney spears,train
+song_022e5765982061358c7fa10d,hip-hop,blaze ya dead homie,train
+song_0268a02b006b4a88cfb2d546,r&b,whitney houston,train
+song_028644d5899bc91a6cfaaf56,r&b,the temptations,train
+song_02865c3da258271ddaea237b,hip-hop,insane clown posse,train
+song_0286acf19922e69130636969,r&b,mark ronson,train
+song_0288309af480995e492ebab0,pop,madonna,validation
+song_029824296ab68079af992eea,country,taylor swift,train
+song_02cdcd1eaa924e7aeb2fdc32,r&b,barry white,validation
+song_02df9c14b5294b54f1c944e7,hip-hop,gorillaz,train
+song_030e4b8b5da1549fc618a73b,pop,bon jovi,train
+song_033b34bb6232e28a197ee1b2,hip-hop,will smith,train
+song_034a28825f40d0a4323db2b3,hip-hop,bone thugs n harmony,train
+song_03824dc23e2baa53ffe4d378,rock,muse,train
+song_0385352277498598f6f19bdf,hip-hop,j five,train
+song_03b9d0798efc4b004d32ceaa,rock,scorpions,train
+song_03c86ccf499db3b1969a9d16,hip-hop,lupe fiasco,train
+song_04143e59bca4ca2c8768af2f,country,lady a,train
+song_0456884852c16ff971ebea46,pop,keane,train
+song_04ca11db29d88c52e27d22a4,country,hank williams,validation
+song_0535bbd53dc252e593f84ffa,pop,milk inc,train
+song_0588bf27ed0e487b85869852,hip-hop,rage against the machine,train
+song_05b64c19c83999ce031edc24,country,johnny tillotson,train
+song_0600a3ea3ad002d17ff741fe,rock,hatebreed,train
+song_06265f810079a35a82573c3e,country,keith whitley,train
+song_062f38d1dfb3b35c0428ee53,pop,chris isaak,train
+song_063355fe68127440f5610f8a,rock,taking back sunday,train
+song_0674119a8b3b777b9e1d26a8,rock,oasis,train
+song_07358a659a8ae6ea9e06a424,r&b,the temptations,train
+song_0780df61f7923740b78d2c4d,rock,suicidal tendencies,train
+song_0791ea97653d7dd891710646,rock,in flames,validation
+song_07bfbdff642cf016fdcb4693,hip-hop,blaze ya dead homie,train
+song_07c3fcc17daef4b363ff2089,hip-hop,dr dre,train
+song_07e0566f48fbd962d0089604,rock,king crimson,train
+song_07f25c6b970eb2dfb30d13f3,country,clay walker,train
+song_080caca7c0f0da30c4f4d9c0,rock,genesis,train
+song_080fd132caf1d3de6d8f3dc6,r&b,usher,train
+song_0823fade90a59a9dd64d78c9,pop,cameo,train
+song_08381d78a5c346c3d1719b03,rock,sting,train
+song_084e5f9dd349c25e0972ff62,r&b,mary wells,train
+song_0850ef799097af02a7e51559,country,anne murray,train
+song_085128e547a4545ad49b3a46,pop,adam wade,train
+song_08f2a9a6b1aa7e4545a420b4,hip-hop,chuck berry,train
+song_0943801dc4675139d8ed4fdb,rock,filter,train
+song_09582c4d1f4ab29a14b7b6ac,hip-hop,black rob,train
+song_095cf1efe0dc4a8f441ea6c9,country,carrie underwood,train
+song_0968943a70d64bf2b25a3168,r&b,patti labelle,train
+song_096e3de93de9f2a7287dec6c,country,elvis presley,train
+song_097f244dcf1a0516dcb63140,r&b,mis teeq,validation
+song_098b35731418e193a0a2d7f5,r&b,laid back,validation
+song_098b46b5fae880b0ccb84622,rock,led zeppelin,train
+song_09aa5644c5ef4b39dc5f2e89,hip-hop,flo rida,validation
+song_09b99fbd25dddc51abfe6070,hip-hop,kurtis blow,train
+song_09e837033a357c5f5baa2a5f,rock,janis ian,train
+song_09efb14e3f4900b9251aec77,pop,madonna,validation
+song_0a2646afc28dacafde9e69f1,hip-hop,mike posner,train
+song_0a37647ff1737e322aa0a5fe,r&b,the whispers,train
+song_0a5012472ba88e728dbb390c,country,george jones,train
+song_0a70813ec17006cf7f1b03c4,rock,slayer,train
+song_0a7ae1bbca3e122911f7a52e,pop,the everly brothers,train
+song_0adc210906795b98b86e1f26,hip-hop,will smith,train
+song_0ae75671777fdce3da5d1e64,country,jo dee messina,train
+song_0af228387a22fe85603a7311,hip-hop,snoop dogg,train
+song_0b2297ae153c852285b1e774,country,vince gill,validation
+song_0b3aacddf701b92302fb77ba,pop,connie francis,train
+song_0b47818eadc0fbb6de68b033,hip-hop,will smith,train
+song_0b9030616536f3ca3f492329,r&b,chaka khan,validation
+song_0bc4d0657711c3b71cd86036,rock,little river band,train
+song_0c0394bbec8de08c2f749170,pop,martine mccutcheon,train
+song_0c7c470abdc92b75e9236dc5,pop,enrique iglesias,train
+song_0c8cc7281daaa01b03a64fad,hip-hop,akon,train
+song_0ce412f868589fc2d28142d7,r&b,az yet,train
+song_0cf0636e4caf7db7eed8e94d,hip-hop,non phixion,validation
+song_0cf35eed19d205676cdd7b5e,country,kacey musgraves,train
+song_0d0d7db7cda36e29c6f4cebe,hip-hop,2pac,train
+song_0d0ff2ec7de21906e6c2856e,rock,rainbow,train
+song_0d7e19288fb5756b24a25444,pop,highway 101,train
+song_0d7f7aab88d19789eb8c7745,hip-hop,black eyed peas,validation
+song_0d8a102932a18d4bf97be1e9,r&b,r kelly,train
+song_0da37a34b8e93124bfc164c6,country,jo dee messina,train
+song_0dad8320e3558eace68b48bb,rock,soulfly,validation
+song_0dae2fb89440b31ac6f290dc,hip-hop,n dubz,validation
+song_0dd135fae1ec0912532dd157,pop,pink floyd,train
+song_0dec350ba2fda1c31f857cd6,r&b,dru hill,train
+song_0e36f6bec63d0f31941e1d04,country,emmylou harris,train
+song_0e7e97eadf2800d67043000d,country,keith whitley,train
+song_0f1b2ee3fc22364078fadc35,rock,incubus,validation
+song_0f1e967764fb68d32b48c71a,rock,bad religion,train
+song_0f30358b20b6380137df77eb,rock,dr john,train
+song_0f30b63ee2e972919bdcfa6e,country,rascal flatts,train
+song_0f48d23c74a9181b7082b446,pop,velvet revolver,validation
+song_0f87687f13477898f4aab6f1,rock,van halen,train
+song_0f99e3e91d6463e3059490c4,hip-hop,eminem,validation
+song_0fa8e3a4513f3d4d17577bdc,country,kenny chesney,train
+song_0fb609724989940bcafa3749,r&b,the pointer sisters,train
+song_0fea05873fa56994091f5b61,r&b,stevie wonder,train
+song_0ff3a6f6e7219fa336c59083,country,vince gill,validation
+song_10b6e85f6eb136c76abeacc8,r&b,ray charles,train
+song_10f52203e255ae6f3ce7a03d,r&b,blackstreet,train
+song_111e55dbd6b5452d32a1821a,hip-hop,jay z,train
+song_114b7d41aca3e1fd4b575e4e,r&b,whitney houston,train
+song_114e2977b0b7b43a91527cbd,pop,pet shop boys,train
+song_11c675bff8162e8c640e362d,rock,relient k,train
+song_1211ae1d5eee677bb2fac0ca,rock,soulfly,validation
+song_12564942fa5b8d71705699b5,pop,mark knopfler,train
+song_12ae3c3666db4d34a5552239,r&b,brandy,train
+song_12c46c376cbb3860535fda2c,r&b,freddie jackson,train
+song_12eebe9039c6c70810514c61,rock,u2,train
+song_133848a014e6fe98dfebeb8e,rock,van halen,train
+song_133ff2db570e4efc5c9198c4,pop,az yet,train
+song_13649813e8f4c890b003337e,pop,pet shop boys,train
+song_1370658f87eb64669cf00af2,rock,chubby checker,train
+song_1384eb853ebd35b15b8c4892,pop,pet shop boys,train
+song_13f02c6adc007de869411324,r&b,tavares,train
+song_13f84932c77230bf2d284806,hip-hop,n dubz,validation
+song_13fb4398c402cff7ae815f75,rock,deftones,train
+song_1441b7039486977712093c5c,rock,dream theater,train
+song_14528062959bceff5caf54f3,rock,oasis,train
+song_14586f6cf5b30dcbec01d689,r&b,janet jackson,validation
+song_1464c8ee845fc3c8fb26542a,r&b,aloe blacc,validation
+song_1470fe644da7a4f95b1dc637,rock,sentenced,train
+song_147e977dfea937f6e807a732,r&b,amy winehouse,train
+song_14ba9a7a837c9b8a0cfcaef0,pop,boy george,train
+song_14c59c67bbccda235a0ddbe7,pop,mercyful fate,validation
+song_14dacc053012814e4afcd56d,country,elvis presley,train
+song_14ee79126938c0483dc08981,country,alabama,train
+song_1517f2f24070feaaa5a6c84f,rock,pantera,train
+song_15745e5ae502356041759be8,r&b,kelis,validation
+song_15972ae9bfaafb32d43e7a95,pop,annie lennox,train
+song_15cac626b84152827fb77a4d,r&b,earth wind fire,train
+song_15db20e3c9d9bab57d82e2dc,pop,collin raye,train
+song_15f650385f3a950c8ac7bd63,country,brad paisley,train
+song_16042fc6fd29fe707b5586ff,pop,robyn,train
+song_16675511059c1f3dc07ac874,pop,air supply,train
+song_166885d23f89906b2c07c614,r&b,ray parker jr,train
+song_166b0eef2cacdfee456deb9f,country,john anderson,validation
+song_16714f88188296e74e4006a5,r&b,wilson pickett,train
+song_1679cb2f2dce6bb201ae022a,rock,in flames,validation
+song_169723602381d4048480e758,country,lady a,train
+song_16b0f4e44d85c317c8260603,pop,the angels,validation
+song_175773d6d26a96bfb9bff0cd,rock,iron maiden,train
+song_17683801b72db99f102f02e6,country,keith urban,train
+song_179c42212ac3a24988a40422,r&b,r kelly,train
+song_179d4282df533f6b9210de35,country,sheryl crow,train
+song_17c58c590228ae50ebc49977,r&b,lianne la havas,validation
+song_17c86d6f96d0ac62f4d75f8f,rock,kiss,train
+song_17d849d46d6f9b45e4e81e6a,hip-hop,melanie c,train
+song_17e74be43854afbdf742d2a7,r&b,olly murs,train
+song_181b0878220ae11b777bed85,country,glen campbell,train
+song_1836f6a728fbd74ccf2f50be,r&b,atlantic starr,train
+song_1909ae88c031e991db86bb26,r&b,maze featuring frankie beverly,train
+song_192c171836190ca373ae8b3e,pop,yes,validation
+song_1936ca8b4552ef37380e957e,r&b,otis redding,train
+song_196f1f27ab3c31dc55e76e42,pop,nasty savage,train
+song_1994a4475545cec10568415b,rock,suffocation,train
+song_1997a40b4d49b8fd833f9ba4,country,eddy arnold,train
+song_19a9ab748d9a7b1a1d0512e3,r&b,chaka khan,validation
+song_19b3dc33b113e2f37e08dfb2,pop,calum scott,train
+song_1a462d2446186cbdcf050ccf,r&b,stevie wonder,train
+song_1a50917194092633a1bf2a7a,hip-hop,coolio,train
+song_1a69d87a00b3396fee79438c,hip-hop,outlandish,train
+song_1aa28cf6a6ddaf679ae0a422,hip-hop,faithless,train
+song_1b0c2fb2d40718377c883c8c,pop,jordin sparks,train
+song_1b32c04c2b5466a6e08f3ac0,rock,otep,train
+song_1b35748207808d71921501f2,rock,the doors,validation
+song_1b7071fa4553e54fd9278114,r&b,r b greaves,train
+song_1bb76f097a875903e705b6a8,hip-hop,moby,train
+song_1bd12b44f1628312f50bd3a6,pop,simply red,train
+song_1c2632e0f4034ccfc29684f9,hip-hop,naughty by nature,train
+song_1caf569f2bade4bafe0ce6af,r&b,the persuaders,train
+song_1cfacfa9d7319086fe157d38,hip-hop,eminem,validation
+song_1d7f11061cb7fdbb6f41ae15,pop,siam shade,train
+song_1e427b13594b61639b265417,country,elvis presley,train
+song_1e985ef606225a007bfb94cd,r&b,the supremes,train
+song_1ef36fc8fa8e9b734673268c,rock,at the gates,train
+song_1ef4dd5abe17c6bb89474fc8,r&b,aretha franklin,train
+song_1f3b82fe6e103ee5291b6399,pop,franz ferdinand,train
+song_1f4637a2a3ecb95462977226,pop,they might be giants,train
+song_1f51833c4a7b47fefcc5514a,country,conway twitty,train
+song_1f9fa38f91b8a6ec416ca026,hip-hop,kanye west,train
+song_2001a63e9189246984cbbf6b,r&b,james brown,train
+song_202bfaa556210d125e2ebf75,country,tracy byrd,train
+song_2041d34352ca1413c236ba77,hip-hop,missy elliott,train
+song_205060fc068c0741440cfcac,rock,muse,train
+song_20da21d252476013334cc1a0,pop,pennywise,train
+song_210c2322873d92eaf92aba05,hip-hop,sean kingston,train
+song_211bb43348e62c0a4c86e185,country,alabama,train
+song_215d4cbf6ff0720438dfbace,pop,cliff richard,train
+song_2160011335a5677ee0603b64,rock,the script,train
+song_21868cd71c28e3d669da838a,rock,nightwish,validation
+song_2238a2b0b2951c4658cb1310,pop,marco borsato,train
+song_22889e6da978a0ec170e4b4d,r&b,oliver cheatham,train
+song_228a11580ec9e177b3295a97,hip-hop,twista,train
+song_22abb7d3ec3ae7c21f9d2cd3,country,kiefer sutherland,train
+song_22af132939cc52753e8c7ea5,pop,elliott smith,train
+song_23181b1f7f5e484960b72826,pop,demoniac,train
+song_231d05cffad8d5646868f058,pop,trio rio,train
+song_2334d1370d992cb681cb0eae,rock,cradle of filth,train
+song_23685eea260ad9e05e740cdd,hip-hop,insane clown posse,train
+song_237a853508ce6f6236676307,pop,katie melua,train
+song_237f8d17db1f6f86451a35f2,rock,black sabbath,train
+song_23eaf1040e75ffb39a7b4e39,pop,sailor,train
+song_240c358f8c2eb4c6f0d319fe,r&b,stevie wonder,train
+song_2432d1962d6f7d739ba9d2e0,country,tracy lawrence,train
+song_243538f527c72b66a6c6062a,rock,misfits,train
+song_245ac37d07ef31214c4e273e,hip-hop,linkin park,train
+song_2478ddf37a61caebc84abf76,pop,the motels,train
+song_247eca33fc5e6c52c2b54616,r&b,sade,train
+song_24b169fdc33783f6cb092b70,country,toby keith,train
+song_25bcebe6f7ac1b9107971a40,country,bobbie gentry,validation
+song_25e6ce9e16911ba3f5286696,hip-hop,c block,train
+song_264f1d8e57fdaa5900cde74f,hip-hop,mc hammer,train
+song_265ee1cb07aefa3b98674bf8,rock,iggy pop,train
+song_2677cf1c8abf0ce910d939ae,country,john michael montgomery,train
+song_268e4c95cf90b000ca479a26,r&b,toni braxton,validation
+song_27108b8466f131d70e2d9207,r&b,janet jackson,validation
+song_2725ef85d744e812cc43768e,rock,danko jones,train
+song_2808f528aa49a983d340a4cb,country,slim whitman,train
+song_2810c1115e7a4258483e3688,pop,urban dance squad,train
+song_2816b3b8b466c943f696cdca,pop,bette midler,validation
+song_2893395496e7bce9d363f878,country,tim mcgraw,train
+song_2943760d3705901ef322aeaa,hip-hop,50 cent,validation
+song_2957faf2c4dbb2e7a6c75bee,hip-hop,eminem,validation
+song_2977adf538788d6b8d20dcf2,rock,poison,train
+song_29b43e288b7685b3fd518d8b,hip-hop,lil wayne,train
+song_29f9dec80793bf62280c7139,country,pam tillis,train
+song_2a163b71493d42e55d5a7ae3,country,johnny lee,train
+song_2a4e0577c1fc938b4cb3fbd8,country,elvis presley,train
+song_2a552a249cc5c28fe51e0469,country,sheryl crow,train
+song_2a5a5cd7361624dd6afecdec,hip-hop,q tip,train
+song_2a82e94db16837715caee93c,hip-hop,insane clown posse,train
+song_2aac3235bd9d56d57eb320f5,country,waylon jennings,train
+song_2adb5eddc35c3182cdbbe1fa,country,anne murray,train
+song_2b7a9cd9b5d9ba412872f19f,r&b,sade,train
+song_2b8c171e3648570d0b8e4523,r&b,mark morrison,train
+song_2b8d5e0a9604975de2f67cf1,pop,skyclad,train
+song_2bb0678dfa6eb4058bb98477,r&b,the four tops,train
+song_2bdafca9d65c20e37cb00dea,country,blackhawk,validation
+song_2bdd87db85f8861d339b013c,pop,take that,train
+song_2be887a989b004c8c0f772cf,hip-hop,jay sean,train
+song_2c2be6959e91ded4ba1d645a,pop,david gray,train
+song_2c3ac495d3b9d0c0543e53b4,r&b,rose royce,train
+song_2c57d7167fefe049a3a252fd,hip-hop,dredg,validation
+song_2c5cd71f99d75fa4163de84a,pop,chris tomlin,train
+song_2c6631ac6f4e749de0f5523e,r&b,usher,train
+song_2c673255e4203f361db61077,rock,moonspell,train
+song_2c74079772ac930b001a236c,rock,everclear,train
+song_2cb82e087194d83223374e6f,hip-hop,eminem,validation
+song_2cccd02ab9f4457fe44dad3e,pop,lorenzo fragola,validation
+song_2cf2434d67f536b6038535b0,rock,stereophonics,train
+song_2d1a55a4a2c4e457347e6387,country,collin raye,train
+song_2d2638b91290c6da0246d38b,r&b,hezekiah walker,validation
+song_2d676d04e1f457ed58b35860,pop,kylie minogue,validation
+song_2dd01a0c1e454f6897533cdd,r&b,mass production,train
+song_2e22680980e86a29a275a59d,r&b,prince,validation
+song_2e2fa668e3f2d99289dd8b1a,rock,garbage,train
+song_2e5988dfcd7f0fea3e146bb7,country,judy collins,validation
+song_2e872cfc8ce78e42ce2fecc9,pop,millencolin,train
+song_2ea37548352e9d85c5184851,rock,muse,train
+song_2eb4dcf261009cba29359ec8,rock,blondie,train
+song_2ee758886f13e31ab52fd02b,r&b,destiny s child,train
+song_2f2407113f2bddfb72f51feb,pop,sick of it all,train
+song_2f2ff8529a05b2373578b730,hip-hop,jay z,train
+song_2f30f76f36e5ba3958162008,pop,bon jovi,train
+song_2f5c7ff0c943d28a13ac31f1,country,dolly parton,validation
+song_2f6ec3bf700c67566ab37118,rock,flogging molly,train
+song_2f9aac85bee1d56abc3e5d6c,pop,steel dragon,train
+song_2fcfd69a6bf272afa6a808d5,rock,bob seger,train
+song_2fe0b8d07b3ae469c8ff259e,country,merle haggard,validation
+song_30114fe442482cb154f2ac44,pop,topol,train
+song_3093f9a7fe4b2650e2233006,r&b,toni braxton,validation
+song_30ad7aeb6cbcf22043a38174,hip-hop,twiztid,train
+song_30d68097274fda3702d3034e,hip-hop,limp bizkit,train
+song_30f2aa6cad97e76a4934b78d,country,taylor swift,train
+song_31072614ed6c22dffc602fc3,rock,kiss,train
+song_3108a6cc62fecbc9ed2f44ed,country,aaron pritchett,validation
+song_31323f9135ed7ddd4002de42,pop,shania twain,train
+song_3155e90c352a632e9f65e78d,pop,paul simon,train
+song_3159bd1523f14d34b97c050f,pop,the beatles,train
+song_31ac1cefcbcaa3bd50d5a5c7,country,neal mccoy,train
+song_31b4bc52824166d8fd32feac,country,jim reeves,validation
+song_31c75888f633d1f2a64fa8fd,country,elvis presley,train
+song_31cb5adc93d35dd02a4d37f9,pop,that dog,train
+song_321a2d973ca4e8e33df86377,hip-hop,beastie boys,train
+song_327ae11ab85df5e54f0ab763,pop,katie melua,train
+song_32eaa1886170668d8e70cd38,rock,rainbow,train
+song_32fbd830ba625ff5b9321fb4,r&b,az yet,train
+song_33077592297149096b166988,hip-hop,macklemore ryan lewis,train
+song_3310b9f292c7a01546750706,rock,neil diamond,train
+song_3328189045e62c487d15beee,country,shania twain,train
+song_332d42e7ba49231d1631591d,hip-hop,mayer hawthorne,train
+song_334ed9c90e46fb4ce65ea08b,pop,dusty springfield,train
+song_337b23571188d4570c77d038,pop,lobo,train
+song_33879df9676dad5650341810,r&b,george benson,train
+song_33d190e8784c443d3e010b1e,rock,iron maiden,train
+song_33dda9e320bdbc7ef4f41707,rock,they might be giants,train
+song_33de585f2a31d1edfe93a6de,hip-hop,gorillaz,train
+song_33fb8229aa1ebbfd25581bd5,rock,the moody blues,validation
+song_3403b665c57789a984f4e1bb,hip-hop,will smith,train
+song_340e22fe80aa1f7d60dc570a,hip-hop,flo rida,validation
+song_342e3e8d35268dc2ab7bf1f8,rock,kiss,train
+song_343972fdadc2802308d6b7ea,hip-hop,twenty one pilots,validation
+song_3459cd7591c8d129a7918e4d,pop,israel vibration,train
+song_346930f2fcb8feb4aeca913a,rock,dissection,validation
+song_34930d4ad6aaf95f3d3533bf,hip-hop,rise against,train
+song_34aa7acaecd3f3e6ffc84847,pop,robbie williams,train
+song_34da066bae76b5732d59b3eb,r&b,alicia keys,train
+song_34ebffd70ba6467c841fcf31,r&b,the friends of distinction,train
+song_34f0c10d260bfb5ad785b5c9,pop,roxette,train
+song_35007af4ce17c6e0560cbea9,country,johnny horton,train
+song_35182f19883172654503f3df,pop,william billings,train
+song_354c9232064df3b934199dfd,hip-hop,3rd storee,train
+song_35cd561be464f77e30f8141a,rock,chicago,validation
+song_362a71bbc3ee64609122a8e2,country,alan jackson,train
+song_36692e263807eae4baa411b5,hip-hop,de la soul,train
+song_36826c19bb234977b7c47c5a,pop,billy ray cyrus,train
+song_368512edec8e45b6931940a6,r&b,change,validation
+song_36949de0d4d647533a801b61,country,taylor swift,train
+song_36be9af868b560d5035c6319,rock,candlemass,train
+song_36e22509742fea59b801987f,hip-hop,dru hill,train
+song_36e9d878c54ebca13b469774,country,george strait,validation
+song_36ec412d0a74330ee93dcfc3,country,john anderson,validation
+song_370b07141ef3037b1df4b030,hip-hop,paula abdul,train
+song_372377ef85d71fbbe28451a8,rock,bruce springsteen,train
+song_37539b1b634eb0c542ed29ca,rock,accept,train
+song_37831424979e15652c0612e6,pop,shirley bassey,train
+song_3854c7e6acb57f52e2b9400c,country,lonestar,train
+song_389c51af1179a8454b44b3f1,pop,rockets,train
+song_38bdf91a01cd94dc0f0ee59d,r&b,billy paul,train
+song_39357ad50431b12345ba728e,country,dolly parton,validation
+song_399156271c3819c8e9164650,r&b,jagged edge,train
+song_39ccde2b2196dd43d3c75fcb,hip-hop,kanye west,train
+song_3a4622ae3f1d567292c6bada,hip-hop,limp bizkit,train
+song_3a665b1a9335b5bb572e9b40,pop,gob,train
+song_3a7d92cac5312e222e7fa80a,pop,robbie williams,train
+song_3a82f7cf579ec41658bdce4a,rock,megadeth,train
+song_3b3e2ab109d2e74528ea5bd7,rock,rage against the machine,train
+song_3bce421030ec339aac91d7b8,rock,stevie nicks,train
+song_3bdf978cfcc7447a10798d39,r&b,isley jasper isley,train
+song_3bfaf46a0868811dacaa71ec,hip-hop,eminem,validation
+song_3bfe3ce1781ab2c5d03d30a2,rock,tool,train
+song_3c5db6e9665230b7dd4a9079,r&b,mantronix,train
+song_3c80c69b4d2d03e81ed7dbf8,country,mary chapin carpenter,train
+song_3cac464b43ef90a7932b8659,pop,george gershwin,train
+song_3cce7726af99c761008a304d,rock,my dying bride,train
+song_3cff29051230403db60cc175,rock,skid row,validation
+song_3df2be621b8ffbdfa34c9e6c,country,eagles,validation
+song_3e1582f69070b48c810f368f,r&b,sam cooke,train
+song_3e722f8673624fd6fb05670a,country,george strait,validation
+song_3e7a81a37e3625daa6f2db5b,r&b,groove theory,train
+song_3e7c113831cbeb62be347d5f,pop,louis armstrong,train
+song_3ebfcf9457a6be1f93f0416d,pop,julio iglesias,validation
+song_3ece63a422eef9de72a163d7,country,lefty frizzell,train
+song_3f171802f4e925596d836166,r&b,little richard,train
+song_3f55707761e29cbd93cbe31d,r&b,etta james,train
+song_3f5d6e529e6c8f51824c937d,r&b,stephanie mills,validation
+song_3f664f8748963b23d484543b,pop,gluecifer,train
+song_3f7340f88f475688ad07a38f,rock,less than jake,train
+song_3fb24445620c064682242d0a,pop,pink floyd,train
+song_401ad8f14eee045cd15d9a63,pop,madness,train
+song_4027ddfad58f9c62956f862a,hip-hop,vanilla ice,train
+song_40618126c94897f82a46f763,hip-hop,ja rule,validation
+song_40649519ea431317697d0ad2,country,vince gill,validation
+song_406ca33da301918d0465a965,pop,caro emerald,train
+song_407460ef0dcdf6a996eb14f0,pop,badlands,train
+song_4083d3ab4535e0eb025abd6a,pop,donots,train
+song_409b3989c6f905e9f0c2c43d,country,keith urban,train
+song_409dc9f004b4034d097258da,rock,rise against,train
+song_40aafe7015890ca832e6663b,pop,the specials,train
+song_40ad009a417e3bcc36865d11,country,scotty mccreery,validation
+song_40c7c5c6e88f381655224905,rock,king crimson,train
+song_4106578be450e488930eb258,r&b,joe simon,validation
+song_4181311e41762fa621dacf18,country,elvis presley,train
+song_41ddce8269ab866ff4e36a30,r&b,aretha franklin,train
+song_41e2a3d6d26758bd9799bdd4,country,alabama,train
+song_41e5d9b86f8ae1715b3341bd,hip-hop,bloodhound gang,train
+song_4210a4dc401a9b7f6ed5a445,pop,katatonia,train
+song_421af6a0ed5cf0aa79ff064e,r&b,patti labelle,train
+song_422275821233457387b558a2,r&b,dru hill,train
+song_4251fc92b48d6e095e41f110,rock,john sebastian,train
+song_42561bed6aa87808a3405990,r&b,vanessa williams,train
+song_42a23af74fe6d45b0727989b,country,elvis presley,train
+song_42b7733c18177d39acd76843,r&b,raydio,train
+song_42cfd486efa022d1d11e886a,r&b,natalie cole,train
+song_42d5f8a0e525d7c8e8e97e70,r&b,kool the gang,validation
+song_43157be6b36b4339f1e302ce,hip-hop,eminem,validation
+song_4323917589728244ee30239e,r&b,otis redding,train
+song_435ca07b8efc7cd7691d98aa,hip-hop,fort minor,train
+song_4372b2285f09cd9502f49912,pop,backstreet boys,train
+song_43a80804c16ac38c50a5730b,rock,primus,validation
+song_43b5a77cb28c0c87aa490933,country,keith urban,train
+song_43f1a98ce55036ff156617ee,r&b,percy sledge,validation
+song_440e9d2cfa6de478b506588b,hip-hop,nelly,train
+song_4416c060ac27cd782f818d2d,hip-hop,eminem,validation
+song_4422ef229ac2dae3f0ec905e,country,carl perkins,train
+song_4426e6ca51db3c63c6309d8e,hip-hop,afroman,train
+song_44937397172d48869e35b212,r&b,whitney houston,train
+song_44a3af012fd2d6024ce3d87a,hip-hop,arrested development,validation
+song_44b1a10dd6d28c6a83a0bb5e,country,terry stafford,validation
+song_44d917c2e7cfe868844d6d41,hip-hop,eminem,validation
+song_44e32f67b6ea3832c2c14290,country,sugarland,train
+song_44e6b9945039a97034fa951b,country,tanya tucker,train
+song_44fbff0e2d89119cb01c57ba,rock,system of a down,train
+song_450036cfad1d0b98f6cec432,hip-hop,iggy azalea,validation
+song_4575f4496c50fe411d36f5cf,pop,norther,validation
+song_45af15246cb54784a8a5dc48,hip-hop,tag team,train
+song_45f33004fa67ec5ba33a4d29,hip-hop,2pac,train
+song_46265ac95ebc078c90d373d2,r&b,the jackson 5,train
+song_4648fee340af3f89c231bf6c,pop,the searchers,train
+song_466db8d97c70b6eb40b2dcee,hip-hop,eminem,validation
+song_473fcc9653712187a6c6a85a,rock,van halen,train
+song_4782585c6d4875ce43c25fba,r&b,tavares,train
+song_47829314b5cbb068930184ff,pop,yes,validation
+song_4795dfe9fc6155321c5a72d9,country,taylor swift,train
+song_47a01e955d9307bab7fb248d,rock,led zeppelin,train
+song_47ad206f54db699295efc17d,pop,pet shop boys,train
+song_4802fca413ae79c451bad35f,pop,michelle branch,train
+song_481a14c128f793713be6c918,r&b,rose royce,train
+song_48432040bc8a7234564b784e,pop,vengaboys,train
+song_4868cf34897ba4393046c49d,r&b,blackstreet,train
+song_4880b410c783d3e8a04f5b19,rock,mad caddies,train
+song_48848a66ac711c696ad7d732,country,andy williams,train
+song_48dae5cafda76afc56e5598c,pop,rod stewart,train
+song_48ef055be2b2ca598653df8e,hip-hop,eminem,validation
+song_492206a7559ea62f59352b15,r&b,tlc,train
+song_492f7bb20dfad5f55358c630,pop,scars of life,train
+song_494c1dd97c8c0bc91d532f0a,pop,tony christie,train
+song_4959a1412ca35ac3857f7c65,hip-hop,cypress hill,validation
+song_49c694ea3d88426bbd1c64cd,hip-hop,k7,train
+song_49eaac66f519a6c00c29f2d6,hip-hop,dc talk,train
+song_4a0578b767214a79fd332676,pop,crionics,train
+song_4a217d0b1d28f7605d8169b8,pop,snapcase,train
+song_4a2c90cc50cd201641d5ee65,country,george jones,train
+song_4a5261fcb289b4ab288d369f,pop,commodores,train
+song_4a67291dfbbb9d7dee79ac08,r&b,r kelly,train
+song_4aa3384f201c62f0f18acf90,hip-hop,jay z,train
+song_4ab704cdd76b75a1edd919a3,rock,tesla,train
+song_4ac4264029fadc888c0ec1f0,r&b,stevie wonder,train
+song_4aeeb3d017293e7eb18de578,pop,amanda marshall,validation
+song_4b07426a7d5f85f97e797cd4,rock,metallica,train
+song_4b41b5f3dfad745847404fb0,hip-hop,warren g,train
+song_4b4d2fe3a7784b3622b63257,rock,electric light orchestra,train
+song_4b5ed22ea064b504e34621b5,country,marty robbins,train
+song_4b6ce0d90ca63393606da4d5,rock,alanis morissette,validation
+song_4b734331d9483dcd5e4920eb,r&b,usher,train
+song_4b79ae56101ca71eb2072057,country,shania twain,train
+song_4b88b38e52c80ad8d82ba92b,hip-hop,eminem,validation
+song_4bb173a214289414451ae717,hip-hop,kurtis blow,train
+song_4bc036dd727a3a8a955c9f08,country,jim reeves,validation
+song_4bc660a3769b5ba6f0fbd5ed,country,johnny cash,train
+song_4bf77448ab57bba59f601c9c,pop,the kelly family,train
+song_4c010690ca79286fdaee5872,hip-hop,cypress hill,validation
+song_4c2de2633bb649963465afcf,country,vince gill,validation
+song_4c4e9405241e501e1c9fcf4e,country,randy travis,train
+song_4c52d206c242188af6559cf9,country,alison krauss,validation
+song_4c5520e9afd147ac1dc15e88,rock,sonata arctica,train
+song_4c5ea5b5ba9cf5923f062e47,hip-hop,flo rida,validation
+song_4c7e92575a3373b5d25b49d7,hip-hop,dr dre,train
+song_4c998fece9bb8c2e3f28fc8b,country,alan jackson,train
+song_4c9da1eed87518cb124a9f91,country,montgomery gentry,train
+song_4cc28203ae5b5e1bc6196b2b,rock,megadeth,train
+song_4cd7353a218c5c31985e8d96,country,miranda lambert,train
+song_4cd7bbf181592f35ebfef482,country,crystal gayle,train
+song_4ce8194be2a474be7d0e5b9b,country,emmylou harris,train
+song_4cfc1712f6f56072c075a8b7,country,dwight yoakam,train
+song_4d063889607d9a889a50e508,pop,dead to fall,train
+song_4d3076dc479eb761ad5403a5,country,willie nelson,train
+song_4d5211d90ba1d93f9481fe52,pop,theatre of tragedy,train
+song_4d5beef83140e2339727f071,r&b,michael jackson,train
+song_4d5f553aab2242de7cbbe916,pop,modern talking,validation
+song_4da22980ef0eba717328388c,rock,elton john,train
+song_4dc6d6437e8edeaf16c19228,rock,manowar,train
+song_4e23589be705e98f03c56042,pop,alvin stardust,validation
+song_4e270710fe7c87ab5b843b91,hip-hop,wyclef jean,validation
+song_4e38936721b5f3e16b010b00,pop,danko jones,train
+song_4e7ed83ce985f5150a3f7e0d,r&b,raydio,train
+song_4e89b06ebe8800c735a9dc30,hip-hop,flo rida,validation
+song_4ef074cfcb710df34b79b501,r&b,pixie lott,train
+song_4f04d6868d500ae1181fd1fe,pop,syd matters,train
+song_4f66e58db026e374a231c3e2,pop,finger eleven,train
+song_4fa72fdc76bb5ad1aa7ceac9,r&b,al wilson,train
+song_4ffecf5ba8fa962863cf39fd,r&b,johnny guitar watson,train
+song_502e83234c5bad18a0120481,r&b,kool the gang,validation
+song_50664f54077f8e693125723d,hip-hop,xzibit,train
+song_50a03e2e948332654dc3f74c,country,willie nelson,train
+song_50c85de2603435f22ae92a95,rock,radiohead,train
+song_5138652fc764d54566db8411,country,don williams,train
+song_514433873d579979bdf627f3,rock,10 years,train
+song_515986c758a45eee74ecd5d2,r&b,the blues brothers,validation
+song_51ab798832f28b2bad405a8e,r&b,monifah,train
+song_5211e853dea27e0924c6136a,pop,danko jones,train
+song_5240841f05f77ad838d23023,rock,elton john,train
+song_5245d9f12a84fdf7b4a30726,hip-hop,ja rule,validation
+song_525e5fcdb5f52b5810c0b775,hip-hop,akon,train
+song_52a3eaed5b152459b3be697b,r&b,r kelly,train
+song_52a46fef155a35c0c87da4bc,r&b,aretha franklin,train
+song_52d18a8a590c5326402839c7,country,keith urban,train
+song_530b756824cd778bb8d5335c,country,george jones,train
+song_5375b7646710925dea8af20a,pop,simply red,train
+song_53d479f9fa46436c6cf2da00,rock,black sabbath,train
+song_53f73953c0f57a31aec6fc98,r&b,sister sledge,train
+song_53fb5a2d01b9ed51ffab6769,rock,in flames,validation
+song_540e24d0ceff7e27b611e45c,r&b,toni braxton,validation
+song_54577521febaefdb2d425ef8,rock,electric light orchestra,train
+song_54aa78b81fdbd58db9829a57,r&b,barry white,validation
+song_54c5df53368ea1b831eaa8b1,country,george hamilton iv,train
+song_54d67e13ec402ff75a902e66,rock,running wild,train
+song_54e3b95ee22fafad475c2a87,pop,george michael,validation
+song_54ffbbab09a5633dc5c587cb,rock,alkaline trio,train
+song_55145cdda10e1a8a684b8d53,r&b,sean kingston,train
+song_55168a041aa06277479029cc,r&b,dru hill,train
+song_5518689adbc77069f581760e,hip-hop,reel 2 real,train
+song_556c9e722673a13dee057509,hip-hop,insane clown posse,train
+song_556e95b5cd8468d5b563171d,pop,take that,train
+song_55754b66d54821bb731d974d,hip-hop,ne yo,train
+song_558c83c6a8244bc0ebb1ce1b,pop,sammy kershaw,validation
+song_55cd95155d9496874d8d0e60,hip-hop,kanye west,train
+song_55da39679d30c94ffa061160,country,garth brooks,train
+song_55e87f4cf70a1f73ba83452d,hip-hop,jay z,train
+song_55f6d26ccf3f812ab5fed9c1,hip-hop,fort minor,train
+song_55f82740121321023a0b7034,r&b,love unlimited,train
+song_560b6bcc1cbc93e10db7dda2,pop,bryan ferry,train
+song_5610be40a77416692eb71cca,pop,emmylou harris,train
+song_562ccf2ac3e3de91b405eec6,r&b,tracy chapman,train
+song_567ed834ca861fa19db8febc,hip-hop,iggy azalea,validation
+song_568f46469755294a34fe2458,r&b,luther vandross,train
+song_5699d9b489449d094706d431,r&b,alicia keys,train
+song_56b795a57a7bdae24bce29bc,hip-hop,bone thugs n harmony,train
+song_56c42b0ebe958c4a4ee3fa95,rock,nile,train
+song_56d600d4de8c9f30842052d2,r&b,john legend,validation
+song_56f4a40265c84b84155a0681,hip-hop,fat larry s band,validation
+song_570f1d777da933ace80a7887,rock,papa roach,train
+song_573b3c97ac5684448e079f66,hip-hop,baha men,train
+song_575baa4a652e0d923cbad3ba,rock,entombed,validation
+song_57c813e749ec600d108d69c7,pop,pet shop boys,train
+song_57cfa2ab1f3aa5260d81a79b,pop,burt bacharach,train
+song_57f78bd323d1c0c076210674,country,trisha yearwood,train
+song_57f8dc55d29d613fc6f43b71,country,patsy cline,train
+song_583da25c7cb592b422c8ac3f,pop,clean bandit,train
+song_584962e6e1956eb359aa789f,pop,toto,train
+song_587415030bf75df3f4413433,rock,the everly brothers,train
+song_589208aa3312c0d59fa34f0c,rock,metallica,train
+song_58f5e47b0c268dd97515d7d3,hip-hop,jay z,train
+song_58f756e6639b3aa541d47af4,rock,franz ferdinand,train
+song_58f9d67530545fac3afb5ff5,r&b,r kelly,train
+song_592bbdb0b3a976ec18f37fcc,hip-hop,ll cool j,validation
+song_594959058cafbe5d751edfc0,hip-hop,black eyed peas,validation
+song_595369e019290e36a0a3bb50,rock,talking heads,validation
+song_59776262d646f0fd99c99b5a,rock,dimmu borgir,validation
+song_59802e560b1f842a8157e32a,r&b,boyz ii men,train
+song_5987a10d7b4d1c1552a1f143,r&b,sade,train
+song_59a42f4e254232e0316c39d5,country,ricky van shelton,validation
+song_59d9051864857a4e2a08cd40,r&b,color me badd,train
+song_59dd7ee06e680a8a9d1d5d27,rock,millencolin,train
+song_59e36b848c8495a8197c6a7a,rock,eric clapton,train
+song_59e4020b08ab4314842bddc1,country,the mavericks,train
+song_5a0c4b317ea81e6065d549a7,country,josh gracin,train
+song_5a34060e814072a8375e1899,rock,audioslave,train
+song_5a34378b042c6fb0ac674a0e,rock,korn,train
+song_5a64b862f120870c67a3deef,pop,tesla,train
+song_5a7a57d4a15f0b5a4f644b01,rock,elvis presley,train
+song_5ae213ba5ee7cc9a64dbc308,hip-hop,the notorious b i g,validation
+song_5b01cdda947ba9174af352b6,country,buddy holly,train
+song_5b05d557286a2210c53df54f,r&b,louis prima,train
+song_5b4be933166edd29c13c0a99,hip-hop,eminem,validation
+song_5b583442e754312b8dda35c4,r&b,jamiroquai,train
+song_5b8db2357b336f7b47f1a3bd,hip-hop,ludacris,train
+song_5c92b90f4db211d0b2f182d8,hip-hop,cypress hill,validation
+song_5ccf2d426f0a9810b11c5b37,rock,ramones,validation
+song_5cdc6e5f5ee4b95643fa7181,pop,paolo nutini,validation
+song_5cf0cfc0503f68f56bd76f74,hip-hop,coolio,train
+song_5d2ab3d9fa32201f066591e5,rock,hatebreed,train
+song_5d88433c8f8b069f40d2db9d,hip-hop,dc talk,train
+song_5d8f3e2fcfe5f7aba7137ba8,rock,aerosmith,train
+song_5d9ee5d1bfce149da606018f,rock,pixies,train
+song_5dbddef80fd9c48c9fc89b5b,country,conway twitty,train
+song_5dbf12d720c0c08a3f9abae2,hip-hop,akon,train
+song_5dd8f0321001af8f0571e7bd,rock,coal chamber,train
+song_5e482c51acf337b7aadba407,r&b,bobby brown,validation
+song_5e77adb042b17252081026a2,rock,lenny kravitz,train
+song_5e8271082f7f94e302007f91,pop,julie rogers,train
+song_5ea928fec428a24a6d2369ed,r&b,the jackson 5,train
+song_5eda0acf931d20d70527a6b0,r&b,the isley brothers,validation
+song_5edf9ca7d3f20bcc85b9ac95,hip-hop,twiztid,train
+song_5ef3c4931f5a87de248d0282,hip-hop,insane clown posse,train
+song_5f122ce5710e6cf1c53a59ff,pop,westlife,train
+song_5f1c33132e7d0b0029dece00,pop,johnny nash,train
+song_5f203902581c55ed83d55935,r&b,mary j blige,train
+song_5f2c354125574e83a08d8539,hip-hop,coolio,train
+song_5f4bebf83b310e6be6694930,hip-hop,ll cool j,validation
+song_5f921156b8f0dcae79efd5d6,r&b,barry white,validation
+song_5fc5064b936b98814b4d55a3,r&b,jamiroquai,train
+song_5fdf81edc4b340f3862142c4,country,david allan coe,train
+song_5fe97a052d1fbe5d38880e6d,rock,king crimson,train
+song_60744767b65b0c4743b1dedb,r&b,chris brown,train
+song_60c5141b3b14fbd672fee71e,r&b,al jarreau,train
+song_612892c5f598b4dfa4070797,pop,red hot chili peppers,train
+song_61ef07c10c9ca290c6e7941a,rock,van halen,train
+song_61fed512f1a65ce61182a7b1,country,reba mcentire,validation
+song_6201d01e205bef4266f7f7ba,hip-hop,plan b,train
+song_6212a2c9e938c293a9dee9ed,hip-hop,infinite mass,train
+song_6222eb36732ef979abd9ad1c,country,johnny cash,train
+song_625399348b10085138aab0c9,pop,the beautiful south,train
+song_628db729ff00ecc3a40f020a,country,miranda lambert,train
+song_6314f9a7692a215c83f79f7d,pop,joe mcelderry,train
+song_6362da9c1bba97edd9527074,hip-hop,eminem,validation
+song_63d63e176ef119d2e5eb8548,r&b,prince,validation
+song_63dee67d0343b7055ba87daf,pop,maroon 5,validation
+song_641830997c72b49856f75f07,rock,dream theater,train
+song_641f9b04fb7870d2848863af,pop,depeche mode,train
+song_6432c52649047e95b01a1789,rock,pearl jam,train
+song_648a90205a433f96b514c349,pop,our lady peace,train
+song_6490c5640a9280e0082581fb,hip-hop,flo rida,validation
+song_64f991b323b5881236a9572c,country,waylon jennings,train
+song_65299480b9a86048638b0964,r&b,aretha franklin,train
+song_654c5fb216619a7bd098d350,hip-hop,50 cent,validation
+song_657acaa6c602b9ff897df971,r&b,james brown,train
+song_6591d18b542edee14f53b6d0,country,george strait,validation
+song_65f6868e883a0aae8d40f678,country,ray price,train
+song_6609fc7eab25e479686267bc,rock,electric light orchestra,train
+song_6624dafb71f0f875449cd84f,r&b,the moments,validation
+song_6688ecac25835a2e834d00d8,rock,van halen,train
+song_668acd6fd940e0995b532bd3,country,george strait,validation
+song_668e810572c4a3d611328b91,country,patty loveless,validation
+song_6728c3509e56272bb14fddd3,pop,boyzone,train
+song_675a087dae7b0444ad943f18,r&b,prince,validation
+song_678d23727773c30203a55d98,pop,tom jones,validation
+song_67c2aecc2690a235b23f75a2,r&b,shaggy,validation
+song_67d957c14516687b895d6f0a,r&b,cover drive,train
+song_67dcff4593c1a20230e37f55,pop,lady gaga,train
+song_6820a9854587425f4dd80409,hip-hop,down low,train
+song_6839787bb9c9150e3322b495,pop,rise against,train
+song_68602edb7f547aeed290e70b,pop,pet shop boys,train
+song_6873e2b7dfce6311ce97c3ea,hip-hop,eminem,validation
+song_68790473df6a6596acda90e5,pop,barathrum,train
+song_68a867cee2be13dd699a8be7,pop,toto,train
+song_68e6fe38cb4d23ce64b2202c,r&b,otis redding,train
+song_69278f31d6386a1c7b2b9921,rock,frenzal rhomb,train
+song_69580776df664c39da989fdb,rock,symphony x,train
+song_69625d79a1dfdee324209165,country,anne murray,train
+song_696629081665a35ef57a830d,hip-hop,snoop dogg,train
+song_697bfdab1d960d7287add28d,country,rascal flatts,train
+song_697f71c8f08297feca6c1905,r&b,clarence carter,train
+song_69c036b1903efb44e3d2e548,hip-hop,elen levon,train
+song_6a6ef480db4a3634581881e9,r&b,patrice rushen,train
+song_6a802b457b8388e68d504b7a,r&b,vanessa williams,train
+song_6aa1c0a3e8c2d65b5f2bef79,r&b,fats domino,train
+song_6aabb0c8d56fa95906281d1e,r&b,etta james,train
+song_6ad5e7f20485f38ede2d1a77,rock,sevendust,train
+song_6afa69f47a8947bf699227de,r&b,the real thing,train
+song_6b0255a97af04429517338cf,pop,carole king,train
+song_6b2cd647b827c03b23dbfa9c,pop,bowling for soup,train
+song_6b5d2e88caea61924d6a19f3,country,little texas,train
+song_6b83405668dbaceef023c380,country,nat stuckey,train
+song_6ba4df11b8aad98fa15208e1,hip-hop,limp bizkit,train
+song_6bab23ec861004b9fcc6eab8,hip-hop,eminem,validation
+song_6bae7cf0b78f22ccf3710e7c,pop,pink cream 69,train
+song_6be3e035064892e7ff78dd3b,r&b,lionel richie,train
+song_6bed7e42370f5bcbc1685d49,country,darius rucker,train
+song_6bf4d005a35dd2755e3e8a79,r&b,isaac hayes,train
+song_6c17a4b65cfd2273484fe7ca,r&b,alicia keys,train
+song_6c788d1315d79d8450e14521,hip-hop,cypress hill,validation
+song_6cd9da2815b9f061e6eafb98,pop,trini lopez,train
+song_6cda406a545b22b078b93c5b,pop,sonata arctica,train
+song_6ce9aa9884fec00e04d8aa37,hip-hop,black eyed peas,validation
+song_6d0c9783bbca5ebaf9890928,rock,radiohead,train
+song_6d19a22f04b7f3e590fcd064,country,george strait,validation
+song_6d1a9ed59be02ec60a8e44a5,pop,ceelo green,train
+song_6d253b2f8e842c6da3c5e3f8,pop,missy higgins,train
+song_6d7fe3bb82ef093cf82c234c,country,elvis presley,train
+song_6de3f6d8dd2c467875e9edf4,r&b,george benson,train
+song_6e18af447fa4d56a4c32d753,pop,evergrey,train
+song_6e3c6b46072b265ca912ef38,country,don williams,train
+song_6e599d22c731a2c3b1b5e75b,hip-hop,will smith,train
+song_6e775942b497b85de527cfcb,rock,jethro tull,train
+song_6eb87fc8f46c1c75b14ec5ae,hip-hop,will smith,train
+song_6ec61fd9b3ac7f2c12f24ce4,country,garth brooks,train
+song_6ed3594b81aabecc3a081386,hip-hop,50 cent,validation
+song_6ed924bbf6e9cb8552a16aa5,hip-hop,kid rock,train
+song_6ee2d9e65684b59e4a91d8a9,country,the bellamy brothers,train
+song_6ef029c82dd449978fa607c5,rock,incubus,validation
+song_6f12ae2c245723818fb3725c,pop,asia,train
+song_6fabd7ac351d6628a846c56c,r&b,diana ross,train
+song_6fc08b1dfcfc9ef95d8ca693,rock,marilyn manson,train
+song_6fc92c20e8d3506fef11ce32,r&b,shanice,validation
+song_6fed48cec0d4c8d32a88bc16,r&b,stevie wonder,train
+song_702ab2b32a4654c14d48b29b,country,easton corbin,train
+song_70336b361ff87d3d764dce28,rock,blink 182,train
+song_70511a6a8d981f89dbee6819,rock,scorpions,train
+song_705ab8cff4f8d4ff9ac973fb,pop,john denver,train
+song_70707383c17b3b68e9d1862f,country,brenda lee,validation
+song_709724eba819ab40dac3f581,country,roy acuff,train
+song_70a687459cb7565b8f4f29bf,country,patsy cline,train
+song_7109ce88dee3d4823703ce58,r&b,village people,train
+song_712a4169b07edb8cd38d277d,country,lee roy parnell,train
+song_713915f4aabde303788d0f53,hip-hop,d12,train
+song_71decfb9af5d88a04917b05d,pop,poison,train
+song_71f80476e378ae583765b7b4,rock,ambrosia,validation
+song_7201b458cc5d10a62ebe807a,pop,david sneddon,train
+song_72185464f1223395786d4ab8,country,shania twain,train
+song_723b314b83e000c4dcc8db80,country,brad paisley,train
+song_72405a201730434598dbfc19,r&b,levert,train
+song_72a578bed6b959fdb3d318f9,r&b,sade,train
+song_72ca3e6e4fea9a72eed11731,hip-hop,ziggy marley,train
+song_72fae5afc7fac1fe0bc75557,country,willie nelson,train
+song_731e202f5576dceb2ee2f87f,rock,inxs,validation
+song_73367cc12bd3b0f55c89e851,pop,mi sex,train
+song_735c1c94b3f8836e43e8c9f2,pop,george gershwin,train
+song_7380d828c9967566a8fdf6fd,pop,richard marx,train
+song_7381f38467671dfa24adc35c,r&b,the sylvers,train
+song_738a5773bb39c38d0a3e8b78,pop,peggy lee,train
+song_73c1a1b5633111ea7d4bdd3e,pop,johnny diesel and the injectors,train
+song_73ca3d30b60ff8b5275780ad,hip-hop,mc lyte,train
+song_742fd34afa24887a2a733bf1,rock,passenger,train
+song_74c6c4adc28ea460f35fce3c,pop,rod stewart,train
+song_74ccc0cb18d81fdf8f70ff35,rock,bee gees,validation
+song_750808e8400df9e585c7f81d,r&b,r kelly,train
+song_7523c4a19edce7ea36d7085f,hip-hop,insane clown posse,train
+song_756a8edb6669bb5c8e9e3e92,hip-hop,kanye west,train
+song_75d72165e73e786ac7a29370,country,johnny cash,train
+song_75d7363262f4cb61902338e1,rock,blackfoot,validation
+song_75e0d498a6b543636258ce6b,hip-hop,eminem,validation
+song_760b3429d1ce45fade30ce7e,r&b,monica,train
+song_7666abef001badf796ea6fe4,rock,in flames,validation
+song_767f53bbaa06945f444a4813,r&b,donell jones,validation
+song_7682ef563adcf739ff17381c,rock,marilyn manson,train
+song_768a90727023e1a16caeda4b,rock,marvin gaye,validation
+song_768b91fc1813bc8b2eddb2b6,pop,manowar,train
+song_769cd700ac0f79eaf7327adb,r&b,aretha franklin,train
+song_76aaa425a114ba99d73c524a,rock,cradle of filth,train
+song_76c775a3607247d9b1225386,country,elvis presley,train
+song_76d3cd9da7e66a84d46a6e71,hip-hop,gym class heroes,train
+song_772158d54a40d1c6ad9b33f1,pop,gwen guthrie,validation
+song_772706826cb3bd987d9884c9,country,tim mcgraw,train
+song_7747ed1fc6468ad210ce998d,rock,dc talk,train
+song_778231e960462faeda78f810,country,tim mcgraw,train
+song_77aaf922c7e1a0a306c7eb53,hip-hop,sister act 2 cast,train
+song_77b866690d673b2eb7bc987d,pop,seal,train
+song_7824bac85acfcd1c9d4079b6,pop,fay lovsky,train
+song_782d29bafc3fe99adb945b35,pop,neil young,validation
+song_7886ed5c0f10e8ab354357f3,country,conway twitty,train
+song_78a06da1bf7a0a51f22336cb,rock,radiohead,train
+song_78cca9e0668065d746886687,r&b,akon,train
+song_78d04c88281ff1dbeea3315f,hip-hop,the notorious b i g,validation
+song_78e2773c7547c4bf944e62ed,country,don gibson,train
+song_792baa08250e8a84303dadf5,hip-hop,black eyed peas,validation
+song_7949af3abe877a91486ff604,hip-hop,beastie boys,train
+song_799e55906a772ef6c6c0aefa,hip-hop,ceelo green,train
+song_7a0fb0a8ee39ce3744f3993e,r&b,whitney houston,train
+song_7a3e083e5eb99d76b2da0cfa,pop,atomic kitten,validation
+song_7a42f1202ed0f0b458722b23,country,patsy cline,train
+song_7a763317a3f678eb95c18580,hip-hop,outkast,train
+song_7a77c57a10bbe43a4b0fcfcb,r&b,the isley brothers,validation
+song_7a8a5e89f560ada5e1690aea,r&b,kirk franklin,train
+song_7a95fd0dfc3d1843ac23d7f7,r&b,alicia keys,train
+song_7ac9fd07c3a89e96a7cf4a42,rock,creedence clearwater revival,train
+song_7b01b2484974ff1d6667bb36,rock,dream theater,train
+song_7b22598398a1d8f99f8b4a43,r&b,sheryl crow,train
+song_7b5d443220dd80f73d19248f,r&b,diana ross,train
+song_7b66dc9717d9b7fc8fddb62a,hip-hop,gym class heroes,train
+song_7bf9913181cb7399d5d6f916,r&b,brian mcknight,train
+song_7c1ef93c8a942015fbffbe63,rock,black sabbath,train
+song_7c4cb411f61b81ea1d9c142c,r&b,wilbert harrison,train
+song_7c8fa146b165fb95c4756597,country,johnny lee,train
+song_7ca6b793c6c9ee98f94799b0,r&b,childish gambino,train
+song_7cadb827c8d7344d63a699ed,pop,guy mitchell,train
+song_7cadba1ef12ade8df95b8d14,r&b,the weeknd,train
+song_7cc8673083db91c7c699f691,pop,status quo,validation
+song_7d114c89c92ffdfb4e0926c7,r&b,james ingram,validation
+song_7d3112fcc2a5f654c723f816,hip-hop,faithless,train
+song_7d4c59cfea2402245ed2b2eb,country,tracy byrd,train
+song_7daf8d9584afd2ed597a0660,country,jimmy buffett,validation
+song_7e30d18462b7ac2548f28cb9,hip-hop,fantasia,train
+song_7e31a962e225a3ee1577412d,r&b,aaliyah,train
+song_7e42c232b6d40523fad110d5,hip-hop,red hot chili peppers,train
+song_7e64f8d1f2dc43b130d16c0f,r&b,vanessa williams,train
+song_7e78bdb9c05d7c4a5c473aef,rock,pink floyd,train
+song_7e79b006c39d406abe4563d1,country,shania twain,train
+song_7e82a0e416372e2693289c2c,rock,blur,train
+song_7ec59b341c527d34cbe6b689,country,brenda lee,validation
+song_7ed4f70e41a7e6be7009a9df,hip-hop,bizzy bone,validation
+song_7ef7aad6be4217d15501d0ac,r&b,lisa stansfield,train
+song_7f109c0cafc255cf8e1a0e8b,pop,roy orbison,train
+song_7f179212327075db3abd1925,r&b,the floaters,train
+song_7f2b8d95ddaee5b8c049e14c,pop,spice girls,train
+song_7f5401dd47b309da144d8615,country,kasey chambers,validation
+song_7f6896d59944097d58cd72ed,rock,pavement,validation
+song_7f7243768d9c9dedc2cd8ee3,country,garth brooks,train
+song_7f767ee0c4e5a3a3b2c78417,hip-hop,delilah,train
+song_7f81817274e165641abc89f4,pop,boyzone,train
+song_7f82eb1d170b3a570fd6cc19,hip-hop,blaze ya dead homie,train
+song_7f8494a4cf6b9c4797fb46ad,rock,van halen,train
+song_7f88f46d9c11a8c5891a8ad0,r&b,amy winehouse,train
+song_7f98e82ad4b5042bcc9469c5,rock,black oak arkansas,validation
+song_7fb84ac771747e25e2b921de,hip-hop,the notorious b i g,validation
+song_7ff3ee09f3a64529ecab9c79,hip-hop,eminem,validation
+song_8000f3d575918b145730c63c,pop,n trance,train
+song_80189a94f880085a78797d09,hip-hop,eminem,validation
+song_8018aa83692b7a7019dc4f55,hip-hop,amanda perez,train
+song_808924bb41649a04138c2048,r&b,mary wells,train
+song_80e326345ae9dbbb2c229bc2,country,chad brock,train
+song_80e34011ddc995f72acc20b2,rock,mazzy star,train
+song_80fadb7903e5d75bcf2303b1,r&b,whitney houston,train
+song_811e2dfd9f6c74b0bc6f9dec,rock,bee gees,validation
+song_81611c30836a30f4d3e2f274,r&b,aretha franklin,train
+song_8164a4c32e177a114833c69e,r&b,kelis,validation
+song_81cc53d287a0df11efc18a4a,rock,dido,train
+song_81d34c47a27089dd56d82143,hip-hop,perry como,validation
+song_8232ac4ee5c17833807e03e8,hip-hop,eminem,validation
+song_82586601724eec874696b8d2,hip-hop,missy elliott,train
+song_82640d3ee63c31d80b320434,rock,strung out,train
+song_82a9c44826cf7451fbbf0536,pop,peter andre,train
+song_82cff1b5d6d70335944bc916,country,skeeter davis,train
+song_834b00709ac925483fd0edfa,r&b,chaka khan,validation
+song_83577ee8c213efab28322ed4,r&b,diana ross,train
+song_83625429dcf1d1b839981b87,rock,biffy clyro,train
+song_8376520469ae4da8af137d84,rock,blink 182,train
+song_8377f8274d4c1bb1bc7bc2be,pop,lady gaga,train
+song_837d051ad315dd96d84d9a35,pop,dream theater,train
+song_83986d71583177df61ba2dd4,pop,slayer,train
+song_83a7d4e26b0caca768b0ff40,pop,halsey,train
+song_83a9750c31bc8d9d872980ca,hip-hop,beastie boys,train
+song_83eb9b0b2cd950965203bb86,country,shania twain,train
+song_84059a0833642590f2657699,pop,elton john,train
+song_84f0d673481a4d02caf081e7,country,george jones,train
+song_85571d976e07066673dda1b9,country,taylor swift,train
+song_85aee3da67b9ce4e2d20fef0,hip-hop,snoop dogg,train
+song_863f5eff5892febaab3493ce,pop,olly murs,train
+song_86402c704b8b1b0cfd0731fb,country,elvis presley,train
+song_8665cbc4d7c3d06a29335012,pop,the beatles,train
+song_8685bc107483887679fb96a3,rock,the specials,train
+song_86868d754879dc8cd63b9b07,country,garth brooks,train
+song_869375b9ef96bb89c865ca45,rock,megadeth,train
+song_86b97510adad5a69f3d17ff2,pop,mariah carey,train
+song_86b9c2628a85a276877a18bc,pop,bob marley vs funkstar de luxe,train
+song_87301a6a158d7cf50db44057,country,buck owens,validation
+song_8733f7fcaa09afa11e28f133,r&b,stevie wonder,train
+song_87375cca82c7ab106736af43,country,travis tritt,train
+song_87814bae68dba2af8260d30d,country,jimmy buffett,validation
+song_87a5693c3ab311a7cf8b3285,country,billy ray cyrus,train
+song_87ae239680ada9399e572a82,r&b,dusty springfield,train
+song_87ccb941d866e03d2528acf8,r&b,stevie wonder,train
+song_884fac23ab4e470ed50641bd,pop,rush,train
+song_886445dfe8d259cb9abf206b,country,vince gill,validation
+song_886cc26bbe2da207d79df26c,pop,kylie minogue,validation
+song_8879c8de7d07a4a10e138268,r&b,mayer hawthorne,train
+song_8880f6711d11cee5570142f2,rock,nirvana,train
+song_888cf11d5f7afa9c5767a210,r&b,boney m,train
+song_88fe91c7f559aebe4f4c6143,pop,leann rimes,validation
+song_89110c9c18773f7c9fe90564,pop,ted nugent,validation
+song_89308e3919e29acba3a84ee6,pop,jennifer love hewitt,train
+song_89596f7ecf5fee7975aa4984,pop,diana ross,train
+song_89a63763b1f1291268c01a12,r&b,bruno mars,train
+song_89dee31670d6461082fd50bb,country,george strait,validation
+song_89e00e012cabc45349ad9921,hip-hop,eminem,validation
+song_89fe9c790b2afda839ffbf66,hip-hop,beastie boys,train
+song_8a016f43c02ca87581bec0fc,hip-hop,wyclef jean,validation
+song_8a54185dedc4dd2df33e89b8,rock,falconer,train
+song_8a5c023781084f73542100e5,country,elvis presley,train
+song_8a81ac78761714c28b3a4a94,country,patsy cline,train
+song_8a8d28b4a4fa673783791ca4,country,leann rimes,validation
+song_8aa54d498aebc6440e68e06c,r&b,simply red,train
+song_8ae8d7bfad6c0930e91df700,rock,queen,train
+song_8af954c06408b62432570fd6,hip-hop,lemar,train
+song_8afb22840ebc1c2200d9c9b6,country,don williams,train
+song_8b09efa15b673703c83a1daf,r&b,aretha franklin,train
+song_8b33bf185aa4ee3cb5339a06,pop,thomas tomkins,validation
+song_8b34babf0a40766e58b365d9,rock,pain of salvation,train
+song_8b4684d34508c24e1b259ee4,r&b,destiny s child,train
+song_8b760280dd43dbce65408218,pop,michael jackson,train
+song_8b7d5edda1fb04c66182d85f,r&b,marvin gaye,validation
+song_8b8873d2f66e2b3ebfb0224b,rock,lifehouse,train
+song_8b8a79bbe56a19b2472cdd0f,pop,kc and the sunshine band,validation
+song_8bb86ed31c413cdb6d88ca65,pop,extreme,validation
+song_8c5107451f68a1b56ce253ea,hip-hop,master p,validation
+song_8c79c79480cfb63f14ac5bc1,country,gary allan,train
+song_8cb2c26d6d2c757197779637,pop,evanescence,train
+song_8cc17ee9ca72579c1125bdac,r&b,barry white,validation
+song_8cf22dc10af2f7820199faf5,country,john berry,train
+song_8cff0fa1f31df8d6911c2a3e,pop,racer x,train
+song_8d10aa2cc3990efdc99fdd3c,rock,mxpx,validation
+song_8d12101737fc6f8161354647,hip-hop,lucie silvas,train
+song_8d8d03095efb5687547accee,r&b,brandy,train
+song_8d8f0cdf8c1c77d69e41b19a,hip-hop,jay z,train
+song_8dbc0852a58b93562fbc2eb3,r&b,drake,train
+song_8dc58c5f8cb2ca05e1a11604,pop,the chainsmokers,train
+song_8e019d53b8db9ce4251ca449,hip-hop,sister act 2 cast,train
+song_8e36475bc7cef5db3d065f2b,pop,natalie cole,train
+song_8e36cc8d3e4f98496b5cfe7d,r&b,shakira,train
+song_8e4c03b72b5246a428dcbd44,hip-hop,bloodhound gang,train
+song_8e99511a35156f9fde31553c,country,sawyer brown,validation
+song_8ea0d0e6a0588d0db7a0dd22,country,confederate railroad,train
+song_8eb3e0bbfb660e508f38a945,hip-hop,lauryn hill,train
+song_8ebfdbfed8851002c6e3f0a8,rock,rainbow,train
+song_8ef310b2fc59e3acbd0e18fd,hip-hop,eminem,validation
+song_8f64d8982de499e05a6e1f56,r&b,diana ross,train
+song_8f78dfdac49ea3d5936ebf96,r&b,anita baker,train
+song_8fd400d3e6c54de4898145e6,country,garth brooks,train
+song_90140a5027c18f4644fa3079,r&b,usher,train
+song_902c978df3bf7b42ceb5a4ae,pop,ed sheeran,train
+song_903ff2d1975a90f93a0725b7,r&b,prince,validation
+song_906295213a57f452ebd889be,r&b,otis redding,train
+song_906bb8e8462ee26fd24302e5,rock,opeth,train
+song_906f253426786fb43b690904,country,thomas rhett,train
+song_90814f698ae0d00c302523be,pop,the rattles,train
+song_909001d139a8a465590773ea,rock,the script,train
+song_9124721dea4c4379cd938139,country,taylor swift,train
+song_913f1fdb9a28014452831431,rock,american football,train
+song_9174f4ce3fcf254b1c58b326,rock,derek and the dominos,train
+song_9178d50ca114f1109606e4d5,hip-hop,eminem,validation
+song_918c7c557db68a2ac75e7cc8,rock,kelly rowland,train
+song_91e68fbcec9e8865a99f91e8,hip-hop,dmx,train
+song_91ef6bee65d8e15e3587d0d5,country,sheryl crow,train
+song_92091b5a07a7171daf681b0f,r&b,the animals,train
+song_9248c067522add0342935267,rock,rage against the machine,train
+song_9250ed916a80ab19fbce4ddf,hip-hop,linkin park,train
+song_9272250e3e949a78b49d6fb5,pop,rare bird,train
+song_92bdca9edae1086f38913d21,country,elvis presley,train
+song_92e99f91e87f14f5ec9360e6,country,steve earle,train
+song_93149275b687ee77f5d0109d,rock,oasis,train
+song_93281a326ec3b55fc38be0c8,r&b,mary j blige,train
+song_932a99249efc634fb9a43486,rock,disturbed,train
+song_9355cfdee383cc6f121d30d0,hip-hop,plan b,train
+song_93763cccedcee61376cda31d,country,johnny horton,train
+song_93b72d60393c68fcf78f79f4,rock,placebo,train
+song_93d863f7dfaa291ff660f8df,country,don williams,train
+song_93f3279b80a47367e5a12647,country,lorrie morgan,validation
+song_9427eb2000b763200f4733a1,country,conway twitty,train
+song_944219641193ed16ce98562b,pop,staind,train
+song_957fa291640b3eb3010b8040,country,john denver,train
+song_95fda42f3f2dd37403ce3c4b,pop,katy perry,train
+song_96653ed0c5ba8fa70a394cdd,hip-hop,mkto,train
+song_967d56b089a152080ebbff0e,pop,kula shaker,train
+song_96b3fd218592c6c1c4764b51,country,garth brooks,train
+song_96b5b16bfcd18d00e14818f5,rock,korn,train
+song_96cf33949bf1207526de6235,country,ned miller,train
+song_975758d0b8d2aa3f49157e6f,rock,placebo,train
+song_977559eb86efffa31e77f155,r&b,billie myers,validation
+song_97c29537d2e24dc405249e63,country,kacey musgraves,train
+song_97c333b750707eb9f93bde09,country,blake shelton,validation
+song_97d3404b763a5c4524b50b65,rock,iced earth,train
+song_97db44ea2c6af96047ebce0d,r&b,brian mcknight,train
+song_97ff32e5af82de752e93a954,hip-hop,black eyed peas,validation
+song_9881ef17bec3c573a602e226,r&b,mary j blige,train
+song_989e7404ea044dec6ab750b4,hip-hop,ne yo,train
+song_98d475b8191f9fd9ea4f6472,rock,immortal,train
+song_98f7c0593c33651ec3676181,rock,manowar,train
+song_996aea798ec3fb49b500a4ce,hip-hop,rage against the machine,train
+song_9985b624185d2a7bb2875974,r&b,isaac hayes,train
+song_99e4afabab2c0bbbe2b44c01,hip-hop,eminem,validation
+song_9a001dc9c348a78929aad9d5,rock,the tremeloes,validation
+song_9a0776d4e084ad020481ab11,pop,patsy cline,train
+song_9a90be66d1e5db8fb2fc85a2,hip-hop,eminem,validation
+song_9a9a41fa950aedff745eb296,r&b,tavares,train
+song_9abae62b635456ca121350b4,pop,james blunt,train
+song_9ac66fae97d2e8e9f053a566,country,alabama,train
+song_9afc4590eec6812db88c13be,pop,devo,train
+song_9b32501efa434a27250d1c1a,rock,garbage,train
+song_9b346403b547c15724c4203f,r&b,r kelly,train
+song_9b8e66f0cd3cf0f828b5fbfc,rock,paul simon,train
+song_9b937118b30756f4453eaade,rock,blink 182,train
+song_9b967a43a781a6719c736c5f,country,elvis presley,train
+song_9bb3314566e47335dec0317f,rock,my chemical romance,train
+song_9bbae3d90dcfd9d3baa81ace,rock,funeral for a friend,train
+song_9bc6f91e1fc3542342fc31bd,hip-hop,the notorious b i g,validation
+song_9c2d0778d5df45ca33382e11,pop,madonna,validation
+song_9c2eb65b2b00e5192a6c9859,r&b,aaliyah,train
+song_9c8abcacc2553ccc778424a6,r&b,fats domino,train
+song_9cb4a7dfbb7a3ecf29d9292f,rock,hammerfall,validation
+song_9cc364fd24632930a89e2bfd,country,hank williams,validation
+song_9ce2933a68ec0f87ad5c226d,hip-hop,eminem,validation
+song_9d71298998414062c09bf3db,hip-hop,eminem,validation
+song_9d87fa0098b26298c73facdd,rock,soundgarden,train
+song_9d882db2f4014d1e42928e40,pop,the bells,train
+song_9dfc87bd769c7d45d3120128,r&b,ceelo green,train
+song_9dfc976382a69ab019bc0d35,hip-hop,outkast,train
+song_9e2d5200c9779fce1cb4e1f9,r&b,otis redding,train
+song_9e3a58bdfba8f2decba5001d,rock,elvis presley,train
+song_9e40f5aa7c686d2fdefbbfd5,rock,cannibal corpse,train
+song_9e6c55d20ccb114ac9d06585,rock,bryan adams,train
+song_9e7247f500406cd2dd98ff9a,country,alan jackson,train
+song_9eaea153009e3eaf9ca13038,hip-hop,afroman,train
+song_9ece8e882d04273985b4c8ed,hip-hop,ice cube,train
+song_9ef4027e952c14fca1e43100,r&b,usher,train
+song_9ef76ad63ee9203ba443e9fe,pop,phil collins,train
+song_9f03428461f0ad000568b622,rock,system of a down,train
+song_9f2a7327ae2efdc9cad04f24,rock,a perfect circle,train
+song_9f477b68ff34a01df68b6db4,hip-hop,skee lo,train
+song_9f4d1d6372e414fa44a8c74b,rock,jet,validation
+song_9f4f5b5be7718aac876fba83,country,john denver,train
+song_9f65a8649d0f97f557672692,country,chris ledoux,train
+song_9f972757b82491570e1eb577,pop,roy orbison,train
+song_9fced1dd4a7d573f941eaacc,r&b,curtis mayfield,train
+song_a0069cc7be4b0e8d5bf10187,rock,porcupine tree,train
+song_a009d92338893548499606f5,country,gretchen wilson,train
+song_a06a48567bb9d072da271520,rock,good charlotte,validation
+song_a0808a37426b08c9b9936b94,r&b,kelly rowland,train
+song_a098e6612e54c217b2fe981d,pop,jimi hendrix,train
+song_a09f5465fd7cbdaa4b03b387,rock,nirvana,train
+song_a0da758dfe3ad106ee7b2f68,hip-hop,mel brooks,train
+song_a0de936cbad84f089de5b875,r&b,the jacksons,train
+song_a0e0879f43fbf89b191b105b,country,patsy cline,train
+song_a0ecf6983edc75c5200c8f74,r&b,craig david,train
+song_a0f6c6c74202ca28ffcf9d3d,r&b,usher,train
+song_a14ec8213510bed4d27681da,country,brett young,train
+song_a15310c608f88cf8e0bafa14,rock,train,train
+song_a180839298b70a11ee90403d,r&b,r kelly,train
+song_a236d443bc8fa9f6bcdc2a2e,r&b,heatwave,validation
+song_a259b2c2df87303110851d9c,rock,gamma ray,validation
+song_a2d7ad41f3959243bafd8caf,country,dan seals,train
+song_a2ddb483dd0b1a279ff14f4b,pop,halford,train
+song_a2e2b145bbc3c41062e09f4b,rock,kreator,train
+song_a2e6763852f882b116de3798,rock,dave matthews band,train
+song_a307d52619f295495af65a1f,pop,s club 7,validation
+song_a369c218fed0208d77bbc96c,pop,snap,validation
+song_a37ecbc09464c1d9962ade01,r&b,shontelle,validation
+song_a3f69c3760b424b04f550ff2,hip-hop,non phixion,validation
+song_a40a69e9b9304b64c25c8ba3,r&b,jennifer lopez,train
+song_a446e6a471bbe21829a84e68,rock,bullet for my valentine,validation
+song_a465aea76415858cff488f1a,rock,slipknot,train
+song_a49a430ba8d9f899118090a6,hip-hop,black eyed peas,validation
+song_a49e34afad9c14d4a1729b58,pop,echosmith,train
+song_a4de2b804422bafc78609667,hip-hop,fury in the slaughterhouse,train
+song_a5544e1c8ecad42ac6bd3a46,r&b,boyz ii men,train
+song_a57e46544899e5bb5b8b4790,country,randy travis,train
+song_a5c12188a13370ca6ad7c1bb,hip-hop,arrested development,validation
+song_a5da078a613516c6c945a657,r&b,the drifters,train
+song_a5e413d8a7063afe75648087,r&b,debelah morgan,train
+song_a61d67fed38c0d9e0abc166d,country,johnny horton,train
+song_a625e04ed231ccaf7a647021,country,george strait,validation
+song_a63a313ef38458cb0eb90639,country,willie nelson,train
+song_a65f470c6c1759c384a3025c,rock,switchfoot,train
+song_a69c9fd80337e45ad3643936,pop,carly simon,train
+song_a7060c9d334e15c65e87e707,country,lefty frizzell,train
+song_a739da8f60073b65f81288ae,country,kenny chesney,train
+song_a75f83eb07d27c4b4153d1c4,hip-hop,flo rida,validation
+song_a7a7d03fb2accf5bba32b099,hip-hop,mattafix,train
+song_a7aff28d9a24e9a2a8cff0d1,hip-hop,dr dre,train
+song_a7e8dc8cc75c6d87aec56f54,country,alan jackson,train
+song_a7f9b4666ad94d6705f2733b,hip-hop,naughty by nature,train
+song_a856d6ff46977de85929c346,r&b,the marvelettes,train
+song_a85e889b9de9afe78c1052a2,hip-hop,dmx,train
+song_a8c7df87f165df9a88eac4b4,country,diamond rio,train
+song_a8d3546ec0ff44e32032e4e5,country,johnny cash,train
+song_a8d621359ddbc9ad5ae9e1f3,r&b,commodores,train
+song_a93b415c821c2312f3bd11e2,rock,bad religion,train
+song_a95b3832811bfd9fb020760b,pop,pet shop boys,train
+song_a98ede519de38086639c92dd,hip-hop,kurtis blow,train
+song_a9957657f450f602f6acabc2,hip-hop,manu chao,train
+song_a9ad44b1a03d1e2f4f5c055b,pop,the monkees,train
+song_a9b24b7f6cac9cef5998b19c,rock,u2,train
+song_a9fbc5fc3698ce01932a0e04,r&b,wham,validation
+song_aa12fbfa4932acf5bd1c3b41,rock,supergrass,train
+song_aa3eb6c880996aa199f1a9d2,hip-hop,ne yo,train
+song_aa4f99cf26d7d6a2309de5d5,pop,timbaland,train
+song_aa661cd567ae8e42721229c4,rock,evanescence,train
+song_aadc49b2941f08bd1b004c8d,pop,jax jones,train
+song_aaf178d69f1ea847af0da453,r&b,beyonc,train
+song_ab04bd208d48c40defe5f9e6,hip-hop,beenie man,validation
+song_ab1b3eef57b66718a7523244,rock,the script,train
+song_ab2264652e69c0c320d61e56,pop,steve brookstein,train
+song_ab36a70d0c352b567bfe4bc1,r&b,patti austin,validation
+song_ab3a245039e20a7dac003d4d,hip-hop,blackstreet,train
+song_ab3c52045a3c29f63c822f8c,r&b,dionne warwick,validation
+song_ab5871dfeea908e99e504cf6,rock,helloween,train
+song_abbb2e1769daa9e0fe606c12,pop,donovan,train
+song_ac0a3f0d6e2a1b9d565a43da,hip-hop,eminem,validation
+song_ac0ff944b7b0a1c8528c82b7,hip-hop,cypress hill,validation
+song_ac4dd1926e289c2e3724ce3d,country,tracy lawrence,train
+song_ac4dec02c800ad840fa004c3,rock,light reflections,validation
+song_ac5cb23ce0a71a20898d37bb,pop,howard jones,train
+song_acd364d42b26495a4144c4c0,rock,rhapsody of fire,train
+song_ace6416e9129b1cb3d152094,r&b,diana ross,train
+song_ad1595043af23691baca1dbd,r&b,swv,train
+song_ad232c34952428750f6514a1,rock,queen,train
+song_ad2b83b486d58b03d2742a73,country,mark chesnutt,validation
+song_ad396fcb1c4758ba77c88d0e,pop,take that,train
+song_ad3994da8f97e11eb6669fdf,hip-hop,timbaland,train
+song_ad4345c6556f19707dc48334,rock,marillion,train
+song_ad4f7894d384f88f147a12a0,rock,millencolin,train
+song_ad52d191837ac342f61acd1e,country,anne murray,train
+song_ad8787cc5664e46ac8491c33,hip-hop,coolio,train
+song_adb8a6c0d344ec6f1a11853b,country,steve holy,train
+song_ae1b3605b95c5f1b4a14e990,rock,the beatles,train
+song_ae2bea4e7742eee9c30252de,hip-hop,twiztid,train
+song_ae36bc5a1917212d38bae609,r&b,whitney houston,train
+song_ae3c491cf19f3a4c46b5e8b1,rock,bruce springsteen,train
+song_ae3eaf54a7f811b8257fbfc1,pop,the grass roots,train
+song_ae5b42a4266c254cb03e8ae2,pop,johnny winter,train
+song_ae869af2bd4630bb257d4948,hip-hop,eminem,validation
+song_aebbd1724f02975b30cab0e7,r&b,keyshia cole,train
+song_aedcaab1deff2973f9ea2390,hip-hop,freak nasty,train
+song_af61cee041fed19e07c4b4b6,pop,david gates,train
+song_af6d42cc35edfa8ac430a6c2,pop,lenny kravitz,train
+song_af789af48170a483c5eb9463,country,chris stapleton,train
+song_afaab767e812daa9c277c9c6,pop,simply red,train
+song_afb1b4931ae920757681ab94,country,george jones,train
+song_b031922825a0aacce6e20d11,pop,will to power,validation
+song_b037031a92748dcadc340643,rock,symphony x,train
+song_b03ef3bb069c2a95456bb55c,country,dolly parton,validation
+song_b043916165762f3c25c7c14d,pop,godspell,validation
+song_b073b2c4ff73e8801e387f2b,hip-hop,mystikal,train
+song_b09cc25e81f6b97d1fb8899c,country,george strait,validation
+song_b09f99d0f885b40a8519406f,r&b,adele,train
+song_b0be27067884f951b54be76e,country,johnny cash,train
+song_b0e640b851d06baaa221e868,r&b,quincy jones,train
+song_b0ea149708b87ff0700d7c29,rock,iced earth,train
+song_b149b204959cd916ddc666a2,rock,muse,train
+song_b1795b5c488d5872cf2428c2,hip-hop,bloodhound gang,train
+song_b19893ce50531f7d06f44e56,r&b,the isley brothers,validation
+song_b1d087963848ac383f6de103,rock,misfits,train
+song_b200d714b7efb9bfdff2b012,hip-hop,afroman,train
+song_b209bdd891e01ad7f5f04ced,r&b,brian mcknight,train
+song_b220ceff33f72518bfba14af,pop,guy mitchell,train
+song_b224634572c104aed8746816,hip-hop,eminem,validation
+song_b24f54877f20b12d4c2f62fd,hip-hop,insane clown posse,train
+song_b280c9b1f92f8bb9dc2e75ef,country,kris kristofferson,train
+song_b2c85a19cd4920c7326f9e07,rock,darkthrone,train
+song_b2f1807558c35d41e92a51f4,r&b,groove theory,train
+song_b2f81dc491f1dc7a9241f65f,r&b,monica,train
+song_b31fe31466503fcaa667f42e,country,george strait,validation
+song_b320e808c51f48470022b022,rock,bryan adams,train
+song_b380648166d4878f3f0178e3,rock,crowded house,train
+song_b3904b2ec2c1ec44fb69f0e4,country,lonestar,train
+song_b3fd4ed8cc6ca95182a6665f,hip-hop,lmfao,validation
+song_b41e6727cb7a23684f69b6ba,country,clint black,train
+song_b426f371badc37518bc06ecc,hip-hop,mkto,train
+song_b433adb544e5fa6d3476a128,pop,a flock of seagulls,train
+song_b4738ec7c47f40609812b40a,rock,unkle,train
+song_b4981184e87af68d1694296b,country,carrie underwood,train
+song_b4aef6d4e2ea717d55dc8ccc,r&b,bill withers,train
+song_b4fe8124179ffe34d6fcb924,pop,death angel,train
+song_b53df9ac1b5be817f7c1a52c,rock,relient k,train
+song_b56adbeffbb45c4ee513262b,pop,paul mccartney,train
+song_b57c7c8678efb1b65654e1f5,hip-hop,c block,train
+song_b5b5003b9a8174b039667035,hip-hop,beastie boys,train
+song_b5bfab56e538c9e4011a68b6,r&b,madness,train
+song_b62a0b7bf07b8736c16dd37f,country,tom t hall,train
+song_b62ae254e980393c86f832ed,r&b,percy sledge,validation
+song_b64671c47a5041691e2c04f4,pop,jon english,train
+song_b64b8f3173df93b7dd3b522d,pop,freddie mercury,validation
+song_b64d6c353ce6e233b20d58f3,r&b,sly and the family stone,train
+song_b66de69ecc2470099bbc7c12,r&b,bloodstone,train
+song_b671fb9ae151738c6cfa8353,hip-hop,black eyed peas,validation
+song_b7026106356ccd13f0ece594,hip-hop,insane clown posse,train
+song_b70a7c58d386602b05a4ec23,hip-hop,lil wayne,train
+song_b72f5310d9c04e6eb7e8a226,rock,sentenced,train
+song_b780beba15dbba2d1ed0bfe4,hip-hop,c block,train
+song_b7ab6ad15e89fb9c4a4db887,hip-hop,lmfao,validation
+song_b7cab266a584f5c0d5b7719f,pop,birds of tokyo,train
+song_b7f4943a247e2fd754e99cc9,pop,home town hero,validation
+song_b87daf1d854b0cbfde38fb8f,pop,the hollies,validation
+song_b8879bb2c748190fe38b0eed,rock,dimmu borgir,validation
+song_b89f1f18be9548f0efd1ac41,country,delmore brothers,validation
+song_b8b53ab48848cb931fb0d0d6,pop,manfred mann,train
+song_b8b59f1d497793dd2a2b7633,hip-hop,eminem,validation
+song_b8dd0b1bc2fb42155d11a86b,hip-hop,dc talk,train
+song_b901465878500c584732424c,hip-hop,richard hawley,validation
+song_b90a8111069c1ef91739cc33,pop,ariana grande,train
+song_b96400090997c1e3b1c0e49c,rock,deicide,validation
+song_b9a18bae723e4a681f6e30c0,rock,the mindbenders,train
+song_b9a4e4d75652a04325cdded5,rock,sonata arctica,train
+song_b9bf8a0a925f80f02701db04,rock,steve vai,train
+song_b9efda4ec514288b24f55ee7,country,garth brooks,train
+song_ba033a6445d0918b761eb081,rock,portishead,train
+song_ba29013cc9c62ecba85c20e2,country,florida georgia line,train
+song_ba35531666c48e86cdbbffac,hip-hop,down low,train
+song_ba528d6fc68bd6c080dad1df,r&b,john lee hooker,train
+song_ba6705fc802a4594203455e2,rock,oasis,train
+song_ba67948176228cdd4a42c68c,r&b,dennis lloyd,train
+song_ba691648b5811d19a6bc86be,rock,aerosmith,train
+song_ba8615dddebf7f6b515c7f3c,r&b,sade,train
+song_ba91146daa70364d7ed44eb9,rock,america,train
+song_ba9c456b69b4c2925c4f8545,rock,t rex,train
+song_bb4b43e7cf68564ea4c5023c,r&b,surface,train
+song_bbc4c05c76b55637abe2da1c,pop,leona lewis,train
+song_bbd00aaf5c137f6ae027402d,hip-hop,quarashi,train
+song_bbd64c7b96234ee1294311df,hip-hop,tlc,train
+song_bc4fe6d44304641eeaaae98d,r&b,keyshia cole,train
+song_bc5dd29291fb2b5ba6e79136,hip-hop,crazy town,validation
+song_bc7e35626f1af351e3f5d22e,hip-hop,mystikal,train
+song_bc95d43360713a5087cb3d54,rock,immortal,train
+song_bcc11ccfe4540cb73fdb89b0,pop,linkin park,train
+song_bd332f835305f3f78a09634c,hip-hop,ja rule,validation
+song_bd462a684daa525a17f2f880,country,toby keith,train
+song_bd543cf34c982baf888294a2,rock,pink floyd,train
+song_bd56a6126feade1b369e5c86,pop,lou bega,validation
+song_bda61fbbaf227a713f0e30dd,r&b,destiny s child,train
+song_be2b046164c0c8bbeb0da0dc,r&b,aretha franklin,train
+song_be52fb83318c3f9b6a39fa61,rock,antiskeptic,train
+song_be79b1fdbc26356c09705053,pop,the kelly family,train
+song_bea5eedab67009f76d37195a,hip-hop,snoop dogg,train
+song_beb1c9eca38e55b569e2ab26,country,lorrie morgan,validation
+song_bedafe5d777c7fbb55ddb483,pop,eurythmics,train
+song_bf1a63eb6e2df2ff394c45ca,country,elvis presley,train
+song_bf2a115d4322f8116810b518,pop,nat king cole,train
+song_bf35ab604f4455d0189f0601,country,tracy byrd,train
+song_bfa1b659cca96f3008d769c2,pop,status quo,validation
+song_bfb1f2560ec648e618ca6dc6,country,elmore james,train
+song_bfd06f821dc384964dbe54a9,hip-hop,plan b,train
+song_bff58fab472791dcd191ba05,country,anne murray,train
+song_c015e03fe6782a06af2a98a4,pop,suicidal tendencies,train
+song_c048176c0443a6a5b70717c9,country,hank williams,validation
+song_c04a9bfc2859601e60dd0ead,rock,misfits,train
+song_c058671b518e1121c32518cb,hip-hop,warren g,train
+song_c075e6a15c9c90c6e5e29eb0,country,brenda lee,validation
+song_c10b4a69704f9a8cb039f1e5,hip-hop,the notorious b i g,validation
+song_c17d41c6a127406debafb281,hip-hop,bloodhound gang,train
+song_c1c197575040f9946f953db8,country,shania twain,train
+song_c217b7491ce22ded7d37928f,rock,sheppard,train
+song_c2317c45ab3dd31e3ceb5a16,country,perry como,validation
+song_c236764126b66e69eb682651,hip-hop,omc,validation
+song_c2465c4187d101ddc22eb445,country,sam hunt,train
+song_c28b890043b133da9b203c7a,country,brad paisley,train
+song_c29a1c55128ea13dc723ad42,r&b,the hues corporation,train
+song_c2d3746de9dce82d5a525048,country,keith whitley,train
+song_c2dbf1ea2596f0476f61d16d,country,billy ray cyrus,train
+song_c2e2bc81e72431548d66c70f,rock,breathe carolina,validation
+song_c2fe04be121e903b3f7886e8,hip-hop,dj bobo,train
+song_c32046ceba0652c02e257b06,rock,kyuss,train
+song_c3293306a4a38508a3e853ee,r&b,janet jackson,validation
+song_c34699b032e6fe69811d6c39,hip-hop,shaggy,validation
+song_c3505683232665952e262a57,hip-hop,post malone,train
+song_c3df1bd1623f35abf6836cf3,hip-hop,50 cent,validation
+song_c45abc97ee120831df00b725,country,dwight yoakam,train
+song_c45cecb9fe830f9f63524e9a,rock,kiss,train
+song_c47104fa70a7aa885b05f24e,r&b,stevie wonder,train
+song_c49a02f2871715998a327d68,hip-hop,missy elliott,train
+song_c4b309619a6f567b7b23c516,r&b,timmy thomas,train
+song_c4d3cce85428f28339288b16,r&b,marvin gaye,validation
+song_c4f07adb1b71c364aa6852ab,r&b,luther vandross,train
+song_c50d2cb0d4d738028339d8d4,r&b,joss stone,train
+song_c5289139e8455bc79ce8c3dd,r&b,whitney houston,train
+song_c5a91abcc60f6f2dc895a5df,hip-hop,etta james,train
+song_c5effe4b822c022cd4c1fd37,country,travis tritt,train
+song_c60675e2f9c4aeffbf070510,r&b,usher,train
+song_c61323b38aaac2d962dad790,hip-hop,ja rule,validation
+song_c62384352369f0080f7b24f9,country,chris ledoux,train
+song_c649bd051f6224b2c2fc950a,hip-hop,50 cent,validation
+song_c66a382e419333fb22349c32,country,george jones,train
+song_c693a3dc400aba7dc682741d,hip-hop,dmx,train
+song_c6cd6d30d8c5430bf23d7729,hip-hop,ice cube,train
+song_c71324443fabd5fd5d6ff835,r&b,imagination,train
+song_c71a525820ea75d487d922f5,pop,koreana,train
+song_c72aca70c280620a552c2ce6,r&b,brandy,train
+song_c769ac6e1c3396040dbdea21,pop,vanilla ninja,validation
+song_c77c11f38943ac80c100994f,rock,pain of salvation,train
+song_c787e48ff0907d4460b69935,hip-hop,madcon,train
+song_c78d99ed1e90f4eeea9eb5ad,r&b,sade,train
+song_c79497e893c4df1f7de674fd,hip-hop,dr dre,train
+song_c7c712222be161e7dbc23e9e,country,george strait,validation
+song_c7ccd923cd803912046150b2,rock,alanis morissette,validation
+song_c82963d8cd5c83323980942f,country,steve earle,train
+song_c83b5fefc7d8c7d6766f05ca,hip-hop,sublime,train
+song_c846f52881a29218adacd755,pop,lady gaga,train
+song_c8a01b9f5ecd580fa3009e11,hip-hop,chingy,train
+song_c8d2bd969db7d935a7eb198c,rock,electric light orchestra,train
+song_c8de2c2e5aa44873b66d70b4,country,anne murray,train
+song_c90d752886390523b180b238,rock,arctic monkeys,train
+song_c90eb20db0bd982212a31744,country,taylor swift,train
+song_c94143939dbe6310854e0d57,rock,red hot chili peppers,train
+song_c96807516735ffc0f42d8b17,rock,modest mouse,train
+song_c97777301e6eeab904d68c35,hip-hop,fort minor,train
+song_c9827d0fa14bf13612fc3159,r&b,midnight star,train
+song_c9c3f15eaad1e9a5c34e96a8,pop,van morrison,train
+song_ca3800baa76a3789bed53402,pop,2 brothers on the 4th floor,train
+song_ca46de4b4df61645f1bd8ea8,rock,counting crows,train
+song_ca556903ea91a705629c8334,r&b,chairmen of the board,train
+song_ca6f1c63e18db206c01be6db,country,lorrie morgan,validation
+song_caa0dcf436a0b78a229aec0b,rock,marilyn manson,train
+song_caf5d10b903103273f6066a1,country,thompson square,train
+song_cb1b7d0f9d187fc1c218a840,country,alabama,train
+song_cba5722c5830d7e3f50e420c,rock,nightwish,validation
+song_cbba96dd99cf04b3a83ac619,r&b,george benson,train
+song_cbd6464069e50e528d90c130,rock,cannibal corpse,train
+song_cc1765d527f05db874690df8,country,kenny chesney,train
+song_cc1bf604a024e5685f7ef4a5,rock,angra,validation
+song_cc7f407d4358b7e46e78c583,hip-hop,black eyed peas,validation
+song_cd17f9f072854a31bfd39083,country,carrie underwood,train
+song_cd704d2d866c0590c15aacc2,hip-hop,pitbull,train
+song_cd862d802b352cdbfbcaa3f0,pop,they might be giants,train
+song_cd8f5e04a8092c043ee816a8,rock,rush,train
+song_cdaf07cd5fb2c0111f7e637c,country,george strait,validation
+song_cdc6e17f7c88654d265a3328,r&b,alicia keys,train
+song_cdcf7cce4a434067a5da0fbf,country,garth brooks,train
+song_ce23ef18c255cb6025cfb29c,hip-hop,daniel merriweather wale,train
+song_ce33448833d78e9bbdd0c887,pop,fleetwood mac,validation
+song_ce49be0bb97f3a227037352b,rock,bob dylan,train
+song_ce76f0d43652b33bbd343553,r&b,aretha franklin,train
+song_cee322c100f696f71c8a472c,rock,goanna,validation
+song_ceeaf972f105f5967ce80ec1,rock,green day,train
+song_ceff5389b6d3347966392c9d,country,tim mcgraw,train
+song_cf109d8762af1aee1665a637,rock,operation ivy,train
+song_cf5476e0449e5993db5216b0,country,hank williams jr,train
+song_cfa621af815d8f8a29875872,hip-hop,dr dre,train
+song_cfd4a8650e836897960f9a9a,country,willie nelson,train
+song_d0254cd6a409cfe6812016c7,r&b,prince,validation
+song_d05e6875d8e8fbd3d6660b87,pop,kate bush,train
+song_d05fb224013894170b4b6a0a,pop,fontella bass,train
+song_d081b0ddbefe2953e3141ead,country,leann rimes,validation
+song_d0e94fe410f801356a18fa52,r&b,katie melua,train
+song_d1638fc388d159316d06119e,r&b,lionel richie,train
+song_d177a229f76fcd2d0b23e7f0,r&b,chaka khan,validation
+song_d17e7df4b63eee9d9a563eaf,r&b,maxi priest,train
+song_d1b6c275afdc44274970b7b4,pop,depeche mode,train
+song_d1f506d2de2be9947d8bc445,pop,sister hazel,train
+song_d29bdbd1f110f5e01f6c19a6,r&b,roberta flack,train
+song_d2f6f65039c056cb5b86daea,country,sugarland,train
+song_d30aefcdf1243265c710d0fa,rock,bruce springsteen,train
+song_d3661222fb6158a553d78ce8,rock,starsailor,train
+song_d39a25af5efdc3a5c7fccbae,pop,mariah carey,train
+song_d3ba05a1dea92f0834cdcfe7,country,little big town,validation
+song_d3d07e948b93ab73cad57385,country,buddy holly,train
+song_d3d8a6adcecf139926bebc86,country,emmylou harris,train
+song_d427890232199b663742d3ac,country,eddie rabbitt,train
+song_d44819d965503f9f31758d33,hip-hop,twiztid,train
+song_d4817b1f9f4c804cf9c3f142,country,elvis presley,train
+song_d4b1a6cd1dcc882979f75889,hip-hop,dr dre,train
+song_d4cacf682b9ae615070265ce,country,garth brooks,train
+song_d4caf40c44294fae42ff77d2,country,bill monroe,validation
+song_d4f8c57cb1ee5416c9e70701,rock,fates warning,validation
+song_d5032127ab2c59250d6e9de1,hip-hop,lil wayne,train
+song_d5114b8cc372b8a729079edf,rock,u2,train
+song_d53b38941908dfec390179f3,rock,within temptation,train
+song_d5c39aa4fe904b144f757728,hip-hop,salt n pepa,train
+song_d5f99e49568285190d96f035,country,martina mcbride,train
+song_d60362f6eef7a4d3a3e348f0,country,elvis presley,train
+song_d60d61a20f1709bc899d3050,country,anne murray,train
+song_d622c8fa47f3a8720e116c23,pop,george benson,train
+song_d65ebd54ee7ea1fea5993763,hip-hop,eminem,validation
+song_d6636f365dbc1e4871884c9d,hip-hop,limp bizkit,train
+song_d6c208a1eb404d7451680d85,country,brenda lee,validation
+song_d6d0ab8fd9fb448e232ef155,country,alabama,train
+song_d71d1ebb4356401f74e4f902,pop,modjo,train
+song_d738bd07d5f1eb179776b922,country,martina mcbride,train
+song_d79aae16671939f4daa18b87,rock,porcupine tree,train
+song_d7d8917dfbf607aac7ce9d5b,pop,iggy pop,train
+song_d7e6ad80717feba5a13bc656,hip-hop,war,train
+song_d7ebf06e18f4fbddd468523d,rock,paradise lost,train
+song_d7f4ddfcb4b9384863d0da57,country,don williams,train
+song_d80ebf018d49c49cba3227d9,pop,rise against,train
+song_d82ffd60a750653aa6bdc1fc,country,george jones,train
+song_d87d99f8ec3b7e91e29b0c83,rock,fake,train
+song_d88b63c241e5e9fe01cda0a5,hip-hop,snoop dogg,train
+song_d89a98e3dcd59fc592acd2b2,r&b,sade,train
+song_d8b01eb5a690d70176abc487,rock,sonata arctica,train
+song_d8b37696d940becc7f2a775f,rock,iron maiden,train
+song_d92271caba0ec878cc49766b,country,miranda lambert,train
+song_d98a7de1139919939f5827da,r&b,janet jackson,validation
+song_d995b3922924e2284f3201e7,hip-hop,anathema,train
+song_d9b3871d2046a984871b8ee8,pop,rita coolidge,train
+song_d9c6394b2cb4afc2c7aa1d7d,country,alan jackson,train
+song_d9d2dd0cff7e410a5c714f9f,pop,depeche mode,train
+song_da3a5ed67d3d146de658fabb,r&b,otis redding,train
+song_da439f96841b6e5ebc7c3072,hip-hop,salt n pepa,train
+song_da743da47a3581ec2a8feab8,pop,don williams,train
+song_da7b4134f76dc4b2b360e125,pop,renee olstead,validation
+song_da80e9840c73866fa3fae453,country,sawyer brown,validation
+song_da90d7743dc38964d0f93fe0,country,crystal gayle,train
+song_daedc7329c42ae8ea9a2a498,r&b,the drifters,train
+song_dafb6c305c74ec15b9a0f9fe,r&b,anita baker,train
+song_db04c62cbd2dd31a798254fd,hip-hop,lil wayne,train
+song_db0f9c137d29e6660a7954b5,pop,avicii,train
+song_db147dbfce56ce1a3ba1848b,hip-hop,thousand foot krutch,train
+song_db77cc211fa517c09dc77748,country,sheryl crow,train
+song_dba74ee1304761b39ac74bc5,r&b,alicia keys,train
+song_dbbb012666c5f7ed4ef8e4d9,country,shania twain,train
+song_dbdf27905078faecd906b939,hip-hop,calloway,train
+song_dc170c8e6624a9b33153f1ce,country,home free,train
+song_dca211bf5f50abdb1ef6925a,r&b,madeleine peyroux,train
+song_dcd413c207370a02489335ae,hip-hop,blaze ya dead homie,train
+song_dd19a0e1286737463d21090e,pop,jewel,train
+song_dd6f327d53decfbe9510d5eb,country,billy ray cyrus,train
+song_dd7b2cd1d76f14788a7e8512,pop,king diamond,train
+song_dd8feb80a650f8513a233fb6,country,hank williams,validation
+song_dd9bcd62aa7385864d2601cb,pop,slade,train
+song_dda25d8e7f1a2c008b141233,r&b,swv,train
+song_ddb4c53ab8d99454e69f765b,country,george jones,train
+song_ddb7fd864d3ebd523b3ef141,rock,social distortion,validation
+song_ddcd4fa8bf2274eaf49a80b9,pop,take that,train
+song_de12b824b70cd990a381dab8,hip-hop,limp bizkit,train
+song_de65d5254d9d9a7eb09ea54d,country,sawyer brown,validation
+song_deb5e9918e320a5340c527d5,country,john denver,train
+song_debe719116faf32de1e6de21,r&b,new kids on the block,train
+song_dece284e8a8c3c9e54b53ae0,r&b,all 4 one,train
+song_df064be2ca27cdc967f7af23,rock,red hot chili peppers,train
+song_df406973b522eda2d220f043,r&b,stevie wonder,train
+song_df4248b945f317f230f077d4,pop,t spoon,train
+song_df909e598454c2ab1742dc67,pop,our lady peace,train
+song_dfa5375869bc2689378e6667,hip-hop,eminem,validation
+song_dfcbc67f974502802efc6045,pop,sasha,train
+song_dff3a7d709d000ca7783b6e6,rock,glenn frey,train
+song_e051e04ef1e557905789ca9d,pop,mourning beloveth,validation
+song_e06488b5663d723cfd14ba4a,r&b,aretha franklin,train
+song_e0798b0fe46d67a7c7576758,pop,roxette,train
+song_e0d9fb039edd4099f67c531e,pop,sesame street,train
+song_e162f2051cea8ea2a24c6aed,country,restless heart,validation
+song_e1d2324cc0e29f6c99382621,rock,scorpions,train
+song_e1fe796c5e40fea88c8948dd,rock,led zeppelin,train
+song_e228e8fa3fd7cc7f0549be9e,country,buddy holly,train
+song_e25298519c735aef2698178e,hip-hop,collin raye,train
+song_e27a1a9947335275abca0b29,hip-hop,twista,train
+song_e2aad24800c77bb98ef811b2,pop,savatage,train
+song_e30fa99704e5dce01d9bd5d3,r&b,bobby thurston,train
+song_e343ab72de944f0ea03a2717,hip-hop,missy elliott,train
+song_e35dc694317bc84b9dff2048,rock,dragonforce,train
+song_e38d7195c4564a9cd5960166,rock,deicide,validation
+song_e3c12fc1b28fc8a93937820d,pop,sonny cher,train
+song_e3d3a9bd7df58f6c6f52b983,r&b,diana ross,train
+song_e3dc5c20c07f08250bb62d9c,hip-hop,chingy,train
+song_e444385dc5d6d00c8fb6f662,pop,french affair,train
+song_e46eab9a537703c21a305488,r&b,the temptations,train
+song_e47b79f28b76e0f69ad5e1e8,pop,gabrielle,train
+song_e4ae5c8ddfdf87a045cc2174,rock,millencolin,train
+song_e4f101600f3c28f2b2d54f3b,hip-hop,eminem,validation
+song_e50763aa29f819df65cff997,hip-hop,tq,train
+song_e53857882a1b9de269063f31,hip-hop,sam and the womp,train
+song_e56e7022495932166f26525a,country,deana carter,train
+song_e5a03868520424faadaca1b0,r&b,fats domino,train
+song_e5d91e5328505b871837dacb,country,alan jackson,train
+song_e5db69cf2516e0391f652f83,rock,the beatles,train
+song_e5ffbc11e3a79622e11653b9,pop,kathy mattea,train
+song_e63efc107f75e8f51340b7b5,pop,limbonic art,train
+song_e687bb985fc02a6873de9670,hip-hop,black rob,train
+song_e69ef169c5fefed3098315fe,pop,roxette,train
+song_e6af6950d3bb966f950e89eb,hip-hop,linkin park,train
+song_e6ccf1772f6d996f348f3278,pop,scooter,train
+song_e6cf909ad2be6da2264c1ddf,hip-hop,nelly,train
+song_e6ddfbf71505ca2aa6878249,r&b,tracy chapman,train
+song_e6e5b4f174bc8d9679b09d62,country,elvis presley,train
+song_e715e7875f3003b664aa0ae5,hip-hop,black eyed peas,validation
+song_e731dfb008d4e83a196c1e3e,pop,rick astley,validation
+song_e75486dd1a13a5ad1e4f0c0a,hip-hop,eminem,validation
+song_e761c45e3234549d92fcc466,country,john anderson,validation
+song_e7724f75256e192efac61d83,pop,ed sheeran,train
+song_e7c09e743a952af34170c7cf,country,patti page,train
+song_e7c62c4d4ce877d0f02bb088,hip-hop,black eyed peas,validation
+song_e82cfef6c17fda6e11010876,pop,inspection 12,validation
+song_e83e43c6df5ed76856665ab7,rock,nickelback,train
+song_e840878960c2633c56688247,rock,the verve,validation
+song_e89ca4f5423086454f451560,country,eagles,validation
+song_e8c89d0c56ec478762ab25b8,rock,queens of the stone age,train
+song_e8c8cf4bb51fb929f1eb9472,country,rascal flatts,train
+song_e90a408a63ed147f34e4f126,pop,the ordinary boys,validation
+song_e90a4a2e6454b5d101449006,pop,gloria estefan,train
+song_e90b7a60c766a8a462df73c0,rock,type o negative,train
+song_e92a41514e44e44a292172fb,r&b,alicia keys,train
+song_e94387f0dd1695b43aac7b9f,hip-hop,jay z,train
+song_e98162cf45ea39fba0057ac1,r&b,james brown,train
+song_e9b677fa5720d5c4fdbed3a9,rock,queen,train
+song_e9dcaf2e11d86d7dd427b356,rock,queen,train
+song_e9f3f1705dff6d615d9eb656,pop,chris rea,train
+song_ea2d7842be5843fe08cbcbc7,hip-hop,dc talk,train
+song_ea606c9fbbac4cc032880b34,rock,entombed,validation
+song_ea84d4af5a951a27fe5cdd63,r&b,the four tops,train
+song_ea9172c78181b7ef665c8483,pop,one direction,validation
+song_eac38b9cab51fe38c408fffb,hip-hop,akon,train
+song_eb2c7fdd567210323951280e,country,sara evans,train
+song_eb37d1adc89c4b2dddf45a0e,pop,pet shop boys,train
+song_eb3d459cb9e4325f7f0b5a2e,rock,muse,train
+song_eb41b19b1380e19cd70fd0db,pop,frank sinatra,train
+song_eb72e70381b54898fd505ea1,rock,genesis,train
+song_eb9f3678d91c07f610d9b9c3,r&b,alicia keys,train
+song_ebc9b7af93e74f99b1844068,r&b,the jackson 5,train
+song_ebe12364dfc5701462ef5cba,r&b,aretha franklin,train
+song_ec5ea3b4c70a8cbf2f3f17f9,hip-hop,charlie wilson,train
+song_ec87c9f3785824d2147e6569,rock,megadeth,train
+song_ecaba21d342e88e51c5aaf3f,rock,david bowie,train
+song_ecacc9f486b30b8d1e09f86c,r&b,chaka khan,validation
+song_ecdab44d04bfe1896e3fc465,r&b,tavares,train
+song_ecdce32e073f2e0013ce65d7,rock,pantera,train
+song_ed011872091cb85beae105d2,rock,dark tranquillity,train
+song_ed4ba437dd013c9ab9544c30,hip-hop,eminem,validation
+song_ed4d400bd88b509d132d3f1d,rock,strung out,train
+song_ed5740f1448804a8485fe6a9,pop,vonda shepard,train
+song_ed63c3294baa1a5415147c7c,rock,neil diamond,train
+song_ed7b0ffdfbe4b5e43e781753,pop,frank sinatra,train
+song_eddcf39ef042d64a83a287a3,r&b,the emotions,validation
+song_ee03869b31b83a642a90baad,r&b,mi casa,train
+song_ee0a3c6028e324a8fd9f49a4,r&b,ariana grande,train
+song_ee0eb11db51c46f8e49a0f4f,rock,olivia newton john,train
+song_ee20a29255dd01bf7812bf34,r&b,the supremes,train
+song_ee9f7f8f3eb352d2ff8390e9,country,rodney atkins,train
+song_ef0b9cf66fa9481d02fb0436,pop,slut,train
+song_ef4d47acfcc10106fc47963c,hip-hop,50 cent,validation
+song_ef5361d44532ed71a21a8a62,hip-hop,coolio,train
+song_ef556728e00216abf768544a,pop,sandie shaw,train
+song_ef7088cee58f5d1cbf8f3c55,country,chad brock,train
+song_ef883c0491d174f1de77be3e,rock,eurythmics,train
+song_ef9ae6acb68adf92918b9a5e,hip-hop,shaggy,validation
+song_efb41ec9974389c1a6432fdf,pop,status quo,validation
+song_efd0cf57879b89c7c3ba051d,country,eagles,validation
+song_efe316d0a3d20b1326662ef6,rock,dream theater,train
+song_f006681fb30cfa8098f3d4d9,r&b,the jackson 5,train
+song_f015b8ce91292e405f2d8c0c,r&b,702,train
+song_f02004a97b856f5af16c20b5,hip-hop,will smith,train
+song_f06fd7183fe233b196612c50,r&b,the supremes,train
+song_f0ad8c55be4a2b790547edd5,r&b,bobby mcferrin,train
+song_f0b6a4ad412810138f903e8a,hip-hop,linkin park,train
+song_f0e6c512bc89b65632b44840,country,kenny rogers,train
+song_f11fe4d53516ef12dcadc8a5,pop,alma cogan,train
+song_f18f33d62ec3cb51c6e4ae85,country,willie nelson,train
+song_f1d4e801b7cd6c78c907d5b2,hip-hop,d12,train
+song_f1dd7ac42e686a7997365e16,r&b,tlc,train
+song_f2923f6b35d7b7601d23f1fb,rock,janis joplin,train
+song_f2b8a9a0f1cf9b0923d19d7c,country,shania twain,train
+song_f2f748139c036b8533011875,pop,ub40,train
+song_f2ff48f5bd74abb87007ba0f,rock,sikth,train
+song_f3a29baaba543219e7d5959d,hip-hop,matt cardle,train
+song_f3cc922a9f6c6804a909f1a5,rock,velvet revolver,validation
+song_f3cee47f811201e729613285,r&b,janet jackson,validation
+song_f3ef097114616b80a6430d77,hip-hop,sir mix a lot,train
+song_f406a0bebadd040c19f6acd5,pop,king diamond,train
+song_f4104945887474fa21b8a9d1,country,marty stuart,validation
+song_f433ca9adfda4be1b8ae593c,rock,shadows fall,train
+song_f43a72eadf4132a273aaaef5,r&b,the three degrees,train
+song_f45ba471c71edcdc37faf5e5,r&b,the spinners,train
+song_f50506acf173b51543247d26,rock,death,validation
+song_f50e4e72631c636b96a7b3ad,rock,iced earth,train
+song_f510ed879c0fe7ac36ff7477,rock,dire straits,train
+song_f54c545fa6fd98fbbf616520,pop,absolom,train
+song_f55c99c24f9f3c473ebb46fb,pop,shakespears sister,train
+song_f592101c6415bf77da38f56f,country,george strait,validation
+song_f5b2907d56138ff8038028f8,rock,collective soul,train
+song_f5d41a9b6036d053c128f3f1,hip-hop,another level,validation
+song_f63242f2be776e5dcea41b70,pop,turbonegro,train
+song_f6427b9f95068bfe4584435c,country,hank thompson,train
+song_f64c0a124eb4eb5ee83fdcf5,rock,annihilator,train
+song_f664432998080693fc20d287,country,johnny horton,train
+song_f6b046cea4e4718fd99895d6,hip-hop,jay z,train
+song_f6df13e32fd660148a3de7ff,country,leann rimes,validation
+song_f700ae7eca729a0e37dd8bd4,pop,cradle of filth,train
+song_f774b2c95c2bc7c94bcf6e7c,rock,suede,train
+song_f793a24058a6b456a801a31b,hip-hop,eminem,validation
+song_f7b6d680e9db531fa60c1743,country,george strait,validation
+song_f7c804c511e08c6b47f1fe3c,rock,in flames,validation
+song_f7fe456144c82e660125c694,pop,12 stones,train
+song_f80889226ed305a022b34c90,hip-hop,ludacris,train
+song_f84087a439712749ebba384d,country,bill monroe,validation
+song_f8e896c0d9a80afa9205e94b,rock,dimmu borgir,validation
+song_f90f8ef175a280db91a1e905,pop,power quest,validation
+song_f94636cc27f1276b1c6c2300,pop,one direction,validation
+song_f94650c86a34f297aa1c1b64,country,taylor swift,train
+song_f9548e1b239b57a06d69eecf,country,taylor swift,train
+song_f96e26ef60b48b18b5e4cdf0,country,rascal flatts,train
+song_f9f53eced074730d0aba1edb,pop,xtc,validation
+song_f9fd7a2d4f6e83681f1f8f60,country,garth brooks,train
+song_fa10767981e0fc58322773b3,rock,new found glory,train
+song_fa18ac5773992ea1f54e2dc4,hip-hop,dr dre,train
+song_fa536d04654cad9166fb2a45,r&b,arthur conley,train
+song_fa6128f038f0e8a374a43939,pop,evanescence,train
+song_faf7eff21566cfe07274482c,country,anne murray,train
+song_fb324ea37754092c2178968c,pop,soulsister,train
+song_fb6843c7b93759a6b90a474a,pop,depeche mode,train
+song_fb80b1aec339655be7c48460,rock,slipknot,train
+song_fbc19d81a99f8d8b360c9f15,rock,zz top,train
+song_fbc89fe98b7dbdb506f3d3ca,country,blind blake,validation
+song_fbc9b28ffa3cfb10fbf7263e,r&b,janet jackson,validation
+song_fbd6fbc5d329be86ef7fa532,pop,karen ramirez,train
+song_fc2fd1592c554fb5fd313874,rock,john lennon,train
+song_fc336c6e30484293fd91032c,r&b,brandy,train
+song_fc6450fa27cb245db2b037d1,pop,melody gardot,validation
+song_fca556b4161a1cdf5a2f6cc5,country,jim reeves,validation
+song_fcbaae3d7acf338079b6c421,r&b,the supremes,train
+song_fcfd6d136c05f41199a3e5c9,hip-hop,bone thugs n harmony,train
+song_fd017c12a53f6865e1021d79,country,jimmy buffett,validation
+song_fd0bcccd98b724a18ce4e102,hip-hop,jay z,train
+song_fd0c9dc3c42869f24d4da478,hip-hop,robbie williams,train
+song_fd94b81c21354eead1833e1d,country,trisha yearwood,train
+song_fdb72e2b82374ce3d6806257,country,patsy cline,train
+song_fdbfdf3ef962daa67cc18b7d,country,tracy byrd,train
+song_fdcd6b7e27153bad5db42eaa,country,george strait,validation
+song_fdd88d04cb9e431fc1bbf5a3,rock,they might be giants,train
+song_fded5ef1f175231bb4ebb8d5,hip-hop,eminem,validation
+song_fe0109ec7642d7fc7f639351,r&b,stevie wonder,train
+song_fe134e9d18002432b1c4c5ed,pop,katy perry,train
+song_fe17d58bc955c4bb94a4ec7d,r&b,sam smith,train
+song_fe3447a1129cb15c032ce0cc,hip-hop,gorillaz,train
+song_fe6c837a469b006eda778297,pop,paul gilbert,train
+song_fe7804ca94dfe6b05a93ccf3,hip-hop,cypress hill,validation
+song_fecdb9a4313e7fd03aa24606,rock,garbage,train
+song_fed2301f4ddf9d955ccb6bd6,pop,loudness,validation
+song_fedf72b45946ade6fc3a5fcb,pop,louis armstrong,train
+song_ff17e3f081f749d2546d61eb,r&b,soul ii soul,train
+song_ff3bbed3ec2ce7c2047271ff,r&b,janet jackson,validation
+song_ff495b42b03de4e2ba75c5f5,rock,nofx,train
+song_ff7247958ef0779dd6f08b15,r&b,blu cantrell,train
+song_fffa07ef586babe2fae31381,country,alabama,train

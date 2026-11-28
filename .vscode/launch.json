@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [{
+    "name": "Run Person 1: preparation and LDA",
+    "type": "debugpy",
+    "request": "launch",
+    "program": "${workspaceFolder}/src/person1_pipeline.py",
+    "cwd": "${workspaceFolder}",
+    "console": "integratedTerminal"
+  }]
+}

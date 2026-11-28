@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "genres": ["pop", "rock", "country", "r&b", "hip-hop"],
+  "songs_per_genre_cap": 500,
+  "min_words": 50,
+  "min_english_probability": 0.90,
+  "topic_counts": [4, 6, 8, 10],
+  "model_seeds": [42, 77],
+  "max_iter": 30,
+  "max_features": 6000,
+  "min_df": 3,
+  "max_df": 0.90,
+  "validation_fraction": 0.20,
+  "top_words": 10
+}
