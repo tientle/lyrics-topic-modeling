@@ -1,0 +1,1596 @@
+embedding_index,song_id,artist_key,title_key,genre,word_count,token_count,num_chunks
+0,song_002c7d4966e886a0cb44ab3d,sum 41,heart attack,rock,307,359,2
+1,song_00626cb6b39a29faa73c8c50,sting,desert rose radio edit,pop,227,242,1
+2,song_00dce3d6cb9e7b9f0a2d52fc,rachel stevens,more more more,pop,389,470,2
+3,song_011491b4b4985c1068148c9f,king diamond,emerencia,rock,274,347,2
+4,song_0158799d1b81062013145bac,twiztid,blink,hip-hop,547,609,3
+5,song_015a253f77b54b2a7f6b5688,lionel richie,deep river woman,r&b,234,267,2
+6,song_0213585503f8af725fe6efb8,rotting christ,quintessence,pop,345,395,2
+7,song_02260b26120f41de88f91361,britney spears,and then we kiss junkie xl remix,pop,220,249,1
+8,song_022e5765982061358c7fa10d,blaze ya dead homie,i go to work,hip-hop,683,909,4
+9,song_0268a02b006b4a88cfb2d546,whitney houston,run to you,r&b,277,316,2
+10,song_028644d5899bc91a6cfaaf56,the temptations,aint too proud to beg alternate version,r&b,333,441,2
+11,song_02865c3da258271ddaea237b,insane clown posse,i stab people,hip-hop,248,318,2
+12,song_0286acf19922e69130636969,mark ronson,just,r&b,241,263,2
+13,song_0288309af480995e492ebab0,madonna,i love new york original demo version,pop,232,258,2
+14,song_029824296ab68079af992eea,taylor swift,begin again,country,352,388,2
+15,song_02cdcd1eaa924e7aeb2fdc32,barry white,im qualified to satisfy you,r&b,345,390,2
+16,song_02df9c14b5294b54f1c944e7,gorillaz,clint eastwood live,hip-hop,442,543,3
+17,song_030e4b8b5da1549fc618a73b,bon jovi,just older live,pop,347,421,2
+18,song_033b34bb6232e28a197ee1b2,will smith,will 2k,hip-hop,661,838,4
+19,song_034a28825f40d0a4323db2b3,bone thugs n harmony,if i could teach the world,hip-hop,684,813,4
+20,song_03824dc23e2baa53ffe4d378,muse,get up and fight,rock,299,327,2
+21,song_0385352277498598f6f19bdf,j five,modern times,hip-hop,433,559,3
+22,song_03b9d0798efc4b004d32ceaa,scorpions,under the same sun,rock,296,325,2
+23,song_03c86ccf499db3b1969a9d16,lupe fiasco,the show goes on,hip-hop,695,844,4
+24,song_04143e59bca4ca2c8768af2f,lady a,need you now,country,281,332,2
+25,song_0456884852c16ff971ebea46,keane,try again,pop,151,181,1
+26,song_04ca11db29d88c52e27d22a4,hank williams,kaw liga,country,235,293,2
+27,song_0535bbd53dc252e593f84ffa,milk inc,no angel,pop,124,147,1
+28,song_0588bf27ed0e487b85869852,rage against the machine,township rebellion,hip-hop,473,568,3
+29,song_05b64c19c83999ce031edc24,johnny tillotson,it keeps right on a hurtin,country,180,209,1
+30,song_0600a3ea3ad002d17ff741fe,hatebreed,not one truth,rock,170,182,1
+31,song_06265f810079a35a82573c3e,keith whitley,honky tonk heart,country,237,308,2
+32,song_062f38d1dfb3b35c0428ee53,chris isaak,let it snow,pop,212,256,1
+33,song_063355fe68127440f5610f8a,taking back sunday,the blue channel,rock,219,267,2
+34,song_0674119a8b3b777b9e1d26a8,oasis,i am the walrus live,rock,290,377,2
+35,song_07358a659a8ae6ea9e06a424,the temptations,papa was a rollin stone,r&b,435,526,3
+36,song_0780df61f7923740b78d2c4d,suicidal tendencies,cyco vision,rock,181,232,1
+37,song_0791ea97653d7dd891710646,in flames,in search for i,rock,247,260,2
+38,song_07bfbdff642cf016fdcb4693,blaze ya dead homie,casket,hip-hop,422,551,3
+39,song_07c3fcc17daef4b363ff2089,dr dre,the next episode clean radio version,hip-hop,497,754,3
+40,song_07e0566f48fbd962d0089604,king crimson,the court of the crimson king,rock,201,244,1
+41,song_07f25c6b970eb2dfb30d13f3,clay walker,if i could make a living,country,268,348,2
+42,song_080caca7c0f0da30c4f4d9c0,genesis,land of confusion live,rock,350,386,2
+43,song_080fd132caf1d3de6d8f3dc6,usher,dj got us fallin in love,r&b,541,763,3
+44,song_0823fade90a59a9dd64d78c9,cameo,cameosis,pop,289,412,2
+45,song_08381d78a5c346c3d1719b03,sting,brand new day,rock,676,774,4
+46,song_084e5f9dd349c25e0972ff62,mary wells,you beat me to the punch,r&b,246,271,2
+47,song_0850ef799097af02a7e51559,anne murray,christmas wishes,country,140,149,1
+48,song_085128e547a4545ad49b3a46,adam wade,take good care of her,pop,142,152,1
+49,song_08f2a9a6b1aa7e4545a420b4,chuck berry,reelin and rockin,hip-hop,419,595,3
+50,song_0943801dc4675139d8ed4fdb,filter,i will lead you,rock,209,224,1
+51,song_09582c4d1f4ab29a14b7b6ac,black rob,whoa clean version,hip-hop,680,958,4
+52,song_095cf1efe0dc4a8f441ea6c9,carrie underwood,smoke break,country,313,386,2
+53,song_0968943a70d64bf2b25a3168,patti labelle,on my own,r&b,292,317,2
+54,song_096e3de93de9f2a7287dec6c,elvis presley,silver bells,country,140,166,1
+55,song_097f244dcf1a0516dcb63140,mis teeq,scandalous,r&b,590,762,3
+56,song_098b35731418e193a0a2d7f5,laid back,sunshine reggae,r&b,177,224,1
+57,song_098b46b5fae880b0ccb84622,led zeppelin,hey hey what can i do,rock,491,652,3
+58,song_09aa5644c5ef4b39dc5f2e89,flo rida,wild ones,hip-hop,552,690,3
+59,song_09b99fbd25dddc51abfe6070,kurtis blow,throughout your years,hip-hop,696,823,4
+60,song_09e837033a357c5f5baa2a5f,janis ian,societys child,rock,231,270,2
+61,song_09efb14e3f4900b9251aec77,madonna,physical attraction,pop,402,473,2
+62,song_0a2646afc28dacafde9e69f1,mike posner,cooler than me clean,hip-hop,510,580,3
+63,song_0a37647ff1737e322aa0a5fe,the whispers,rock steady,r&b,350,412,2
+64,song_0a5012472ba88e728dbb390c,george jones,i always get lucky with you,country,156,195,1
+65,song_0a70813ec17006cf7f1b03c4,slayer,born of fire,rock,217,261,2
+66,song_0a7ae1bbca3e122911f7a52e,the everly brothers,memories are made of this,pop,111,121,1
+67,song_0adc210906795b98b86e1f26,will smith,just cruisin,hip-hop,581,821,4
+68,song_0ae75671777fdce3da5d1e64,jo dee messina,bring on the rain,country,209,250,1
+69,song_0af228387a22fe85603a7311,snoop dogg,beautiful,hip-hop,783,1085,5
+70,song_0b2297ae153c852285b1e774,vince gill,i quit,country,124,154,1
+71,song_0b3aacddf701b92302fb77ba,connie francis,everybodys somebodys fool,pop,194,241,1
+72,song_0b47818eadc0fbb6de68b033,will smith,wild wild west,hip-hop,963,1356,6
+73,song_0b9030616536f3ca3f492329,chaka khan,what cha gonna do for me,r&b,197,224,1
+74,song_0bc4d0657711c3b71cd86036,little river band,cool change,rock,364,433,2
+75,song_0c0394bbec8de08c2f749170,martine mccutcheon,on the radio,pop,314,335,2
+76,song_0c7c470abdc92b75e9236dc5,enrique iglesias,maybe,pop,229,268,2
+77,song_0c8cc7281daaa01b03a64fad,akon,ghetto,hip-hop,409,589,3
+78,song_0ce412f868589fc2d28142d7,az yet,hard to say im sorry,r&b,192,218,1
+79,song_0cf0636e4caf7db7eed8e94d,non phixion,futurama,hip-hop,611,796,4
+80,song_0cf35eed19d205676cdd7b5e,kacey musgraves,butterflies,country,259,313,2
+81,song_0d0d7db7cda36e29c6f4cebe,2pac,death around the corner,hip-hop,844,1147,5
+82,song_0d0ff2ec7de21906e6c2856e,rainbow,stranded,rock,206,223,1
+83,song_0d7e19288fb5756b24a25444,highway 101,river of tears,pop,146,187,1
+84,song_0d7f7aab88d19789eb8c7745,black eyed peas,where is the love,hip-hop,691,926,4
+85,song_0d8a102932a18d4bf97be1e9,r kelly,fiesta remix,r&b,800,1136,5
+86,song_0da37a34b8e93124bfc164c6,jo dee messina,heads carolina tails california,country,242,294,2
+87,song_0dad8320e3558eace68b48bb,soulfly,eye for an eye,rock,145,170,1
+88,song_0dae2fb89440b31ac6f290dc,n dubz,best behaviour radio edit,hip-hop,600,787,4
+89,song_0dd135fae1ec0912532dd157,pink floyd,shine on you crazy diamond part 1,pop,131,152,1
+90,song_0dec350ba2fda1c31f857cd6,dru hill,5 steps,r&b,310,324,2
+91,song_0e36f6bec63d0f31941e1d04,emmylou harris,pledging my love,country,118,139,1
+92,song_0e7e97eadf2800d67043000d,keith whitley,birmingham turnaround,country,207,223,1
+93,song_0f1b2ee3fc22364078fadc35,incubus,a certain shade of green acoustic version,rock,170,212,1
+94,song_0f1e967764fb68d32b48c71a,bad religion,land of competition,rock,233,258,2
+95,song_0f30358b20b6380137df77eb,dr john,right place wrong time,rock,304,358,2
+96,song_0f30b63ee2e972919bdcfa6e,rascal flatts,to make her love me,country,210,259,2
+97,song_0f48d23c74a9181b7082b446,velvet revolver,you got no right,pop,302,340,2
+98,song_0f87687f13477898f4aab6f1,van halen,beautiful girls,rock,425,635,3
+99,song_0f99e3e91d6463e3059490c4,eminem,bully,hip-hop,869,1083,5
+100,song_0fa8e3a4513f3d4d17577bdc,kenny chesney,who youd be today,country,235,266,2
+101,song_0fb609724989940bcafa3749,the pointer sisters,yes we can can,r&b,235,253,1
+102,song_0fea05873fa56994091f5b61,stevie wonder,boogie on reggae woman,r&b,181,211,1
+103,song_0ff3a6f6e7219fa336c59083,vince gill,whenever you come around,country,219,237,1
+104,song_10b6e85f6eb136c76abeacc8,ray charles,hit the road jack,r&b,344,440,2
+105,song_10f52203e255ae6f3ce7a03d,blackstreet,no diggity radio version,r&b,850,1191,5
+106,song_111e55dbd6b5452d32a1821a,jay z,empire state of mind,hip-hop,778,1087,5
+107,song_114b7d41aca3e1fd4b575e4e,whitney houston,miracle,r&b,284,311,2
+108,song_114e2977b0b7b43a91527cbd,pet shop boys,yesterday when i was mad,pop,295,354,2
+109,song_11c675bff8162e8c640e362d,relient k,who i am hates who ive been,rock,468,541,3
+110,song_1211ae1d5eee677bb2fac0ca,soulfly,downstroy,rock,102,123,1
+111,song_12564942fa5b8d71705699b5,mark knopfler,what it is radio edit,pop,303,341,2
+112,song_12ae3c3666db4d34a5552239,brandy,almost doesnt count,r&b,312,400,2
+113,song_12c46c376cbb3860535fda2c,freddie jackson,you are my lady,r&b,332,432,2
+114,song_12eebe9039c6c70810514c61,u2,hold me thrill me kiss me kill me,rock,208,241,1
+115,song_133848a014e6fe98dfebeb8e,van halen,secrets,rock,212,254,1
+116,song_133ff2db570e4efc5c9198c4,az yet,last night radio edit,pop,271,297,2
+117,song_13649813e8f4c890b003337e,pet shop boys,love etc,pop,484,598,3
+118,song_1370658f87eb64669cf00af2,chubby checker,limbo rock,rock,171,225,1
+119,song_1384eb853ebd35b15b8c4892,pet shop boys,in the night,pop,264,338,2
+120,song_13f02c6adc007de869411324,tavares,check it out,r&b,353,461,2
+121,song_13f84932c77230bf2d284806,n dubz,best behaviour,hip-hop,644,850,4
+122,song_13fb4398c402cff7ae815f75,deftones,pink maggit,rock,174,199,1
+123,song_1441b7039486977712093c5c,dream theater,lost not forgotten,rock,214,221,1
+124,song_14528062959bceff5caf54f3,oasis,songbird,rock,152,163,1
+125,song_14586f6cf5b30dcbec01d689,janet jackson,i get lonely,r&b,461,528,3
+126,song_1464c8ee845fc3c8fb26542a,aloe blacc,green lights,r&b,169,180,1
+127,song_1470fe644da7a4f95b1dc637,sentenced,killing me killing you,rock,275,300,2
+128,song_147e977dfea937f6e807a732,amy winehouse,rehab,r&b,348,462,2
+129,song_14ba9a7a837c9b8a0cfcaef0,boy george,everything i own,pop,243,262,2
+130,song_14c59c67bbccda235a0ddbe7,mercyful fate,insane,pop,191,230,1
+131,song_14dacc053012814e4afcd56d,elvis presley,smokey mountain boy,country,139,151,1
+132,song_14ee79126938c0483dc08981,alabama,fallin again,country,139,194,1
+133,song_1517f2f24070feaaa5a6c84f,pantera,psycho holiday demo,rock,225,241,1
+134,song_15745e5ae502356041759be8,kelis,milkshake,r&b,480,605,3
+135,song_15972ae9bfaafb32d43e7a95,annie lennox,into the west,pop,199,213,1
+136,song_15cac626b84152827fb77a4d,earth wind fire,fantasy,r&b,302,347,2
+137,song_15db20e3c9d9bab57d82e2dc,collin raye,somebody elses moon,pop,140,163,1
+138,song_15f650385f3a950c8ac7bd63,brad paisley,he didnt have to be,country,316,359,2
+139,song_16042fc6fd29fe707b5586ff,robyn,do you know what it takes,pop,344,410,2
+140,song_16675511059c1f3dc07ac874,air supply,keeping the love alive,pop,260,289,2
+141,song_166885d23f89906b2c07c614,ray parker jr,i dont think that man should sleep alone,r&b,315,373,2
+142,song_166b0eef2cacdfee456deb9f,john anderson,would you catch a falling star,country,219,241,1
+143,song_16714f88188296e74e4006a5,wilson pickett,land of 1000 dances,r&b,224,322,2
+144,song_1679cb2f2dce6bb201ae022a,in flames,food for the gods,rock,255,323,2
+145,song_169723602381d4048480e758,lady a,home is where the heart is,country,377,424,2
+146,song_16b0f4e44d85c317c8260603,the angels,my boyfriends back,pop,303,422,2
+147,song_175773d6d26a96bfb9bff0cd,iron maiden,moonchild,rock,296,354,2
+148,song_17683801b72db99f102f02e6,keith urban,who wouldnt wanna be me,country,260,305,2
+149,song_179c42212ac3a24988a40422,r kelly,ignition,r&b,500,642,3
+150,song_179d4282df533f6b9210de35,sheryl crow,beware of darkness,country,131,165,1
+151,song_17c58c590228ae50ebc49977,lianne la havas,is your love big enough,r&b,307,387,2
+152,song_17c86d6f96d0ac62f4d75f8f,kiss,love gun,rock,170,227,1
+153,song_17d849d46d6f9b45e4e81e6a,melanie c,never be the same again,hip-hop,582,674,3
+154,song_17e74be43854afbdf742d2a7,olly murs,you dont know love,r&b,368,442,2
+155,song_181b0878220ae11b777bed85,glen campbell,together again,country,102,116,1
+156,song_1836f6a728fbd74ccf2f50be,atlantic starr,secret lovers,r&b,314,350,2
+157,song_1909ae88c031e991db86bb26,maze featuring frankie beverly,running away,r&b,215,304,2
+158,song_192c171836190ca373ae8b3e,yes,the more we live let go,pop,266,302,2
+159,song_1936ca8b4552ef37380e957e,otis redding,send me some lovin,r&b,103,133,1
+160,song_196f1f27ab3c31dc55e76e42,nasty savage,abstract reality,pop,157,181,1
+161,song_1994a4475545cec10568415b,suffocation,souls to deny,rock,105,129,1
+162,song_1997a40b4d49b8fd833f9ba4,eddy arnold,welcome to my world,country,85,103,1
+163,song_19a9ab748d9a7b1a1d0512e3,chaka khan,i feel for you,r&b,608,746,3
+164,song_19b3dc33b113e2f37e08dfb2,calum scott,you are the reason,pop,235,262,2
+165,song_1a462d2446186cbdcf050ccf,stevie wonder,all in love is fair,r&b,160,167,1
+166,song_1a50917194092633a1bf2a7a,coolio,fantastic voyage,hip-hop,600,719,3
+167,song_1a69d87a00b3396fee79438c,outlandish,aicha,hip-hop,291,402,2
+168,song_1aa28cf6a6ddaf679ae0a422,faithless,insomnia,hip-hop,183,218,1
+169,song_1b0c2fb2d40718377c883c8c,jordin sparks,dont let it go to your head,pop,466,569,3
+170,song_1b32c04c2b5466a6e08f3ac0,otep,buried alive,rock,219,266,2
+171,song_1b35748207808d71921501f2,the doors,roadhouse blues,rock,224,305,2
+172,song_1b7071fa4553e54fd9278114,r b greaves,take a letter maria,r&b,287,312,2
+173,song_1bb76f097a875903e705b6a8,moby,bodyrock,hip-hop,687,879,4
+174,song_1bd12b44f1628312f50bd3a6,simply red,say you love me,pop,263,277,2
+175,song_1c2632e0f4034ccfc29684f9,naughty by nature,holiday,hip-hop,774,1026,5
+176,song_1caf569f2bade4bafe0ce6af,the persuaders,thin line between love and hate,r&b,327,384,2
+177,song_1cfacfa9d7319086fe157d38,eminem,love the way you lie,hip-hop,791,993,4
+178,song_1d7f11061cb7fdbb6f41ae15,siam shade,fine weather day,pop,288,327,2
+179,song_1e427b13594b61639b265417,elvis presley,fools fall in love,country,160,177,1
+180,song_1e985ef606225a007bfb94cd,the supremes,bad weather,r&b,346,472,2
+181,song_1ef36fc8fa8e9b734673268c,at the gates,world of lies,rock,190,217,1
+182,song_1ef4dd5abe17c6bb89474fc8,aretha franklin,at last,r&b,174,209,1
+183,song_1f3b82fe6e103ee5291b6399,franz ferdinand,the fallen radio edit,pop,462,556,3
+184,song_1f4637a2a3ecb95462977226,they might be giants,they got lost,pop,203,228,1
+185,song_1f51833c4a7b47fefcc5514a,conway twitty,thats my job,country,368,456,2
+186,song_1f9fa38f91b8a6ec416ca026,kanye west,all falls down original,hip-hop,712,865,4
+187,song_2001a63e9189246984cbbf6b,james brown,king heroin,r&b,514,590,3
+188,song_202bfaa556210d125e2ebf75,tracy byrd,im from the country,country,247,278,2
+189,song_2041d34352ca1413c236ba77,missy elliott,get ur freak on,hip-hop,569,845,4
+190,song_205060fc068c0741440cfcac,muse,endlessly,rock,142,174,1
+191,song_20da21d252476013334cc1a0,pennywise,now i know,pop,389,463,2
+192,song_210c2322873d92eaf92aba05,sean kingston,beautiful girls radio edit,hip-hop,428,543,3
+193,song_211bb43348e62c0a4c86e185,alabama,dixieland delight,country,271,354,2
+194,song_215d4cbf6ff0720438dfbace,cliff richard,constantly,pop,161,167,1
+195,song_2160011335a5677ee0603b64,the script,if you ever come back,rock,639,688,3
+196,song_21868cd71c28e3d669da838a,nightwish,planet hell,rock,199,213,1
+197,song_2238a2b0b2951c4658cb1310,marco borsato,at this moment,pop,204,228,1
+198,song_22889e6da978a0ec170e4b4d,oliver cheatham,get down saturday night,r&b,730,1026,5
+199,song_228a11580ec9e177b3295a97,twista,so sexy,hip-hop,897,1208,5
+200,song_22abb7d3ec3ae7c21f9d2cd3,kiefer sutherland,not enough whiskey,country,263,301,2
+201,song_22af132939cc52753e8c7ea5,elliott smith,son of sam acoustic,pop,143,175,1
+202,song_23181b1f7f5e484960b72826,demoniac,demons of the night,pop,208,237,1
+203,song_231d05cffad8d5646868f058,trio rio,new york rio tokyo,pop,169,213,1
+204,song_2334d1370d992cb681cb0eae,cradle of filth,the forest whispers my name,rock,345,391,2
+205,song_23685eea260ad9e05e740cdd,insane clown posse,chicken huntin,hip-hop,616,928,4
+206,song_237a853508ce6f6236676307,katie melua,the walls of the world,pop,216,231,1
+207,song_237f8d17db1f6f86451a35f2,black sabbath,children of the sea,rock,262,306,2
+208,song_23eaf1040e75ffb39a7b4e39,sailor,girls girls girls,pop,317,385,2
+209,song_240c358f8c2eb4c6f0d319fe,stevie wonder,for your love,r&b,302,333,2
+210,song_2432d1962d6f7d739ba9d2e0,tracy lawrence,runnin behind,country,211,278,2
+211,song_243538f527c72b66a6c6062a,misfits,dig up her bones,rock,207,223,1
+212,song_245ac37d07ef31214c4e273e,linkin park,high voltage,hip-hop,647,881,4
+213,song_2478ddf37a61caebc84abf76,the motels,suddenly last summer,pop,157,161,1
+214,song_247eca33fc5e6c52c2b54616,sade,by your side,r&b,243,287,2
+215,song_24b169fdc33783f6cb092b70,toby keith,i love this bar,country,327,402,2
+216,song_25bcebe6f7ac1b9107971a40,bobbie gentry,ode to billie joe,country,371,487,2
+217,song_25e6ce9e16911ba3f5286696,c block,eternal grace,hip-hop,334,394,2
+218,song_264f1d8e57fdaa5900cde74f,mc hammer,u cant touch this,hip-hop,574,773,4
+219,song_265ee1cb07aefa3b98674bf8,iggy pop,i wanna be your dog,rock,111,122,1
+220,song_2677cf1c8abf0ce910d939ae,john michael montgomery,i love the way you love me,country,219,236,1
+221,song_268e4c95cf90b000ca479a26,toni braxton,how could an angel break my heart,r&b,246,280,2
+222,song_27108b8466f131d70e2d9207,janet jackson,together again radio edit,r&b,418,553,3
+223,song_2725ef85d744e812cc43768e,danko jones,first date edit version,rock,312,430,2
+224,song_2808f528aa49a983d340a4cb,slim whitman,china doll,country,171,235,1
+225,song_2810c1115e7a4258483e3688,urban dance squad,selfsufficient snake,pop,321,391,2
+226,song_2816b3b8b466c943f696cdca,bette midler,boogie woogie bugle boy,pop,380,517,3
+227,song_2893395496e7bce9d363f878,tim mcgraw,not a moment too soon,country,186,208,1
+228,song_2943760d3705901ef322aeaa,50 cent,im supposed to die tonight,hip-hop,554,824,4
+229,song_2957faf2c4dbb2e7a6c75bee,eminem,my name is original version,hip-hop,807,1103,5
+230,song_2977adf538788d6b8d20dcf2,poison,cry tough remastered,rock,155,165,1
+231,song_29b43e288b7685b3fd518d8b,lil wayne,tie my hands,hip-hop,735,868,4
+232,song_29f9dec80793bf62280c7139,pam tillis,when you walk in the room,country,134,148,1
+233,song_2a163b71493d42e55d5a7ae3,johnny lee,bet your heart on me,country,257,288,2
+234,song_2a4e0577c1fc938b4cb3fbd8,elvis presley,if that isnt love,country,100,116,1
+235,song_2a552a249cc5c28fe51e0469,sheryl crow,strong enough,country,189,221,1
+236,song_2a5a5cd7361624dd6afecdec,q tip,vivrant thing,hip-hop,456,618,3
+237,song_2a82e94db16837715caee93c,insane clown posse,i want my shit,hip-hop,702,934,4
+238,song_2aac3235bd9d56d57eb320f5,waylon jennings,i may be used but baby i aint used up,country,260,299,2
+239,song_2adb5eddc35c3182cdbbe1fa,anne murray,tennessee waltz,country,69,72,1
+240,song_2b7a9cd9b5d9ba412872f19f,sade,bullet proof soul,r&b,231,248,1
+241,song_2b8c171e3648570d0b8e4523,mark morrison,return of the mack,r&b,540,676,3
+242,song_2b8d5e0a9604975de2f67cf1,skyclad,do they mean us,pop,226,327,2
+243,song_2bb0678dfa6eb4058bb98477,the four tops,reach out ill be there,r&b,321,412,2
+244,song_2bdafca9d65c20e37cb00dea,blackhawk,every once in a while,country,215,235,1
+245,song_2bdd87db85f8861d339b013c,take that,flowerbed,pop,215,230,1
+246,song_2be887a989b004c8c0f772cf,jay sean,maybe,hip-hop,316,384,2
+247,song_2c2be6959e91ded4ba1d645a,david gray,be mine,pop,277,329,2
+248,song_2c3ac495d3b9d0c0543e53b4,rose royce,magic touch,r&b,296,330,2
+249,song_2c57d7167fefe049a3a252fd,dredg,sanzen,hip-hop,148,171,1
+250,song_2c5cd71f99d75fa4163de84a,chris tomlin,my glorious,pop,309,349,2
+251,song_2c6631ac6f4e749de0f5523e,usher,my way live,r&b,459,647,3
+252,song_2c673255e4203f361db61077,moonspell,for a taste of eternity,rock,154,183,1
+253,song_2c74079772ac930b001a236c,everclear,white men in black suits,rock,409,458,2
+254,song_2cb82e087194d83223374e6f,eminem,under the influence,hip-hop,1074,1471,6
+255,song_2cccd02ab9f4457fe44dad3e,lorenzo fragola,who am i,pop,62,69,1
+256,song_2cf2434d67f536b6038535b0,stereophonics,dakota,rock,335,360,2
+257,song_2d1a55a4a2c4e457347e6387,collin raye,heart full of rain,country,206,227,1
+258,song_2d2638b91290c6da0246d38b,hezekiah walker,every praise,r&b,356,423,2
+259,song_2d676d04e1f457ed58b35860,kylie minogue,better the devil you know live,pop,351,427,2
+260,song_2dd01a0c1e454f6897533cdd,mass production,firecracker,r&b,347,493,2
+261,song_2e22680980e86a29a275a59d,prince,do me baby demo,r&b,306,391,2
+262,song_2e2fa668e3f2d99289dd8b1a,garbage,milk,rock,153,186,1
+263,song_2e5988dfcd7f0fea3e146bb7,judy collins,someday soon,country,212,241,1
+264,song_2e872cfc8ce78e42ce2fecc9,millencolin,the downhill walk,pop,276,297,2
+265,song_2ea37548352e9d85c5184851,muse,cant take my eyes off you,rock,283,318,2
+266,song_2eb4dcf261009cba29359ec8,blondie,sunday girl,rock,231,263,2
+267,song_2ee758886f13e31ab52fd02b,destiny s child,say my name,r&b,1032,1530,7
+268,song_2f2407113f2bddfb72f51feb,sick of it all,built to last,pop,242,283,2
+269,song_2f2ff8529a05b2373578b730,jay z,can i get a,hip-hop,1085,1442,6
+270,song_2f30f76f36e5ba3958162008,bon jovi,bed of roses edit,pop,444,498,2
+271,song_2f5c7ff0c943d28a13ac31f1,dolly parton,think about love,country,288,319,2
+272,song_2f6ec3bf700c67566ab37118,flogging molly,drunken lullabies,rock,290,338,2
+273,song_2f9aac85bee1d56abc3e5d6c,steel dragon,we all die young,pop,113,120,1
+274,song_2fcfd69a6bf272afa6a808d5,bob seger,hollywood nights live,rock,289,303,2
+275,song_2fe0b8d07b3ae469c8ff259e,merle haggard,always wanting you,country,145,159,1
+276,song_30114fe442482cb154f2ac44,topol,if i were a rich man,pop,510,662,3
+277,song_3093f9a7fe4b2650e2233006,toni braxton,spanish guitar,r&b,501,631,3
+278,song_30ad7aeb6cbcf22043a38174,twiztid,the joker,hip-hop,293,407,2
+279,song_30d68097274fda3702d3034e,limp bizkit,counterfeit,hip-hop,591,802,4
+280,song_30f2aa6cad97e76a4934b78d,taylor swift,back to december,country,447,497,2
+281,song_31072614ed6c22dffc602fc3,kiss,got love for sale,rock,313,401,2
+282,song_3108a6cc62fecbc9ed2f44ed,aaron pritchett,my way,country,253,279,2
+283,song_31323f9135ed7ddd4002de42,shania twain,im jealous,pop,339,413,2
+284,song_3155e90c352a632e9f65e78d,paul simon,scarborough fair,pop,219,293,2
+285,song_3159bd1523f14d34b97c050f,the beatles,good night,pop,123,148,1
+286,song_31ac1cefcbcaa3bd50d5a5c7,neal mccoy,no doubt about it,country,298,337,2
+287,song_31b4bc52824166d8fd32feac,jim reeves,hell have to go,country,164,192,1
+288,song_31c75888f633d1f2a64fa8fd,elvis presley,pledging my love,country,158,171,1
+289,song_31cb5adc93d35dd02a4d37f9,that dog,im gonna see you,pop,162,190,1
+290,song_321a2d973ca4e8e33df86377,beastie boys,girls,hip-hop,222,276,2
+291,song_327ae11ab85df5e54f0ab763,katie melua,piece by piece,pop,182,192,1
+292,song_32eaa1886170668d8e70cd38,rainbow,spotlight kid,rock,193,221,1
+293,song_32fbd830ba625ff5b9321fb4,az yet,last night,r&b,419,518,3
+294,song_33077592297149096b166988,macklemore ryan lewis,cant hold us,hip-hop,802,1045,5
+295,song_3310b9f292c7a01546750706,neil diamond,desiree,rock,223,254,1
+296,song_3328189045e62c487d15beee,shania twain,when,country,226,265,2
+297,song_332d42e7ba49231d1631591d,mayer hawthorne,the walk explicit,hip-hop,491,565,3
+298,song_334ed9c90e46fb4ce65ea08b,dusty springfield,wishin and hopin,pop,251,325,2
+299,song_337b23571188d4570c77d038,lobo,dont expect me to be your friend,pop,258,283,2
+300,song_33879df9676dad5650341810,george benson,love x love,r&b,358,443,2
+301,song_33d190e8784c443d3e010b1e,iron maiden,sign of the cross,rock,310,337,2
+302,song_33dda9e320bdbc7ef4f41707,they might be giants,nothings gonna change my clothes,rock,226,255,1
+303,song_33de585f2a31d1edfe93a6de,gorillaz,clint eastwood clean version,hip-hop,618,822,4
+304,song_33fb8229aa1ebbfd25581bd5,the moody blues,nights in white satin,rock,254,297,2
+305,song_3403b665c57789a984f4e1bb,will smith,miami,hip-hop,679,859,4
+306,song_340e22fe80aa1f7d60dc570a,flo rida,good feeling,hip-hop,554,693,3
+307,song_342e3e8d35268dc2ab7bf1f8,kiss,100000 years demo,rock,236,275,2
+308,song_343972fdadc2802308d6b7ea,twenty one pilots,stressed out,hip-hop,554,680,3
+309,song_3459cd7591c8d129a7918e4d,israel vibration,greedy dog,pop,160,173,1
+310,song_346930f2fcb8feb4aeca913a,dissection,shadows over a lost kingdom,rock,79,98,1
+311,song_34930d4ad6aaf95f3d3533bf,rise against,swing life away,hip-hop,310,351,2
+312,song_34aa7acaecd3f3e6ffc84847,robbie williams,kids,pop,545,649,3
+313,song_34da066bae76b5732d59b3eb,alicia keys,tears always win,r&b,415,491,2
+314,song_34ebffd70ba6467c841fcf31,the friends of distinction,love or let me be lonely,r&b,108,124,1
+315,song_34f0c10d260bfb5ad785b5c9,roxette,like lovers do,pop,115,125,1
+316,song_35007af4ce17c6e0560cbea9,johnny horton,north to alaska,country,325,400,2
+317,song_35182f19883172654503f3df,william billings,jamaica,pop,95,107,1
+318,song_354c9232064df3b934199dfd,3rd storee,get with me,hip-hop,618,783,4
+319,song_35cd561be464f77e30f8141a,chicago,saturday in the park,rock,221,253,1
+320,song_362a71bbc3ee64609122a8e2,alan jackson,here in the real world,country,202,222,1
+321,song_36692e263807eae4baa411b5,de la soul,all good,hip-hop,704,905,4
+322,song_36826c19bb234977b7c47c5a,billy ray cyrus,these boots are made for walking,pop,192,234,1
+323,song_368512edec8e45b6931940a6,change,the glow of love,r&b,466,595,3
+324,song_36949de0d4d647533a801b61,taylor swift,speak now,country,446,539,3
+325,song_36be9af868b560d5035c6319,candlemass,dark reflections,rock,191,213,1
+326,song_36e22509742fea59b801987f,dru hill,how deep is your love,hip-hop,800,971,4
+327,song_36e9d878c54ebca13b469774,george strait,adalida,country,256,346,2
+328,song_36ec412d0a74330ee93dcfc3,john anderson,seminole wind,country,213,249,1
+329,song_370b07141ef3037b1df4b030,paula abdul,straight up,hip-hop,472,648,3
+330,song_372377ef85d71fbbe28451a8,bruce springsteen,fire,rock,220,258,2
+331,song_37539b1b634eb0c542ed29ca,accept,the king,rock,267,308,2
+332,song_37831424979e15652c0612e6,shirley bassey,for all we know,pop,112,120,1
+333,song_3854c7e6acb57f52e2b9400c,lonestar,what about now,country,318,373,2
+334,song_389c51af1179a8454b44b3f1,rockets,electric delight,pop,74,82,1
+335,song_38bdf91a01cd94dc0f0ee59d,billy paul,me and mrs jones,r&b,301,355,2
+336,song_39357ad50431b12345ba728e,dolly parton,here you come again,country,237,255,1
+337,song_399156271c3819c8e9164650,jagged edge,where the party at,r&b,867,1335,6
+338,song_39ccde2b2196dd43d3c75fcb,kanye west,never let me down,hip-hop,1182,1437,6
+339,song_3a4622ae3f1d567292c6bada,limp bizkit,crack addict,hip-hop,578,701,3
+340,song_3a665b1a9335b5bb572e9b40,gob,nothing new,pop,124,147,1
+341,song_3a7d92cac5312e222e7fa80a,robbie williams,nans song,pop,239,254,1
+342,song_3a82f7cf579ec41658bdce4a,megadeth,skin o my teeth,rock,231,262,2
+343,song_3b3e2ab109d2e74528ea5bd7,rage against the machine,guerrilla radio,rock,306,368,2
+344,song_3bce421030ec339aac91d7b8,stevie nicks,has anyone ever written anything for you,rock,174,191,1
+345,song_3bdf978cfcc7447a10798d39,isley jasper isley,i can hardly wait,r&b,328,393,2
+346,song_3bfaf46a0868811dacaa71ec,eminem,ass like that,hip-hop,793,1034,5
+347,song_3bfe3ce1781ab2c5d03d30a2,tool,part of me,rock,220,241,1
+348,song_3c5db6e9665230b7dd4a9079,mantronix,got to have your love,r&b,586,711,3
+349,song_3c80c69b4d2d03e81ed7dbf8,mary chapin carpenter,tender when i want to be,country,241,255,1
+350,song_3cac464b43ef90a7932b8659,george gershwin,swanee,pop,137,187,1
+351,song_3cce7726af99c761008a304d,my dying bride,into the lake of ghosts,rock,338,365,2
+352,song_3cff29051230403db60cc175,skid row,i remember you,rock,330,376,2
+353,song_3df2be621b8ffbdfa34c9e6c,eagles,try and love again,country,327,436,2
+354,song_3e1582f69070b48c810f368f,sam cooke,another saturday night,r&b,269,302,2
+355,song_3e722f8673624fd6fb05670a,george strait,peace of mind,country,211,241,1
+356,song_3e7a81a37e3625daa6f2db5b,groove theory,tell me,r&b,464,580,3
+357,song_3e7c113831cbeb62be347d5f,louis armstrong,everybody loves my baby,pop,78,98,1
+358,song_3ebfcf9457a6be1f93f0416d,julio iglesias,if you go away,pop,277,301,2
+359,song_3ece63a422eef9de72a163d7,lefty frizzell,i want to be with you always,country,135,156,1
+360,song_3f171802f4e925596d836166,little richard,the girl cant help it,r&b,441,585,3
+361,song_3f55707761e29cbd93cbe31d,etta james,id rather go blind,r&b,164,191,1
+362,song_3f5d6e529e6c8f51824c937d,stephanie mills,home,r&b,442,517,3
+363,song_3f664f8748963b23d484543b,gluecifer,little man,pop,70,82,1
+364,song_3f7340f88f475688ad07a38f,less than jake,shindo,rock,308,350,2
+365,song_3fb24445620c064682242d0a,pink floyd,shine on you crazy diamond part 2,pop,68,79,1
+366,song_401ad8f14eee045cd15d9a63,madness,grey day remastered,pop,242,265,2
+367,song_4027ddfad58f9c62956f862a,vanilla ice,ice ice baby,hip-hop,644,822,4
+368,song_40618126c94897f82a46f763,ja rule,im real,hip-hop,452,606,3
+369,song_40649519ea431317697d0ad2,vince gill,let there be peace on earth,country,176,180,1
+370,song_406ca33da301918d0465a965,caro emerald,the other woman,pop,318,366,2
+371,song_407460ef0dcdf6a996eb14f0,badlands,high wire,pop,171,213,1
+372,song_4083d3ab4535e0eb025abd6a,donots,life aint gonna wait,pop,229,283,2
+373,song_409b3989c6f905e9f0c2c43d,keith urban,without you,country,304,339,2
+374,song_409dc9f004b4034d097258da,rise against,great awakening,rock,120,132,1
+375,song_40aafe7015890ca832e6663b,the specials,its you,pop,197,244,1
+376,song_40ad009a417e3bcc36865d11,scotty mccreery,can you feel it,country,279,333,2
+377,song_40c7c5c6e88f381655224905,king crimson,lady of the dancing water alternate take,rock,94,108,1
+378,song_4106578be450e488930eb258,joe simon,power of love,r&b,234,270,2
+379,song_4181311e41762fa621dacf18,elvis presley,a little less conversation jxl radio edit remix,country,317,397,2
+380,song_41ddce8269ab866ff4e36a30,aretha franklin,rock steady,r&b,363,444,2
+381,song_41e2a3d6d26758bd9799bdd4,alabama,touch me when were dancing,country,181,210,1
+382,song_41e5d9b86f8ae1715b3341bd,bloodhound gang,no hard feelings,hip-hop,250,289,2
+383,song_4210a4dc401a9b7f6ed5a445,katatonia,dont tell a soul,pop,105,112,1
+384,song_421af6a0ed5cf0aa79ff064e,patti labelle,if you dont know me by now live,r&b,106,136,1
+385,song_422275821233457387b558a2,dru hill,in my bed,r&b,424,536,3
+386,song_4251fc92b48d6e095e41f110,john sebastian,welcome back,rock,301,329,2
+387,song_42561bed6aa87808a3405990,vanessa williams,colors of the wind,r&b,326,354,2
+388,song_42a23af74fe6d45b0727989b,elvis presley,got my mojo working,country,372,419,2
+389,song_42b7733c18177d39acd76843,raydio,jack and jill,r&b,398,589,3
+390,song_42cfd486efa022d1d11e886a,natalie cole,inseparable,r&b,107,129,1
+391,song_42d5f8a0e525d7c8e8e97e70,kool the gang,ladies night,r&b,177,226,1
+392,song_43157be6b36b4339f1e302ce,eminem,mosh,hip-hop,909,1136,5
+393,song_4323917589728244ee30239e,otis redding,shake,r&b,239,287,2
+394,song_435ca07b8efc7cd7691d98aa,fort minor,slip out the back,hip-hop,599,687,3
+395,song_4372b2285f09cd9502f49912,backstreet boys,the one live,pop,376,445,2
+396,song_43a80804c16ac38c50a5730b,primus,wynonas big brown beaver,rock,222,271,2
+397,song_43b5a77cb28c0c87aa490933,keith urban,blue aint your color,country,330,468,2
+398,song_43f1a98ce55036ff156617ee,percy sledge,when a man loves a woman,r&b,206,238,1
+399,song_440e9d2cfa6de478b506588b,nelly,hey porsche,hip-hop,487,637,3
+400,song_4416c060ac27cd782f818d2d,eminem,bad meets evil,hip-hop,842,1075,5
+401,song_4422ef229ac2dae3f0ec905e,carl perkins,matchbox,country,186,218,1
+402,song_4426e6ca51db3c63c6309d8e,afroman,because i got high,hip-hop,770,1076,5
+403,song_44937397172d48869e35b212,whitney houston,million dollar bill,r&b,425,641,3
+404,song_44a3af012fd2d6024ce3d87a,arrested development,people everyday,hip-hop,362,456,2
+405,song_44b1a10dd6d28c6a83a0bb5e,terry stafford,suspicion,country,181,220,1
+406,song_44d917c2e7cfe868844d6d41,eminem,the monster,hip-hop,803,1239,5
+407,song_44e32f67b6ea3832c2c14290,sugarland,tennessee,country,241,267,2
+408,song_44e6b9945039a97034fa951b,tanya tucker,walking shoes,country,241,284,2
+409,song_44fbff0e2d89119cb01c57ba,system of a down,pictures,rock,189,217,1
+410,song_450036cfad1d0b98f6cec432,iggy azalea,fancy,hip-hop,543,741,3
+411,song_4575f4496c50fe411d36f5cf,norther,dead,pop,155,223,1
+412,song_45af15246cb54784a8a5dc48,tag team,whoomp there it is,hip-hop,749,1136,5
+413,song_45f33004fa67ec5ba33a4d29,2pac,do for love,hip-hop,729,936,4
+414,song_46265ac95ebc078c90d373d2,the jackson 5,abc alternate version,r&b,533,907,4
+415,song_4648fee340af3f89c231bf6c,the searchers,sugar and spice,pop,191,222,1
+416,song_466db8d97c70b6eb40b2dcee,eminem,rain man,hip-hop,858,1124,5
+417,song_473fcc9653712187a6c6a85a,van halen,everybody wants some live,rock,223,299,2
+418,song_4782585c6d4875ce43c25fba,tavares,remember what i told you to forget,r&b,273,291,2
+419,song_47829314b5cbb068930184ff,yes,future times rejoice,pop,272,304,2
+420,song_4795dfe9fc6155321c5a72d9,taylor swift,fearless,country,339,397,2
+421,song_47a01e955d9307bab7fb248d,led zeppelin,celebration day alternate mix,rock,227,258,2
+422,song_47ad206f54db699295efc17d,pet shop boys,winner,pop,381,429,2
+423,song_4802fca413ae79c451bad35f,michelle branch,are you happy now,pop,275,350,2
+424,song_481a14c128f793713be6c918,rose royce,love dont live here anymore,r&b,193,221,1
+425,song_48432040bc8a7234564b784e,vengaboys,up and down,pop,111,124,1
+426,song_4868cf34897ba4393046c49d,blackstreet,good lovin,r&b,715,1012,4
+427,song_4880b410c783d3e8a04f5b19,mad caddies,good intentions,rock,203,221,1
+428,song_48848a66ac711c696ad7d732,andy williams,born free,country,114,134,1
+429,song_48dae5cafda76afc56e5598c,rod stewart,my foolish heart,pop,199,220,1
+430,song_48ef055be2b2ca598653df8e,eminem,kim,hip-hop,878,1204,5
+431,song_492206a7559ea62f59352b15,tlc,diggin on you,r&b,442,610,3
+432,song_492f7bb20dfad5f55358c630,scars of life,watch me drown,pop,305,363,2
+433,song_494c1dd97c8c0bc91d532f0a,tony christie,is this the way to amarillo,pop,373,528,3
+434,song_4959a1412ca35ac3857f7c65,cypress hill,cant get the best of me,hip-hop,1071,1378,6
+435,song_49c694ea3d88426bbd1c64cd,k7,come baby come,hip-hop,660,916,4
+436,song_49eaac66f519a6c00c29f2d6,dc talk,what if i stumble,hip-hop,484,538,3
+437,song_4a0578b767214a79fd332676,crionics,hallowed whores,pop,121,141,1
+438,song_4a217d0b1d28f7605d8169b8,snapcase,typecast modulator,pop,128,155,1
+439,song_4a2c90cc50cd201641d5ee65,george jones,im a one woman man,country,280,314,2
+440,song_4a5261fcb289b4ab288d369f,commodores,nightshift instrumental,pop,388,529,3
+441,song_4a67291dfbbb9d7dee79ac08,r kelly,i believe i can fly,r&b,371,438,2
+442,song_4aa3384f201c62f0f18acf90,jay z,big pimpin,hip-hop,1047,1571,7
+443,song_4ab704cdd76b75a1edd919a3,tesla,gettin better,rock,228,311,2
+444,song_4ac4264029fadc888c0ec1f0,stevie wonder,send one your love,r&b,198,214,1
+445,song_4aeeb3d017293e7eb18de578,amanda marshall,birmingham,pop,284,321,2
+446,song_4b07426a7d5f85f97e797cd4,metallica,harvester of sorrow live,rock,251,318,2
+447,song_4b41b5f3dfad745847404fb0,warren g,regulate,hip-hop,617,781,4
+448,song_4b4d2fe3a7784b3622b63257,electric light orchestra,sorrow about to fall,rock,183,204,1
+449,song_4b5ed22ea064b504e34621b5,marty robbins,lolene,country,172,193,1
+450,song_4b6ce0d90ca63393606da4d5,alanis morissette,uninvited,rock,113,141,1
+451,song_4b734331d9483dcd5e4920eb,usher,you make me wanna live,r&b,513,624,3
+452,song_4b79ae56101ca71eb2072057,shania twain,whose bed have your boots been under radio edit,country,361,434,2
+453,song_4b88b38e52c80ad8d82ba92b,eminem,role model,hip-hop,728,878,4
+454,song_4bb173a214289414451ae717,kurtis blow,way out west,hip-hop,832,1004,4
+455,song_4bc036dd727a3a8a955c9f08,jim reeves,bimbo,country,291,428,2
+456,song_4bc660a3769b5ba6f0fbd5ed,johnny cash,ballad of a teenage queen,country,329,384,2
+457,song_4bf77448ab57bba59f601c9c,the kelly family,every baby,pop,133,158,1
+458,song_4c010690ca79286fdaee5872,cypress hill,whats your number,hip-hop,551,608,3
+459,song_4c2de2633bb649963465afcf,vince gill,without you,country,121,128,1
+460,song_4c4e9405241e501e1c9fcf4e,randy travis,diggin up bones,country,321,492,2
+461,song_4c52d206c242188af6559cf9,alison krauss,oh atlanta,country,259,317,2
+462,song_4c5520e9afd147ac1dc15e88,sonata arctica,the end of this chapter,rock,364,460,2
+463,song_4c5ea5b5ba9cf5923f062e47,flo rida,club cant handle me,hip-hop,668,1046,5
+464,song_4c7e92575a3373b5d25b49d7,dr dre,murder ink,hip-hop,445,608,3
+465,song_4c998fece9bb8c2e3f28fc8b,alan jackson,wanted,country,172,203,1
+466,song_4c9da1eed87518cb124a9f91,montgomery gentry,hell yeah,country,415,495,2
+467,song_4cc28203ae5b5e1bc6196b2b,megadeth,99 ways to die,rock,298,338,2
+468,song_4cd7353a218c5c31985e8d96,miranda lambert,white liar,country,238,272,2
+469,song_4cd7bbf181592f35ebfef482,crystal gayle,straight to the heart,country,345,403,2
+470,song_4ce8194be2a474be7d0e5b9b,emmylou harris,even cowgirls get the blues,country,175,208,1
+471,song_4cfc1712f6f56072c075a8b7,dwight yoakam,two doors down,country,252,287,2
+472,song_4d063889607d9a889a50e508,dead to fall,memory,pop,75,85,1
+473,song_4d3076dc479eb761ad5403a5,willie nelson,georgia on my mind,country,111,118,1
+474,song_4d5211d90ba1d93f9481fe52,theatre of tragedy,to these words i beheld no tongue,pop,203,295,2
+475,song_4d5beef83140e2339727f071,michael jackson,love never felt so good original version,r&b,379,458,2
+476,song_4d5f553aab2242de7cbbe916,modern talking,wild wild water,pop,243,300,2
+477,song_4da22980ef0eba717328388c,elton john,pinball wizard,rock,314,411,2
+478,song_4dc6d6437e8edeaf16c19228,manowar,pleasure slave,rock,140,148,1
+479,song_4e23589be705e98f03c56042,alvin stardust,pretend,pop,178,204,1
+480,song_4e270710fe7c87ab5b843b91,wyclef jean,redemption song,hip-hop,278,351,2
+481,song_4e38936721b5f3e16b010b00,danko jones,forget my name,pop,263,296,2
+482,song_4e7ed83ce985f5150a3f7e0d,raydio,you cant change that,r&b,483,578,3
+483,song_4e89b06ebe8800c735a9dc30,flo rida,right round,hip-hop,609,753,3
+484,song_4ef074cfcb710df34b79b501,pixie lott,gravity,r&b,382,464,2
+485,song_4f04d6868d500ae1181fd1fe,syd matters,black white eyes,pop,184,198,1
+486,song_4f66e58db026e374a231c3e2,finger eleven,first time,pop,367,414,2
+487,song_4fa72fdc76bb5ad1aa7ceac9,al wilson,show and tell,r&b,313,390,2
+488,song_4ffecf5ba8fa962863cf39fd,johnny guitar watson,gangster of love,r&b,275,330,2
+489,song_502e83234c5bad18a0120481,kool the gang,cherish,r&b,280,350,2
+490,song_50664f54077f8e693125723d,xzibit,x,hip-hop,787,1038,5
+491,song_50a03e2e948332654dc3f74c,willie nelson,forgiving you was easy,country,196,214,1
+492,song_50c85de2603435f22ae92a95,radiohead,how do you,rock,104,119,1
+493,song_5138652fc764d54566db8411,don williams,tulsa time,country,226,294,2
+494,song_514433873d579979bdf627f3,10 years,half life,rock,185,202,1
+495,song_515986c758a45eee74ecd5d2,the blues brothers,hey bartender,r&b,188,236,1
+496,song_51ab798832f28b2bad405a8e,monifah,touch it,r&b,597,678,3
+497,song_5211e853dea27e0924c6136a,danko jones,first date edit,pop,300,371,2
+498,song_5240841f05f77ad838d23023,elton john,wicked dreams,rock,248,264,2
+499,song_5245d9f12a84fdf7b4a30726,ja rule,always on time,hip-hop,710,867,4
+500,song_525e5fcdb5f52b5810c0b775,akon,right now na na na,hip-hop,582,678,3
+501,song_52a3eaed5b152459b3be697b,r kelly,home alone,r&b,535,649,3
+502,song_52a46fef155a35c0c87da4bc,aretha franklin,at last live,r&b,480,681,3
+503,song_52d18a8a590c5326402839c7,keith urban,days go by,country,342,411,2
+504,song_530b756824cd778bb8d5335c,george jones,wine colored roses,country,174,197,1
+505,song_5375b7646710925dea8af20a,simply red,for your babies,pop,261,287,2
+506,song_53d479f9fa46436c6cf2da00,black sabbath,headless cross,rock,336,377,2
+507,song_53f73953c0f57a31aec6fc98,sister sledge,all american girls,r&b,141,161,1
+508,song_53fb5a2d01b9ed51ffab6769,in flames,as the future repeats today,rock,274,312,2
+509,song_540e24d0ceff7e27b611e45c,toni braxton,long as i live,r&b,392,485,2
+510,song_54577521febaefdb2d425ef8,electric light orchestra,ordinary dream,rock,233,256,1
+511,song_54aa78b81fdbd58db9829a57,barry white,let the music play,r&b,569,781,4
+512,song_54c5df53368ea1b831eaa8b1,george hamilton iv,abilene,country,108,165,1
+513,song_54d67e13ec402ff75a902e66,running wild,the rivalry,rock,246,271,2
+514,song_54e3b95ee22fafad475c2a87,george michael,where or when,pop,123,128,1
+515,song_54ffbbab09a5633dc5c587cb,alkaline trio,another innocent girl,rock,275,298,2
+516,song_55145cdda10e1a8a684b8d53,sean kingston,beautiful girls,r&b,428,540,3
+517,song_55168a041aa06277479029cc,dru hill,never make a promise,r&b,647,723,3
+518,song_5518689adbc77069f581760e,reel 2 real,i like to move it,hip-hop,605,760,3
+519,song_556c9e722673a13dee057509,insane clown posse,the greatest show,hip-hop,587,769,4
+520,song_556e95b5cd8468d5b563171d,take that,the day the work is done,pop,367,402,2
+521,song_55754b66d54821bb731d974d,ne yo,sexy love,hip-hop,362,434,2
+522,song_558c83c6a8244bc0ebb1ce1b,sammy kershaw,politics religion and her,pop,132,156,1
+523,song_55cd95155d9496874d8d0e60,kanye west,all falls down,hip-hop,782,1036,5
+524,song_55da39679d30c94ffa061160,garth brooks,the dance,country,177,209,1
+525,song_55e87f4cf70a1f73ba83452d,jay z,excuse me miss,hip-hop,845,1167,5
+526,song_55f6d26ccf3f812ab5fed9c1,fort minor,kenji,hip-hop,784,916,4
+527,song_55f82740121321023a0b7034,love unlimited,im so glad that im a woman,r&b,328,400,2
+528,song_560b6bcc1cbc93e10db7dda2,bryan ferry,dont stop the dance live,pop,170,220,1
+529,song_5610be40a77416692eb71cca,emmylou harris,together again remastered,pop,111,122,1
+530,song_562ccf2ac3e3de91b405eec6,tracy chapman,fast car,r&b,526,580,3
+531,song_567ed834ca861fa19db8febc,iggy azalea,trouble,hip-hop,527,682,3
+532,song_568f46469755294a34fe2458,luther vandross,my favorite things,r&b,186,226,1
+533,song_5699d9b489449d094706d431,alicia keys,no one acoustic,r&b,360,431,2
+534,song_56b795a57a7bdae24bce29bc,bone thugs n harmony,look into my eyes clean version,hip-hop,782,1061,5
+535,song_56c42b0ebe958c4a4ee3fa95,nile,the blessed dead,rock,125,155,1
+536,song_56d600d4de8c9f30842052d2,john legend,save room,r&b,306,356,2
+537,song_56f4a40265c84b84155a0681,fat larry s band,zoom,hip-hop,284,322,2
+538,song_570f1d777da933ace80a7887,papa roach,last resort,rock,363,473,2
+539,song_573b3c97ac5684448e079f66,baha men,who let the dogs out,hip-hop,517,801,4
+540,song_575baa4a652e0d923cbad3ba,entombed,to ride shoot straight and speak the truth,rock,157,178,1
+541,song_57c813e749ec600d108d69c7,pet shop boys,shopping,pop,205,288,2
+542,song_57cfa2ab1f3aa5260d81a79b,burt bacharach,whats new pussycat,pop,179,264,2
+543,song_57f78bd323d1c0c076210674,trisha yearwood,believe me baby i lied,country,288,338,2
+544,song_57f8dc55d29d613fc6f43b71,patsy cline,crazy arms,country,118,131,1
+545,song_583da25c7cb592b422c8ac3f,clean bandit,symphony,pop,336,408,2
+546,song_584962e6e1956eb359aa789f,toto,goodbye elenore,pop,286,343,2
+547,song_587415030bf75df3f4413433,the everly brothers,cathys clown,rock,176,217,1
+548,song_589208aa3312c0d59fa34f0c,metallica,moth into flame,rock,283,338,2
+549,song_58f5e47b0c268dd97515d7d3,jay z,change clothes,hip-hop,727,946,4
+550,song_58f756e6639b3aa541d47af4,franz ferdinand,michael,rock,353,423,2
+551,song_58f9d67530545fac3afb5ff5,r kelly,half on a baby,r&b,536,700,3
+552,song_592bbdb0b3a976ec18f37fcc,ll cool j,you and me,hip-hop,1002,1280,6
+553,song_594959058cafbe5d751edfc0,black eyed peas,shut up,hip-hop,1010,1376,6
+554,song_595369e019290e36a0a3bb50,talking heads,burning down the house,rock,208,246,1
+555,song_59776262d646f0fd99c99b5a,dimmu borgir,the insight and the catharsis,rock,243,298,2
+556,song_59802e560b1f842a8157e32a,boyz ii men,end of the road,r&b,758,976,4
+557,song_5987a10d7b4d1c1552a1f143,sade,the sweetest taboo extended mix,r&b,291,340,2
+558,song_59a42f4e254232e0316c39d5,ricky van shelton,from a jack to a king,country,161,166,1
+559,song_59d9051864857a4e2a08cd40,color me badd,i wanna sex you up,r&b,385,517,3
+560,song_59dd7ee06e680a8a9d1d5d27,millencolin,jellygoose,rock,322,351,2
+561,song_59e36b848c8495a8197c6a7a,eric clapton,someday after a while,rock,118,146,1
+562,song_59e4020b08ab4314842bddc1,the mavericks,there goes my heart,country,205,217,1
+563,song_5a0c4b317ea81e6065d549a7,josh gracin,when i see an elephant fly,country,138,150,1
+564,song_5a34060e814072a8375e1899,audioslave,doesnt remind me,rock,307,368,2
+565,song_5a34378b042c6fb0ac674a0e,korn,make me bad,rock,271,348,2
+566,song_5a64b862f120870c67a3deef,tesla,freedom slaves,pop,320,422,2
+567,song_5a7a57d4a15f0b5a4f644b01,elvis presley,just tell her jim said hello,rock,135,152,1
+568,song_5ae213ba5ee7cc9a64dbc308,the notorious b i g,mo money mo problems,hip-hop,734,921,4
+569,song_5b01cdda947ba9174af352b6,buddy holly,everyday,country,160,203,1
+570,song_5b05d557286a2210c53df54f,louis prima,just a gigolo i aint got nobody,r&b,431,666,3
+571,song_5b4be933166edd29c13c0a99,eminem,like toy soldiers,hip-hop,924,1128,5
+572,song_5b583442e754312b8dda35c4,jamiroquai,alright,r&b,329,380,2
+573,song_5b8db2357b336f7b47f1a3bd,ludacris,splash waterfalls,hip-hop,478,724,3
+574,song_5c92b90f4db211d0b2f182d8,cypress hill,rock superstar,hip-hop,909,1146,5
+575,song_5ccf2d426f0a9810b11c5b37,ramones,baby i love you,rock,255,282,2
+576,song_5cdc6e5f5ee4b95643fa7181,paolo nutini,candy radio edit,pop,446,538,3
+577,song_5cf0cfc0503f68f56bd76f74,coolio,gangstas paradise,hip-hop,526,697,3
+578,song_5d2ab3d9fa32201f066591e5,hatebreed,burn the lies,rock,98,112,1
+579,song_5d88433c8f8b069f40d2db9d,dc talk,alas my love,hip-hop,111,123,1
+580,song_5d8f3e2fcfe5f7aba7137ba8,aerosmith,jaded,rock,242,318,2
+581,song_5d9ee5d1bfce149da606018f,pixies,ed is dead live,rock,159,206,1
+582,song_5dbddef80fd9c48c9fc89b5b,conway twitty,i see the want to in your eyes,country,160,177,1
+583,song_5dbf12d720c0c08a3f9abae2,akon,smack that,hip-hop,656,903,4
+584,song_5dd8f0321001af8f0571e7bd,coal chamber,rowboat,rock,112,124,1
+585,song_5e482c51acf337b7aadba407,bobby brown,every little step,r&b,591,691,3
+586,song_5e77adb042b17252081026a2,lenny kravitz,destiny,rock,144,160,1
+587,song_5e8271082f7f94e302007f91,julie rogers,the wedding la novia,pop,133,147,1
+588,song_5ea928fec428a24a6d2369ed,the jackson 5,never can say goodbye,r&b,433,584,3
+589,song_5eda0acf931d20d70527a6b0,the isley brothers,shout live,r&b,478,739,3
+590,song_5edf9ca7d3f20bcc85b9ac95,twiztid,bury me alive,hip-hop,510,623,3
+591,song_5ef3c4931f5a87de248d0282,insane clown posse,take me away,hip-hop,572,671,3
+592,song_5f122ce5710e6cf1c53a59ff,westlife,mandy,pop,270,294,2
+593,song_5f1c33132e7d0b0029dece00,johnny nash,i can see clearly now,pop,146,165,1
+594,song_5f203902581c55ed83d55935,mary j blige,pms,r&b,416,579,3
+595,song_5f2c354125574e83a08d8539,coolio,gangstas paradise radio edit,hip-hop,490,662,3
+596,song_5f4bebf83b310e6be6694930,ll cool j,aint nobody,hip-hop,437,539,3
+597,song_5f921156b8f0dcae79efd5d6,barry white,playing your game baby,r&b,186,240,1
+598,song_5fc5064b936b98814b4d55a3,jamiroquai,blow your mind,r&b,182,198,1
+599,song_5fdf81edc4b340f3862142c4,david allan coe,you never even called me by my name,country,404,479,2
+600,song_5fe97a052d1fbe5d38880e6d,king crimson,moonchild,rock,102,116,1
+601,song_60744767b65b0c4743b1dedb,chris brown,gimme that,r&b,580,849,4
+602,song_60c5141b3b14fbd672fee71e,al jarreau,boogie down,r&b,210,228,1
+603,song_612892c5f598b4dfa4070797,red hot chili peppers,what it is demo version,pop,644,752,3
+604,song_61ef07c10c9ca290c6e7941a,van halen,one i want,rock,364,485,2
+605,song_61fed512f1a65ce61182a7b1,reba mcentire,climb that mountain high,country,146,165,1
+606,song_6201d01e205bef4266f7f7ba,plan b,love goes down,hip-hop,276,357,2
+607,song_6212a2c9e938c293a9dee9ed,infinite mass,shes a freak,hip-hop,324,389,2
+608,song_6222eb36732ef979abd9ad1c,johnny cash,i walk the line,country,191,213,1
+609,song_625399348b10085138aab0c9,the beautiful south,we are each other,pop,337,404,2
+610,song_628db729ff00ecc3a40f020a,miranda lambert,only prettier,country,301,354,2
+611,song_6314f9a7692a215c83f79f7d,joe mcelderry,the climb,pop,352,407,2
+612,song_6362da9c1bba97edd9527074,eminem,cleanin out my closet,hip-hop,786,1021,5
+613,song_63d63e176ef119d2e5eb8548,prince,get off,r&b,288,346,2
+614,song_63dee67d0343b7055ba87daf,maroon 5,sweetest goodbye demo,pop,233,255,1
+615,song_641830997c72b49856f75f07,dream theater,finally free,rock,462,533,3
+616,song_641f9b04fb7870d2848863af,depeche mode,world in my eyes,pop,237,249,1
+617,song_6432c52649047e95b01a1789,pearl jam,u,rock,156,207,1
+618,song_648a90205a433f96b514c349,our lady peace,starseed,pop,230,272,2
+619,song_6490c5640a9280e0082581fb,flo rida,low,hip-hop,739,1040,5
+620,song_64f991b323b5881236a9572c,waylon jennings,are you sure hank done it this way,country,175,210,1
+621,song_65299480b9a86048638b0964,aretha franklin,i say a little prayer live,r&b,321,431,2
+622,song_654c5fb216619a7bd098d350,50 cent,21 questions,hip-hop,651,768,4
+623,song_657acaa6c602b9ff897df971,james brown,cold sweat,r&b,147,178,1
+624,song_6591d18b542edee14f53b6d0,george strait,easy come easy go,country,151,181,1
+625,song_65f6868e883a0aae8d40f678,ray price,pride,country,142,159,1
+626,song_6609fc7eab25e479686267bc,electric light orchestra,nightrider,rock,190,225,1
+627,song_6624dafb71f0f875449cd84f,the moments,love on a two way street,r&b,203,225,1
+628,song_6688ecac25835a2e834d00d8,van halen,humans being,rock,175,228,1
+629,song_668acd6fd940e0995b532bd3,george strait,murder on music row,country,246,281,2
+630,song_668e810572c4a3d611328b91,patty loveless,on down the line,country,298,372,2
+631,song_6728c3509e56272bb14fddd3,boyzone,father and son,pop,267,302,2
+632,song_675a087dae7b0444ad943f18,prince,sign o the times,r&b,258,300,2
+633,song_678d23727773c30203a55d98,tom jones,burning hell,pop,184,212,1
+634,song_67c2aecc2690a235b23f75a2,shaggy,angel,r&b,588,788,4
+635,song_67d957c14516687b895d6f0a,cover drive,twilight,r&b,455,575,3
+636,song_67dcff4593c1a20230e37f55,lady gaga,the edge of glory live,pop,498,630,3
+637,song_6820a9854587425f4dd80409,down low,once upon a time,hip-hop,343,383,2
+638,song_6839787bb9c9150e3322b495,rise against,like the angel demo,pop,221,247,1
+639,song_68602edb7f547aeed290e70b,pet shop boys,here,pop,183,208,1
+640,song_6873e2b7dfce6311ce97c3ea,eminem,role model clean version,hip-hop,693,825,4
+641,song_68790473df6a6596acda90e5,barathrum,virgin blood spiller,pop,197,262,2
+642,song_68a867cee2be13dd699a8be7,toto,lion,pop,247,328,2
+643,song_68e6fe38cb4d23ce64b2202c,otis redding,respect,r&b,249,307,2
+644,song_69278f31d6386a1c7b2b9921,frenzal rhomb,mum changed the locks,rock,125,140,1
+645,song_69580776df664c39da989fdb,symphony x,paradise lost,rock,292,351,2
+646,song_69625d79a1dfdee324209165,anne murray,go tell it on the mountain,country,128,140,1
+647,song_696629081665a35ef57a830d,snoop dogg,murder was the case remix,hip-hop,581,748,3
+648,song_697bfdab1d960d7287add28d,rascal flatts,backwards acoustic,country,473,544,3
+649,song_697f71c8f08297feca6c1905,clarence carter,patches,r&b,475,548,3
+650,song_69c036b1903efb44e3d2e548,elen levon,wild child,hip-hop,382,410,2
+651,song_6a6ef480db4a3634581881e9,patrice rushen,forget me nots,r&b,320,360,2
+652,song_6a802b457b8388e68d504b7a,vanessa williams,dreamin,r&b,134,152,1
+653,song_6aa1c0a3e8c2d65b5f2bef79,fats domino,im ready,r&b,253,311,2
+654,song_6aabb0c8d56fa95906281d1e,etta james,i just want to make love to you,r&b,270,306,2
+655,song_6ad5e7f20485f38ede2d1a77,sevendust,schools out,rock,165,202,1
+656,song_6afa69f47a8947bf699227de,the real thing,you to me are everything,r&b,421,479,2
+657,song_6b0255a97af04429517338cf,carole king,up on the roof,pop,208,227,1
+658,song_6b2cd647b827c03b23dbfa9c,bowling for soup,the bitch song,pop,238,282,2
+659,song_6b5d2e88caea61924d6a19f3,little texas,god blessed texas,country,155,174,1
+660,song_6b83405668dbaceef023c380,nat stuckey,plastic saddle,country,222,249,1
+661,song_6ba4df11b8aad98fa15208e1,limp bizkit,faith,hip-hop,223,258,2
+662,song_6bab23ec861004b9fcc6eab8,eminem,space bound,hip-hop,755,945,4
+663,song_6bae7cf0b78f22ccf3710e7c,pink cream 69,keep your eyes on the twisted,pop,202,237,1
+664,song_6be3e035064892e7ff78dd3b,lionel richie,all around the world,r&b,206,232,1
+665,song_6bed7e42370f5bcbc1685d49,darius rucker,wagon wheel,country,363,434,2
+666,song_6bf4d005a35dd2755e3e8a79,isaac hayes,one woman,r&b,350,394,2
+667,song_6c17a4b65cfd2273484fe7ca,alicia keys,put it in a love song,r&b,664,791,4
+668,song_6c788d1315d79d8450e14521,cypress hill,trouble,hip-hop,682,960,4
+669,song_6cd9da2815b9f061e6eafb98,trini lopez,smile,pop,115,133,1
+670,song_6cda406a545b22b078b93c5b,sonata arctica,san sebastian,pop,310,351,2
+671,song_6ce9aa9884fec00e04d8aa37,black eyed peas,my humps,hip-hop,687,937,4
+672,song_6d0c9783bbca5ebaf9890928,radiohead,polyethylene parts 1 2,rock,124,156,1
+673,song_6d19a22f04b7f3e590fcd064,george strait,write this down,country,210,234,1
+674,song_6d1a9ed59be02ec60a8e44a5,ceelo green,fuck you,pop,555,806,4
+675,song_6d253b2f8e842c6da3c5e3f8,missy higgins,everyones waiting,pop,180,211,1
+676,song_6d7fe3bb82ef093cf82c234c,elvis presley,johnny b goode,country,123,141,1
+677,song_6de3f6d8dd2c467875e9edf4,george benson,turn your love around,r&b,335,395,2
+678,song_6e18af447fa4d56a4c32d753,evergrey,a scattered me,pop,176,189,1
+679,song_6e3c6b46072b265ca912ef38,don williams,i dont think about her no more,country,144,167,1
+680,song_6e599d22c731a2c3b1b5e75b,will smith,men in black,hip-hop,561,729,3
+681,song_6e775942b497b85de527cfcb,jethro tull,minstrel in the gallery,rock,353,483,2
+682,song_6eb87fc8f46c1c75b14ec5ae,will smith,switch,hip-hop,585,817,4
+683,song_6ec61fd9b3ac7f2c12f24ce4,garth brooks,learning to live again,country,284,351,2
+684,song_6ed3594b81aabecc3a081386,50 cent,in da club,hip-hop,728,1020,5
+685,song_6ed924bbf6e9cb8552a16aa5,kid rock,american bad ass,hip-hop,650,844,4
+686,song_6ee2d9e65684b59e4a91d8a9,the bellamy brothers,vertical expression of horizontal desire,country,180,213,1
+687,song_6ef029c82dd449978fa607c5,incubus,smile lines,rock,167,188,1
+688,song_6f12ae2c245723818fb3725c,asia,time again live,pop,144,156,1
+689,song_6fabd7ac351d6628a846c56c,diana ross,why do fools fall in love,r&b,160,196,1
+690,song_6fc08b1dfcfc9ef95d8ca693,marilyn manson,burning flag,rock,263,303,2
+691,song_6fc92c20e8d3506fef11ce32,shanice,i love your smile,r&b,309,370,2
+692,song_6fed48cec0d4c8d32a88bc16,stevie wonder,a place in the sun,r&b,198,221,1
+693,song_702ab2b32a4654c14d48b29b,easton corbin,i cant love you back,country,190,206,1
+694,song_70336b361ff87d3d764dce28,blink 182,21 days,rock,140,155,1
+695,song_70511a6a8d981f89dbee6819,scorpions,cant live without you,rock,348,473,2
+696,song_705ab8cff4f8d4ff9ac973fb,john denver,how can i leave you again,pop,221,239,1
+697,song_70707383c17b3b68e9d1862f,brenda lee,eventually,country,120,128,1
+698,song_709724eba819ab40dac3f581,roy acuff,tennessee waltz,country,136,140,1
+699,song_70a687459cb7565b8f4f29bf,patsy cline,heartaches,country,141,186,1
+700,song_7109ce88dee3d4823703ce58,village people,san francisco youve got me,r&b,554,792,4
+701,song_712a4169b07edb8cd38d277d,lee roy parnell,we all get lucky sometimes,country,165,181,1
+702,song_713915f4aabde303788d0f53,d12,shit on you,hip-hop,1258,1662,7
+703,song_71decfb9af5d88a04917b05d,poison,let it play live,pop,160,178,1
+704,song_71f80476e378ae583765b7b4,ambrosia,youre the only woman,rock,346,427,2
+705,song_7201b458cc5d10a62ebe807a,david sneddon,stop living the lie,pop,250,278,2
+706,song_72185464f1223395786d4ab8,shania twain,ka ching,country,362,483,2
+707,song_723b314b83e000c4dcc8db80,brad paisley,crushin it,country,359,454,2
+708,song_72405a201730434598dbfc19,levert,casanova,r&b,305,362,2
+709,song_72a578bed6b959fdb3d318f9,sade,love is stronger than pride,r&b,174,191,1
+710,song_72ca3e6e4fea9a72eed11731,ziggy marley,true to myself live,hip-hop,272,301,2
+711,song_72fae5afc7fac1fe0bc75557,willie nelson,would you lay with me in a field of stone,country,116,120,1
+712,song_731e202f5576dceb2ee2f87f,inxs,new sensation,rock,246,287,2
+713,song_73367cc12bd3b0f55c89e851,mi sex,people,pop,302,389,2
+714,song_735c1c94b3f8836e43e8c9f2,george gershwin,somebody loves me,pop,107,133,1
+715,song_7380d828c9967566a8fdf6fd,richard marx,endless summer nights,pop,218,238,1
+716,song_7381f38467671dfa24adc35c,the sylvers,boogie fever,r&b,306,355,2
+717,song_738a5773bb39c38d0a3e8b78,peggy lee,do i love you,pop,201,208,1
+718,song_73c1a1b5633111ea7d4bdd3e,johnny diesel and the injectors,cry in shame,pop,357,569,3
+719,song_73ca3d30b60ff8b5275780ad,mc lyte,cold rock a party,hip-hop,631,757,3
+720,song_742fd34afa24887a2a733bf1,passenger,holes,rock,412,497,2
+721,song_74c6c4adc28ea460f35fce3c,rod stewart,when we were the new boys,pop,330,347,2
+722,song_74ccc0cb18d81fdf8f70ff35,bee gees,new york mining disaster 1941,rock,179,213,1
+723,song_750808e8400df9e585c7f81d,r kelly,when a womans fed up,r&b,507,592,3
+724,song_7523c4a19edce7ea36d7085f,insane clown posse,slim anus demo,hip-hop,912,1190,5
+725,song_756a8edb6669bb5c8e9e3e92,kanye west,through the wire,hip-hop,844,1063,5
+726,song_75d72165e73e786ac7a29370,johnny cash,a boy named sue,country,681,792,4
+727,song_75d7363262f4cb61902338e1,blackfoot,diary of a working man,rock,195,215,1
+728,song_75e0d498a6b543636258ce6b,eminem,stan,hip-hop,1444,1752,7
+729,song_760b3429d1ce45fade30ce7e,monica,for you i will,r&b,478,577,3
+730,song_7666abef001badf796ea6fe4,in flames,take this life,rock,291,324,2
+731,song_767f53bbaa06945f444a4813,donell jones,u know whats up,r&b,378,476,2
+732,song_7682ef563adcf739ff17381c,marilyn manson,the fight song live,rock,377,441,2
+733,song_768a90727023e1a16caeda4b,marvin gaye,how sweet it is to be loved by you,rock,278,322,2
+734,song_768b91fc1813bc8b2eddb2b6,manowar,the crown and the ring,pop,171,192,1
+735,song_769cd700ac0f79eaf7327adb,aretha franklin,until you come back to me demo,r&b,270,335,2
+736,song_76aaa425a114ba99d73c524a,cradle of filth,tearing the veil from grace,rock,670,819,4
+737,song_76c775a3607247d9b1225386,elvis presley,kentucky rain,country,264,308,2
+738,song_76d3cd9da7e66a84d46a6e71,gym class heroes,taxi driver,hip-hop,302,363,2
+739,song_772158d54a40d1c6ad9b33f1,gwen guthrie,you touched my life,pop,174,212,1
+740,song_772706826cb3bd987d9884c9,tim mcgraw,if youre reading this,country,294,321,2
+741,song_7747ed1fc6468ad210ce998d,dc talk,what if i stumble live,rock,397,515,3
+742,song_778231e960462faeda78f810,tim mcgraw,back when,country,346,375,2
+743,song_77aaf922c7e1a0a306c7eb53,sister act 2 cast,aint no mountain high enough,hip-hop,315,374,2
+744,song_77b866690d673b2eb7bc987d,seal,crazy acoustic version,pop,210,236,1
+745,song_7824bac85acfcd1c9d4079b6,fay lovsky,maggie,pop,217,275,2
+746,song_782d29bafc3fe99adb945b35,neil young,roll another number,pop,138,163,1
+747,song_7886ed5c0f10e8ab354357f3,conway twitty,tight fittin jeans,country,284,312,2
+748,song_78a06da1bf7a0a51f22336cb,radiohead,15 step,rock,163,186,1
+749,song_78cca9e0668065d746886687,akon,lonely,r&b,619,829,4
+750,song_78d04c88281ff1dbeea3315f,the notorious b i g,miss u,hip-hop,832,1152,5
+751,song_78e2773c7547c4bf944e62ed,don gibson,oh lonesome me,country,222,255,1
+752,song_792baa08250e8a84303dadf5,black eyed peas,hands up,hip-hop,844,1206,5
+753,song_7949af3abe877a91486ff604,beastie boys,sabotage,hip-hop,264,354,2
+754,song_799e55906a772ef6c6c0aefa,ceelo green,bright lights bigger city,hip-hop,297,394,2
+755,song_7a0fb0a8ee39ce3744f3993e,whitney houston,i wanna dance with somebody who loves me,r&b,434,543,3
+756,song_7a3e083e5eb99d76b2da0cfa,atomic kitten,ladies night,pop,425,578,3
+757,song_7a42f1202ed0f0b458722b23,patsy cline,anytime,country,85,98,1
+758,song_7a763317a3f678eb95c18580,outkast,the way you move,hip-hop,579,763,3
+759,song_7a77c57a10bbe43a4b0fcfcb,the isley brothers,summer breeze live,r&b,158,203,1
+760,song_7a8a5e89f560ada5e1690aea,kirk franklin,brighter day,r&b,318,358,2
+761,song_7a95fd0dfc3d1843ac23d7f7,alicia keys,a womans worth,r&b,560,744,3
+762,song_7ac9fd07c3a89e96a7cf4a42,creedence clearwater revival,i heard it through the grapevine,rock,303,357,2
+763,song_7b01b2484974ff1d6667bb36,dream theater,outcry,rock,232,248,1
+764,song_7b22598398a1d8f99f8b4a43,sheryl crow,summer day,r&b,358,382,2
+765,song_7b5d443220dd80f73d19248f,diana ross,remember me,r&b,259,290,2
+766,song_7b66dc9717d9b7fc8fddb62a,gym class heroes,stereo hearts,hip-hop,638,821,4
+767,song_7bf9913181cb7399d5d6f916,brian mcknight,anytime,r&b,191,211,1
+768,song_7c1ef93c8a942015fbffbe63,black sabbath,snowblind,rock,161,188,1
+769,song_7c4cb411f61b81ea1d9c142c,wilbert harrison,kansas city,r&b,202,240,1
+770,song_7c8fa146b165fb95c4756597,johnny lee,when you fall in love,country,279,305,2
+771,song_7ca6b793c6c9ee98f94799b0,childish gambino,feels like summer,r&b,271,298,2
+772,song_7cadb827c8d7344d63a699ed,guy mitchell,she wears red feathers,pop,373,469,2
+773,song_7cadba1ef12ade8df95b8d14,the weeknd,the hills,r&b,500,660,3
+774,song_7cc8673083db91c7c699f691,status quo,juniors wailing,pop,206,254,1
+775,song_7d114c89c92ffdfb4e0926c7,james ingram,yah mo b there,r&b,315,415,2
+776,song_7d3112fcc2a5f654c723f816,faithless,insomnia original mix radio edit,hip-hop,244,314,2
+777,song_7d4c59cfea2402245ed2b2eb,tracy byrd,you lied to me,country,181,196,1
+778,song_7daf8d9584afd2ed597a0660,jimmy buffett,son of a son of a sailor,country,286,319,2
+779,song_7e30d18462b7ac2548f28cb9,fantasia,lose to win,hip-hop,331,375,2
+780,song_7e31a962e225a3ee1577412d,aaliyah,are you that somebody,r&b,584,779,4
+781,song_7e42c232b6d40523fad110d5,red hot chili peppers,sex rap,hip-hop,279,323,2
+782,song_7e64f8d1f2dc43b130d16c0f,vanessa williams,the sweetest days,r&b,162,179,1
+783,song_7e78bdb9c05d7c4a5c473aef,pink floyd,in the flesh,rock,84,109,1
+784,song_7e79b006c39d406abe4563d1,shania twain,you win my love,country,360,427,2
+785,song_7e82a0e416372e2693289c2c,blur,ernold same,rock,116,134,1
+786,song_7ec59b341c527d34cbe6b689,brenda lee,all alone am i,country,159,166,1
+787,song_7ed4f70e41a7e6be7009a9df,bizzy bone,thugz cry,hip-hop,946,1168,5
+788,song_7ef7aad6be4217d15501d0ac,lisa stansfield,all around the world,r&b,504,634,3
+789,song_7f109c0cafc255cf8e1a0e8b,roy orbison,twinkle toes,pop,310,389,2
+790,song_7f179212327075db3abd1925,the floaters,float on,r&b,403,492,2
+791,song_7f2b8d95ddaee5b8c049e14c,spice girls,mama,pop,409,496,2
+792,song_7f5401dd47b309da144d8615,kasey chambers,cry like a baby,country,225,250,1
+793,song_7f6896d59944097d58cd72ed,pavement,spit on a stranger,rock,203,249,1
+794,song_7f7243768d9c9dedc2cd8ee3,garth brooks,we bury the hatchet,country,249,316,2
+795,song_7f767ee0c4e5a3a3b2c78417,delilah,breathe,hip-hop,179,205,1
+796,song_7f81817274e165641abc89f4,boyzone,oh carol,pop,341,419,2
+797,song_7f82eb1d170b3a570fd6cc19,blaze ya dead homie,nasty,hip-hop,661,870,4
+798,song_7f8494a4cf6b9c4797fb46ad,van halen,sinners swing,rock,357,494,2
+799,song_7f88f46d9c11a8c5891a8ad0,amy winehouse,back to black original demo,r&b,165,175,1
+800,song_7f98e82ad4b5042bcc9469c5,black oak arkansas,memories at the window,rock,182,200,1
+801,song_7fb84ac771747e25e2b921de,the notorious b i g,one more chance,hip-hop,864,1100,5
+802,song_7ff3ee09f3a64529ecab9c79,eminem,my name is original,hip-hop,793,1074,5
+803,song_8000f3d575918b145730c63c,n trance,da ya think im sexy radio edit,pop,505,647,3
+804,song_80189a94f880085a78797d09,eminem,stan instrumental,hip-hop,300,342,2
+805,song_8018aa83692b7a7019dc4f55,amanda perez,angel,hip-hop,383,431,2
+806,song_808924bb41649a04138c2048,mary wells,bye bye baby,r&b,273,353,2
+807,song_80e326345ae9dbbb2c229bc2,chad brock,yes,country,274,323,2
+808,song_80e34011ddc995f72acc20b2,mazzy star,fade into you,rock,152,165,1
+809,song_80fadb7903e5d75bcf2303b1,whitney houston,count on me,r&b,354,391,2
+810,song_811e2dfd9f6c74b0bc6f9dec,bee gees,to love somebody,rock,240,299,2
+811,song_81611c30836a30f4d3e2f274,aretha franklin,call me,r&b,244,337,2
+812,song_8164a4c32e177a114833c69e,kelis,trick me,r&b,379,438,2
+813,song_81cc53d287a0df11efc18a4a,dido,dont believe in love,rock,333,387,2
+814,song_81d34c47a27089dd56d82143,perry como,catch a falling star,hip-hop,230,261,2
+815,song_8232ac4ee5c17833807e03e8,eminem,crack a bottle original demo,hip-hop,941,1209,5
+816,song_82586601724eec874696b8d2,missy elliott,the rain supa dupa fly,hip-hop,468,608,3
+817,song_82640d3ee63c31d80b320434,strung out,never speak again,rock,222,237,1
+818,song_82a9c44826cf7451fbbf0536,peter andre,mysterious girl,pop,354,386,2
+819,song_82cff1b5d6d70335944bc916,skeeter davis,last date,country,146,157,1
+820,song_834b00709ac925483fd0edfa,chaka khan,angel,r&b,184,229,1
+821,song_83577ee8c213efab28322ed4,diana ross,surrender,r&b,157,177,1
+822,song_83625429dcf1d1b839981b87,biffy clyro,joy discovery invention,rock,178,207,1
+823,song_8376520469ae4da8af137d84,blink 182,man overboard,rock,277,333,2
+824,song_8377f8274d4c1bb1bc7bc2be,lady gaga,marry the night,pop,489,696,3
+825,song_837d051ad315dd96d84d9a35,dream theater,burning my soul demo version,pop,356,440,2
+826,song_83986d71583177df61ba2dd4,slayer,witching hour,pop,150,174,1
+827,song_83a7d4e26b0caca768b0ff40,halsey,you should be sad acoustic,pop,427,500,2
+828,song_83a9750c31bc8d9d872980ca,beastie boys,slow ride,hip-hop,299,381,2
+829,song_83eb9b0b2cd950965203bb86,shania twain,thank you baby for makin someday come so soon,country,215,292,2
+830,song_84059a0833642590f2657699,elton john,tonight,pop,168,203,1
+831,song_84f0d673481a4d02caf081e7,george jones,she thinks i still care,country,131,137,1
+832,song_85571d976e07066673dda1b9,taylor swift,sparks fly,country,366,407,2
+833,song_85aee3da67b9ce4e2d20fef0,snoop dogg,loosen control,hip-hop,591,757,3
+834,song_863f5eff5892febaab3493ce,olly murs,oh my goodness,pop,293,342,2
+835,song_86402c704b8b1b0cfd0731fb,elvis presley,frankie and johnny,country,253,287,2
+836,song_8665cbc4d7c3d06a29335012,the beatles,when im sixty four,pop,202,238,1
+837,song_8685bc107483887679fb96a3,the specials,gangsters,rock,135,172,1
+838,song_86868d754879dc8cd63b9b07,garth brooks,we shall be free,country,265,286,2
+839,song_869375b9ef96bb89c865ca45,megadeth,she wolf,rock,208,244,1
+840,song_86b97510adad5a69f3d17ff2,mariah carey,never forget you extended,pop,294,352,2
+841,song_86b9c2628a85a276877a18bc,bob marley vs funkstar de luxe,sun is shining,pop,184,230,1
+842,song_87301a6a158d7cf50db44057,buck owens,made in japan,country,196,214,1
+843,song_8733f7fcaa09afa11e28f133,stevie wonder,sir duke,r&b,283,311,2
+844,song_87375cca82c7ab106736af43,travis tritt,love of a woman,country,243,261,2
+845,song_87814bae68dba2af8260d30d,jimmy buffett,come monday live,country,294,334,2
+846,song_87a5693c3ab311a7cf8b3285,billy ray cyrus,someday somewhere somehow,country,134,153,1
+847,song_87ae239680ada9399e572a82,dusty springfield,son of a preacher man,r&b,346,425,2
+848,song_87ccb941d866e03d2528acf8,stevie wonder,signed sealed delivered im yours alternate mix,r&b,295,411,2
+849,song_884fac23ab4e470ed50641bd,rush,scars remastered,pop,310,356,2
+850,song_886445dfe8d259cb9abf206b,vince gill,if you ever have forever in mind,country,117,130,1
+851,song_886cc26bbe2da207d79df26c,kylie minogue,fever,pop,370,458,2
+852,song_8879c8de7d07a4a10e138268,mayer hawthorne,the walk,r&b,384,458,2
+853,song_8880f6711d11cee5570142f2,nirvana,dumb mtv unplugged,rock,228,266,2
+854,song_888cf11d5f7afa9c5767a210,boney m,brown girl in the ring,r&b,385,424,2
+855,song_88fe91c7f559aebe4f4c6143,leann rimes,you are,pop,145,150,1
+856,song_89110c9c18773f7c9fe90564,ted nugent,cat scratch fever live version,pop,184,207,1
+857,song_89308e3919e29acba3a84ee6,jennifer love hewitt,how do i deal,pop,341,373,2
+858,song_89596f7ecf5fee7975aa4984,diana ross,im coming out,pop,432,495,2
+859,song_89a63763b1f1291268c01a12,bruno mars,thats what i like,r&b,559,721,3
+860,song_89dee31670d6461082fd50bb,george strait,love without end amen,country,301,363,2
+861,song_89e00e012cabc45349ad9921,eminem,never enough,hip-hop,640,749,3
+862,song_89fe9c790b2afda839ffbf66,beastie boys,fight for your right,hip-hop,168,226,1
+863,song_8a016f43c02ca87581bec0fc,wyclef jean,guantanamera,hip-hop,501,834,4
+864,song_8a54185dedc4dd2df33e89b8,falconer,the clarion call,rock,380,424,2
+865,song_8a5c023781084f73542100e5,elvis presley,rubberneckin paul oakenfold remix,country,294,355,2
+866,song_8a81ac78761714c28b3a4a94,patsy cline,half as much,country,129,136,1
+867,song_8a8d28b4a4fa673783791ca4,leann rimes,i need you radio edit,country,248,302,2
+868,song_8aa54d498aebc6440e68e06c,simply red,thinking of you,r&b,265,365,2
+869,song_8ae8d7bfad6c0930e91df700,queen,too much love will kill you,rock,306,346,2
+870,song_8af954c06408b62432570fd6,lemar,dance with u,hip-hop,242,254,1
+871,song_8afb22840ebc1c2200d9c9b6,don williams,my heart to you,country,155,176,1
+872,song_8b09efa15b673703c83a1daf,aretha franklin,respect stereo version,r&b,378,523,3
+873,song_8b33bf185aa4ee3cb5339a06,thomas tomkins,almighty god the fountain of all wisdom,pop,60,87,1
+874,song_8b34babf0a40766e58b365d9,pain of salvation,curiosity,rock,222,247,1
+875,song_8b4684d34508c24e1b259ee4,destiny s child,jumpin jumpin,r&b,924,1302,6
+876,song_8b760280dd43dbce65408218,michael jackson,the girl is mine,pop,422,564,3
+877,song_8b7d5edda1fb04c66182d85f,marvin gaye,lets get it on,r&b,383,515,3
+878,song_8b8873d2f66e2b3ebfb0224b,lifehouse,everything,rock,321,353,2
+879,song_8b8a79bbe56a19b2472cdd0f,kc and the sunshine band,keep it comin love,pop,291,362,2
+880,song_8bb86ed31c413cdb6d88ca65,extreme,teachers pet,pop,223,279,2
+881,song_8c5107451f68a1b56ce253ea,master p,i got the hook up,hip-hop,771,974,4
+882,song_8c79c79480cfb63f14ac5bc1,gary allan,man to man,country,324,389,2
+883,song_8cb2c26d6d2c757197779637,evanescence,even in death acoustic,pop,185,200,1
+884,song_8cc17ee9ca72579c1125bdac,barry white,dont make me wait too long,r&b,479,579,3
+885,song_8cf22dc10af2f7820199faf5,john berry,kiss me in the car,country,231,252,1
+886,song_8cff0fa1f31df8d6911c2a3e,racer x,sunlit nights,pop,163,185,1
+887,song_8d10aa2cc3990efdc99fdd3c,mxpx,sometimes you have to ask yourself,rock,154,186,1
+888,song_8d12101737fc6f8161354647,lucie silvas,what youre made of,hip-hop,392,452,2
+889,song_8d8d03095efb5687547accee,brandy,top of the world,r&b,916,1169,5
+890,song_8d8f0cdf8c1c77d69e41b19a,jay z,99 problems,hip-hop,777,1009,4
+891,song_8dbc0852a58b93562fbc2eb3,drake,hold on were going home,r&b,343,421,2
+892,song_8dc58c5f8cb2ca05e1a11604,the chainsmokers,dont let me down,pop,419,535,3
+893,song_8e019d53b8db9ce4251ca449,sister act 2 cast,joyful joyful,hip-hop,424,557,3
+894,song_8e36475bc7cef5db3d065f2b,natalie cole,paper moon,pop,211,246,1
+895,song_8e36cc8d3e4f98496b5cfe7d,shakira,hips dont lie,r&b,689,1006,4
+896,song_8e4c03b72b5246a428dcbd44,bloodhound gang,three point one four,hip-hop,456,568,3
+897,song_8e99511a35156f9fde31553c,sawyer brown,six days on the road,country,294,337,2
+898,song_8ea0d0e6a0588d0db7a0dd22,confederate railroad,queen of memphis,country,161,172,1
+899,song_8eb3e0bbfb660e508f38a945,lauryn hill,doo wop that thing,hip-hop,859,1089,5
+900,song_8ebfdbfed8851002c6e3f0a8,rainbow,catch the rainbow,rock,127,138,1
+901,song_8ef310b2fc59e3acbd0e18fd,eminem,lose yourself original demo version,hip-hop,546,675,3
+902,song_8f64d8982de499e05a6e1f56,diana ross,youve changed,r&b,104,123,1
+903,song_8f78dfdac49ea3d5936ebf96,anita baker,you bring me joy live,r&b,274,352,2
+904,song_8fd400d3e6c54de4898145e6,garth brooks,one night a day,country,158,180,1
+905,song_90140a5027c18f4644fa3079,usher,u remind me,r&b,503,557,3
+906,song_902c978df3bf7b42ceb5a4ae,ed sheeran,photograph,pop,333,368,2
+907,song_903ff2d1975a90f93a0725b7,prince,papa,r&b,233,291,2
+908,song_906295213a57f452ebd889be,otis redding,try a little tenderness,r&b,295,370,2
+909,song_906bb8e8462ee26fd24302e5,opeth,in my time of need,rock,188,204,1
+910,song_906f253426786fb43b690904,thomas rhett,it goes like this,country,309,361,2
+911,song_90814f698ae0d00c302523be,the rattles,the witch,pop,141,171,1
+912,song_909001d139a8a465590773ea,the script,no good in goodbye,rock,416,606,3
+913,song_9124721dea4c4379cd938139,taylor swift,mean,country,436,507,2
+914,song_913f1fdb9a28014452831431,american football,never meant,rock,174,202,1
+915,song_9174f4ce3fcf254b1c58b326,derek and the dominos,i am yours,rock,135,152,1
+916,song_9178d50ca114f1109606e4d5,eminem,role model demo,hip-hop,514,617,3
+917,song_918c7c557db68a2ac75e7cc8,kelly rowland,train on a track,rock,437,506,2
+918,song_91e68fbcec9e8865a99f91e8,dmx,ruff ryders anthem live,hip-hop,512,766,4
+919,song_91ef6bee65d8e15e3587d0d5,sheryl crow,good is good,country,322,344,2
+920,song_92091b5a07a7171daf681b0f,the animals,around and around,r&b,168,212,1
+921,song_9248c067522add0342935267,rage against the machine,fistful of steel,rock,415,517,3
+922,song_9250ed916a80ab19fbce4ddf,linkin park,wretches and kings,hip-hop,567,647,3
+923,song_9272250e3e949a78b49d6fb5,rare bird,sympathy,pop,158,186,1
+924,song_92bdca9edae1086f38913d21,elvis presley,promised land,country,312,328,2
+925,song_92e99f91e87f14f5ec9360e6,steve earle,hillbilly highway,country,224,264,2
+926,song_93149275b687ee77f5d0109d,oasis,roll it over,rock,115,124,1
+927,song_93281a326ec3b55fc38be0c8,mary j blige,no more drama,r&b,596,744,3
+928,song_932a99249efc634fb9a43486,disturbed,guarded,rock,236,261,2
+929,song_9355cfdee383cc6f121d30d0,plan b,she said,hip-hop,401,473,2
+930,song_93763cccedcee61376cda31d,johnny horton,the battle of new orleans,country,500,681,3
+931,song_93b72d60393c68fcf78f79f4,placebo,plasticine,rock,197,227,1
+932,song_93d863f7dfaa291ff660f8df,don williams,come early morning,country,183,251,1
+933,song_93f3279b80a47367e5a12647,lorrie morgan,except for monday,country,189,228,1
+934,song_9427eb2000b763200f4733a1,conway twitty,hello darlin,country,179,215,1
+935,song_944219641193ed16ce98562b,staind,let it out,pop,290,300,2
+936,song_957fa291640b3eb3010b8040,john denver,thank god im a country boy live,country,490,607,3
+937,song_95fda42f3f2dd37403ce3c4b,katy perry,waking up in vegas,pop,314,365,2
+938,song_96653ed0c5ba8fa70a394cdd,mkto,god only knows,hip-hop,337,394,2
+939,song_967d56b089a152080ebbff0e,kula shaker,temple of everlasting light,pop,97,106,1
+940,song_96b3fd218592c6c1c4764b51,garth brooks,much too young to feel this damn old,country,222,270,2
+941,song_96b5b16bfcd18d00e14818f5,korn,shoots and ladders,rock,429,537,3
+942,song_96cf33949bf1207526de6235,ned miller,from a jack to a king,country,161,163,1
+943,song_975758d0b8d2aa3f49157e6f,placebo,without you im nothing,rock,152,193,1
+944,song_977559eb86efffa31e77f155,billie myers,kiss the rain,r&b,306,353,2
+945,song_97c29537d2e24dc405249e63,kacey musgraves,golden hour,country,202,237,1
+946,song_97c333b750707eb9f93bde09,blake shelton,the baby,country,270,288,2
+947,song_97d3404b763a5c4524b50b65,iced earth,before the vision,rock,77,92,1
+948,song_97db44ea2c6af96047ebce0d,brian mcknight,on the down low,r&b,502,562,3
+949,song_97ff32e5af82de752e93a954,black eyed peas,dont lie,hip-hop,731,1047,5
+950,song_9881ef17bec3c573a602e226,mary j blige,give me you,r&b,445,524,3
+951,song_989e7404ea044dec6ab750b4,ne yo,im in love,hip-hop,324,413,2
+952,song_98d475b8191f9fd9ea4f6472,immortal,beyond the north waves,rock,209,226,1
+953,song_98f7c0593c33651ec3676181,manowar,heart of steel,rock,229,243,1
+954,song_996aea798ec3fb49b500a4ce,rage against the machine,testify demo,hip-hop,459,529,3
+955,song_9985b624185d2a7bb2875974,isaac hayes,theme from shaft,r&b,92,123,1
+956,song_99e4afabab2c0bbbe2b44c01,eminem,without me,hip-hop,827,1066,5
+957,song_9a001dc9c348a78929aad9d5,the tremeloes,suddenly you love me,rock,294,334,2
+958,song_9a0776d4e084ad020481ab11,patsy cline,south of the border,pop,176,285,2
+959,song_9a90be66d1e5db8fb2fc85a2,eminem,berzerk,hip-hop,807,1090,5
+960,song_9a9a41fa950aedff745eb296,tavares,it only takes a minute,r&b,402,526,3
+961,song_9abae62b635456ca121350b4,james blunt,love love love,pop,132,149,1
+962,song_9ac66fae97d2e8e9f053a566,alabama,take me down,country,180,196,1
+963,song_9afc4590eec6812db88c13be,devo,mongoloid live,pop,192,233,1
+964,song_9b32501efa434a27250d1c1a,garbage,androgyny,rock,348,439,2
+965,song_9b346403b547c15724c4203f,r kelly,ignition remix,r&b,590,915,4
+966,song_9b8e66f0cd3cf0f828b5fbfc,paul simon,kodachrome,rock,249,315,2
+967,song_9b937118b30756f4453eaade,blink 182,untitled live,rock,341,411,2
+968,song_9b967a43a781a6719c736c5f,elvis presley,i got lucky,country,204,234,1
+969,song_9bb3314566e47335dec0317f,my chemical romance,teenagers,rock,318,371,2
+970,song_9bbae3d90dcfd9d3baa81ace,funeral for a friend,rookie of the year,rock,167,182,1
+971,song_9bc6f91e1fc3542342fc31bd,the notorious b i g,ready to die,hip-hop,681,905,4
+972,song_9c2d0778d5df45ca33382e11,madonna,dress you up,pop,369,439,2
+973,song_9c2eb65b2b00e5192a6c9859,aaliyah,try again,r&b,757,997,4
+974,song_9c8abcacc2553ccc778424a6,fats domino,im in love again,r&b,164,226,1
+975,song_9cb4a7dfbb7a3ecf29d9292f,hammerfall,trailblazers,rock,280,317,2
+976,song_9cc364fd24632930a89e2bfd,hank williams,take these chains from my heart,country,167,176,1
+977,song_9ce2933a68ec0f87ad5c226d,eminem,crazy in love,hip-hop,771,901,4
+978,song_9d71298998414062c09bf3db,eminem,yellow brick road,hip-hop,1168,1406,6
+979,song_9d87fa0098b26298c73facdd,soundgarden,outshined,rock,330,446,2
+980,song_9d882db2f4014d1e42928e40,the bells,stay awhile,pop,174,190,1
+981,song_9dfc87bd769c7d45d3120128,ceelo green,its ok,r&b,255,337,2
+982,song_9dfc976382a69ab019bc0d35,outkast,ms jackson,hip-hop,724,915,4
+983,song_9e2d5200c9779fce1cb4e1f9,otis redding,hard to handle,r&b,293,333,2
+984,song_9e3a58bdfba8f2decba5001d,elvis presley,one night,rock,145,154,1
+985,song_9e40f5aa7c686d2fdefbbfd5,cannibal corpse,covered with sores,rock,210,285,2
+986,song_9e6c55d20ccb114ac9d06585,bryan adams,straight from the heart,rock,250,293,2
+987,song_9e7247f500406cd2dd98ff9a,alan jackson,i dont even know your name,country,387,445,2
+988,song_9eaea153009e3eaf9ca13038,afroman,because i got high extended version,hip-hop,685,877,4
+989,song_9ece8e882d04273985b4c8ed,ice cube,record company pimpin,hip-hop,812,1071,5
+990,song_9ef4027e952c14fca1e43100,usher,you make me wanna extended version,r&b,701,803,4
+991,song_9ef76ad63ee9203ba443e9fe,phil collins,dont let him steal your heart away,pop,448,514,3
+992,song_9f03428461f0ad000568b622,system of a down,suite pee,rock,188,240,1
+993,song_9f2a7327ae2efdc9cad04f24,a perfect circle,thinking of you live,rock,111,122,1
+994,song_9f477b68ff34a01df68b6db4,skee lo,i wish,hip-hop,922,1107,5
+995,song_9f4d1d6372e414fa44a8c74b,jet,get me outta here,rock,221,248,1
+996,song_9f4f5b5be7718aac876fba83,john denver,this old guitar,country,158,169,1
+997,song_9f65a8649d0f97f557672692,chris ledoux,tougher than the rest,country,216,266,2
+998,song_9f972757b82491570e1eb577,roy orbison,in the real world,pop,224,243,1
+999,song_9fced1dd4a7d573f941eaacc,curtis mayfield,pusherman,r&b,329,441,2
+1000,song_a0069cc7be4b0e8d5bf10187,porcupine tree,the blind house,rock,132,140,1
+1001,song_a009d92338893548499606f5,gretchen wilson,redneck woman,country,415,525,3
+1002,song_a06a48567bb9d072da271520,good charlotte,i just wanna live,rock,392,465,2
+1003,song_a0808a37426b08c9b9936b94,kelly rowland,keep it between us,r&b,340,414,2
+1004,song_a098e6612e54c217b2fe981d,jimi hendrix,purple haze live,pop,182,264,2
+1005,song_a09f5465fd7cbdaa4b03b387,nirvana,come as you are mtv unplugged,rock,150,193,1
+1006,song_a0da758dfe3ad106ee7b2f68,mel brooks,to be or not to be the hitler rap,hip-hop,618,823,4
+1007,song_a0de936cbad84f089de5b875,the jacksons,shake your body down to the ground,r&b,423,544,3
+1008,song_a0e0879f43fbf89b191b105b,patsy cline,back in babys arms,country,139,169,1
+1009,song_a0ecf6983edc75c5200c8f74,craig david,7 days,r&b,524,615,3
+1010,song_a0f6c6c74202ca28ffcf9d3d,usher,u got it bad,r&b,504,606,3
+1011,song_a14ec8213510bed4d27681da,brett young,catch,country,375,443,2
+1012,song_a15310c608f88cf8e0bafa14,train,something more,rock,309,337,2
+1013,song_a180839298b70a11ee90403d,r kelly,happy people,r&b,985,1379,6
+1014,song_a236d443bc8fa9f6bcdc2a2e,heatwave,always and forever,r&b,192,217,1
+1015,song_a259b2c2df87303110851d9c,gamma ray,the silence,rock,291,330,2
+1016,song_a2d7ad41f3959243bafd8caf,dan seals,everything that glitters is not gold,country,316,364,2
+1017,song_a2ddb483dd0b1a279ff14f4b,halford,crucible,pop,236,282,2
+1018,song_a2e2b145bbc3c41062e09f4b,kreator,coma of souls,rock,169,190,1
+1019,song_a2e6763852f882b116de3798,dave matthews band,proudest monkey,rock,148,163,1
+1020,song_a307d52619f295495af65a1f,s club 7,we can work it out,pop,409,587,3
+1021,song_a369c218fed0208d77bbc96c,snap,welcome to tomorrow,pop,168,207,1
+1022,song_a37ecbc09464c1d9962ade01,shontelle,t shirt,r&b,479,575,3
+1023,song_a3f69c3760b424b04f550ff2,non phixion,black helicopters,hip-hop,680,819,4
+1024,song_a40a69e9b9304b64c25c8ba3,jennifer lopez,all i have,r&b,894,1189,5
+1025,song_a446e6a471bbe21829a84e68,bullet for my valentine,just another star,rock,224,272,2
+1026,song_a465aea76415858cff488f1a,slipknot,left behind live version,rock,331,399,2
+1027,song_a49a430ba8d9f899118090a6,black eyed peas,hey mama,hip-hop,679,939,4
+1028,song_a49e34afad9c14d4a1729b58,echosmith,cool kids acoustic,pop,347,369,2
+1029,song_a4de2b804422bafc78609667,fury in the slaughterhouse,time to wonder,hip-hop,470,514,3
+1030,song_a5544e1c8ecad42ac6bd3a46,boyz ii men,i will get there,r&b,385,483,2
+1031,song_a57e46544899e5bb5b8b4790,randy travis,forever and ever amen,country,300,347,2
+1032,song_a5c12188a13370ca6ad7c1bb,arrested development,tennessee,hip-hop,502,574,3
+1033,song_a5da078a613516c6c945a657,the drifters,save the last dance for me,r&b,259,313,2
+1034,song_a5e413d8a7063afe75648087,debelah morgan,dance with me,r&b,436,520,3
+1035,song_a61d67fed38c0d9e0abc166d,johnny horton,johnny reb,country,265,321,2
+1036,song_a625e04ed231ccaf7a647021,george strait,where the sidewalk ends,country,210,226,1
+1037,song_a63a313ef38458cb0eb90639,willie nelson,touch me,country,155,171,1
+1038,song_a65f470c6c1759c384a3025c,switchfoot,more than fine,rock,227,262,2
+1039,song_a69c9fd80337e45ad3643936,carly simon,we have no secrets,pop,210,223,1
+1040,song_a7060c9d334e15c65e87e707,lefty frizzell,saginaw michigan,country,256,331,2
+1041,song_a739da8f60073b65f81288ae,kenny chesney,magic,country,217,248,1
+1042,song_a75f83eb07d27c4b4153d1c4,flo rida,whistle,hip-hop,550,737,3
+1043,song_a7a7d03fb2accf5bba32b099,mattafix,big city life,hip-hop,472,538,3
+1044,song_a7aff28d9a24e9a2a8cff0d1,dr dre,whats the difference,hip-hop,990,1277,6
+1045,song_a7e8dc8cc75c6d87aec56f54,alan jackson,up to my ears in tears,country,265,295,2
+1046,song_a7f9b4666ad94d6705f2733b,naughty by nature,jamboree,hip-hop,568,708,3
+1047,song_a856d6ff46977de85929c346,the marvelettes,please mr postman,r&b,360,541,3
+1048,song_a85e889b9de9afe78c1052a2,dmx,its all good,hip-hop,893,1273,6
+1049,song_a8c7df87f165df9a88eac4b4,diamond rio,one more day,country,217,241,1
+1050,song_a8d3546ec0ff44e32032e4e5,johnny cash,guess things happen that way,country,186,205,1
+1051,song_a8d621359ddbc9ad5ae9e1f3,commodores,brick house,r&b,350,486,2
+1052,song_a93b415c821c2312f3bd11e2,bad religion,all there is,rock,288,358,2
+1053,song_a95b3832811bfd9fb020760b,pet shop boys,something special,pop,190,208,1
+1054,song_a98ede519de38086639c92dd,kurtis blow,the breaks,hip-hop,610,811,4
+1055,song_a9957657f450f602f6acabc2,manu chao,bongo bong,hip-hop,545,742,3
+1056,song_a9ad44b1a03d1e2f4f5c055b,the monkees,a little bit me a little bit you,pop,298,404,2
+1057,song_a9b24b7f6cac9cef5998b19c,u2,everlasting love,rock,245,291,2
+1058,song_a9fbc5fc3698ce01932a0e04,wham,careless whisper,r&b,365,407,2
+1059,song_aa12fbfa4932acf5bd1c3b41,supergrass,cheapskate,rock,142,173,1
+1060,song_aa3eb6c880996aa199f1a9d2,ne yo,cause i said so,hip-hop,390,401,2
+1061,song_aa4f99cf26d7d6a2309de5d5,timbaland,the way i are radio edit,pop,552,682,3
+1062,song_aa661cd567ae8e42721229c4,evanescence,away from me,rock,222,248,1
+1063,song_aadc49b2941f08bd1b004c8d,jax jones,this is real demo,pop,407,545,3
+1064,song_aaf178d69f1ea847af0da453,beyonc,baby boy demo version,r&b,884,1185,5
+1065,song_ab04bd208d48c40defe5f9e6,beenie man,street life,hip-hop,382,433,2
+1066,song_ab1b3eef57b66718a7523244,the script,for the first time,rock,431,501,2
+1067,song_ab2264652e69c0c320d61e56,steve brookstein,against all odds,pop,275,297,2
+1068,song_ab36a70d0c352b567bfe4bc1,patti austin,baby come to me,r&b,426,511,3
+1069,song_ab3a245039e20a7dac003d4d,blackstreet,take me there,hip-hop,497,558,3
+1070,song_ab3c52045a3c29f63c822f8c,dionne warwick,thats what friends are for live,r&b,345,445,2
+1071,song_ab5871dfeea908e99e504cf6,helloween,the chance,rock,200,234,1
+1072,song_abbb2e1769daa9e0fe606c12,donovan,jennifer juniper,pop,170,232,1
+1073,song_ac0a3f0d6e2a1b9d565a43da,eminem,crack a bottle,hip-hop,940,1265,5
+1074,song_ac0ff944b7b0a1c8528c82b7,cypress hill,get out of my head,hip-hop,339,432,2
+1075,song_ac4dd1926e289c2e3724ce3d,tracy lawrence,time marches on,country,181,227,1
+1076,song_ac4dec02c800ad840fa004c3,light reflections,tell me once again,rock,146,159,1
+1077,song_ac5cb23ce0a71a20898d37bb,howard jones,new song,pop,219,243,1
+1078,song_acd364d42b26495a4144c4c0,rhapsody of fire,dargor shadowlord of the black mountain extended,rock,279,327,2
+1079,song_ace6416e9129b1cb3d152094,diana ross,my old piano,r&b,217,237,1
+1080,song_ad1595043af23691baca1dbd,swv,right here human nature radio mix,r&b,332,404,2
+1081,song_ad232c34952428750f6514a1,queen,white man,rock,273,329,2
+1082,song_ad2b83b486d58b03d2742a73,mark chesnutt,i just wanted you to know,country,236,272,2
+1083,song_ad396fcb1c4758ba77c88d0e,take that,nobody else,pop,402,458,2
+1084,song_ad3994da8f97e11eb6669fdf,timbaland,the way i are,hip-hop,655,789,4
+1085,song_ad4345c6556f19707dc48334,marillion,garden party,rock,272,354,2
+1086,song_ad4f7894d384f88f147a12a0,millencolin,softworld,rock,236,319,2
+1087,song_ad52d191837ac342f61acd1e,anne murray,nobody loves me like you do,country,186,198,1
+1088,song_ad8787cc5664e46ac8491c33,coolio,1 2 3 4 sumpin new,hip-hop,713,882,4
+1089,song_adb8a6c0d344ec6f1a11853b,steve holy,good morning beautiful,country,180,202,1
+1090,song_ae1b3605b95c5f1b4a14e990,the beatles,mean mr mustard,rock,89,98,1
+1091,song_ae2bea4e7742eee9c30252de,twiztid,hound dogs,hip-hop,1272,1716,7
+1092,song_ae36bc5a1917212d38bae609,whitney houston,its not right but its okay,r&b,767,968,4
+1093,song_ae3c491cf19f3a4c46b5e8b1,bruce springsteen,wreck on the highway,rock,175,188,1
+1094,song_ae3eaf54a7f811b8257fbfc1,the grass roots,things i should have said,pop,209,244,1
+1095,song_ae5b42a4266c254cb03e8ae2,johnny winter,good morning little schoolgirl,pop,148,187,1
+1096,song_ae869af2bd4630bb257d4948,eminem,my name is,hip-hop,827,1166,5
+1097,song_aebbd1724f02975b30cab0e7,keyshia cole,love,r&b,317,428,2
+1098,song_aedcaab1deff2973f9ea2390,freak nasty,da dip,hip-hop,928,1153,5
+1099,song_af61cee041fed19e07c4b4b6,david gates,goodbye girl,pop,185,211,1
+1100,song_af6d42cc35edfa8ac430a6c2,lenny kravitz,lady radio edit,pop,211,258,2
+1101,song_af789af48170a483c5eb9463,chris stapleton,broken halos,country,163,182,1
+1102,song_afaab767e812daa9c277c9c6,simply red,fairground,pop,313,340,2
+1103,song_afb1b4931ae920757681ab94,george jones,i dont need your rockin chair,country,323,437,2
+1104,song_b031922825a0aacce6e20d11,will to power,im not in love,pop,184,226,1
+1105,song_b037031a92748dcadc340643,symphony x,heretic,rock,196,260,2
+1106,song_b03ef3bb069c2a95456bb55c,dolly parton,rocky top,country,235,281,2
+1107,song_b043916165762f3c25c7c14d,godspell,all for the best,pop,610,723,3
+1108,song_b073b2c4ff73e8801e387f2b,mystikal,danger radio edit,hip-hop,472,661,3
+1109,song_b09cc25e81f6b97d1fb8899c,george strait,cowboys like us live,country,221,243,1
+1110,song_b09f99d0f885b40a8519406f,adele,rolling in the deep,r&b,578,703,3
+1111,song_b0be27067884f951b54be76e,johnny cash,san quentin,country,270,321,2
+1112,song_b0e640b851d06baaa221e868,quincy jones,razzamatazz,r&b,335,393,2
+1113,song_b0ea149708b87ff0700d7c29,iced earth,melancholy holy martyr,rock,176,189,1
+1114,song_b149b204959cd916ddc666a2,muse,shrinking universe,rock,94,115,1
+1115,song_b1795b5c488d5872cf2428c2,bloodhound gang,hell yeah,hip-hop,364,433,2
+1116,song_b19893ce50531f7d06f44e56,the isley brothers,for the love of you,r&b,459,663,3
+1117,song_b1d087963848ac383f6de103,misfits,the haunting,rock,140,160,1
+1118,song_b200d714b7efb9bfdff2b012,afroman,because i got high radio edit,hip-hop,481,651,3
+1119,song_b209bdd891e01ad7f5f04ced,brian mcknight,on the down low live,r&b,429,485,2
+1120,song_b220ceff33f72518bfba14af,guy mitchell,singing the blues,pop,227,302,2
+1121,song_b224634572c104aed8746816,eminem,rock bottom,hip-hop,878,1109,5
+1122,song_b24f54877f20b12d4c2f62fd,insane clown posse,wax museum,hip-hop,402,480,2
+1123,song_b280c9b1f92f8bb9dc2e75ef,kris kristofferson,help me make it through the night,country,156,178,1
+1124,song_b2c85a19cd4920c7326f9e07,darkthrone,transilvanian hunger,rock,128,176,1
+1125,song_b2f1807558c35d41e92a51f4,groove theory,baby luv,r&b,275,333,2
+1126,song_b2f81dc491f1dc7a9241f65f,monica,angel of mine,r&b,358,416,2
+1127,song_b31fe31466503fcaa667f42e,george strait,here for a good time,country,244,285,2
+1128,song_b320e808c51f48470022b022,bryan adams,here i am live,rock,214,262,2
+1129,song_b380648166d4878f3f0178e3,crowded house,its only natural,rock,282,329,2
+1130,song_b3904b2ec2c1ec44fb69f0e4,lonestar,mr mom,country,320,395,2
+1131,song_b3fd4ed8cc6ca95182a6665f,lmfao,rock the beat,hip-hop,97,130,1
+1132,song_b41e6727cb7a23684f69b6ba,clint black,when i said i do,country,242,263,2
+1133,song_b426f371badc37518bc06ecc,mkto,classic,hip-hop,448,587,3
+1134,song_b433adb544e5fa6d3476a128,a flock of seagulls,i ran so far away,pop,190,214,1
+1135,song_b4738ec7c47f40609812b40a,unkle,rabbit in your headlights,rock,148,175,1
+1136,song_b4981184e87af68d1694296b,carrie underwood,mamas song,country,277,310,2
+1137,song_b4aef6d4e2ea717d55dc8ccc,bill withers,aint no sunshine,r&b,183,224,1
+1138,song_b4fe8124179ffe34d6fcb924,death angel,prophecy,pop,172,193,1
+1139,song_b53df9ac1b5be817f7c1a52c,relient k,be my escape,rock,502,585,3
+1140,song_b56adbeffbb45c4ee513262b,paul mccartney,listen to what the man said,pop,262,304,2
+1141,song_b57c7c8678efb1b65654e1f5,c block,broken wings,hip-hop,440,532,3
+1142,song_b5b5003b9a8174b039667035,beastie boys,intergalactic,hip-hop,503,687,3
+1143,song_b5bfab56e538c9e4011a68b6,madness,the prince,r&b,156,177,1
+1144,song_b62a0b7bf07b8736c16dd37f,tom t hall,i miss a lot of trains,country,142,162,1
+1145,song_b62ae254e980393c86f832ed,percy sledge,my special prayer,r&b,129,148,1
+1146,song_b64671c47a5041691e2c04f4,jon english,hollywood seven,pop,418,486,2
+1147,song_b64b8f3173df93b7dd3b522d,freddie mercury,i was born to love you,pop,224,247,1
+1148,song_b64d6c353ce6e233b20d58f3,sly and the family stone,everyday people,r&b,228,268,2
+1149,song_b66de69ecc2470099bbc7c12,bloodstone,natural high,r&b,356,422,2
+1150,song_b671fb9ae151738c6cfa8353,black eyed peas,weekends,hip-hop,493,609,3
+1151,song_b7026106356ccd13f0ece594,insane clown posse,slim anus,hip-hop,857,1123,5
+1152,song_b70a7c58d386602b05a4ec23,lil wayne,right above it,hip-hop,730,845,4
+1153,song_b72f5310d9c04e6eb7e8a226,sentenced,cross my heart and hope to die,rock,170,196,1
+1154,song_b780beba15dbba2d1ed0bfe4,c block,time is tickin away,hip-hop,424,512,3
+1155,song_b7ab6ad15e89fb9c4a4db887,lmfao,champagne showers,hip-hop,405,495,2
+1156,song_b7cab266a584f5c0d5b7719f,birds of tokyo,anchor,pop,321,358,2
+1157,song_b7f4943a247e2fd754e99cc9,home town hero,questions,pop,94,103,1
+1158,song_b87daf1d854b0cbfde38fb8f,the hollies,blowin in the wind,pop,138,150,1
+1159,song_b8879bb2c748190fe38b0eed,dimmu borgir,tormentor of christian souls,rock,131,138,1
+1160,song_b89f1f18be9548f0efd1ac41,delmore brothers,blues stay away from me,country,86,93,1
+1161,song_b8b53ab48848cb931fb0d0d6,manfred mann,the mighty quinn quinn the eskimo,pop,297,354,2
+1162,song_b8b59f1d497793dd2a2b7633,eminem,lose yourself,hip-hop,852,1083,5
+1163,song_b8dd0b1bc2fb42155d11a86b,dc talk,in the light,hip-hop,538,610,3
+1164,song_b901465878500c584732424c,richard hawley,tonight the streets are ours,hip-hop,238,260,2
+1165,song_b90a8111069c1ef91739cc33,ariana grande,god is a woman live,pop,451,572,3
+1166,song_b96400090997c1e3b1c0e49c,deicide,trifixion,rock,175,229,1
+1167,song_b9a18bae723e4a681f6e30c0,the mindbenders,a groovy kind of love,rock,196,223,1
+1168,song_b9a4e4d75652a04325cdded5,sonata arctica,land of the free,rock,177,191,1
+1169,song_b9bf8a0a925f80f02701db04,steve vai,in my dreams with you,rock,413,469,2
+1170,song_b9efda4ec514288b24f55ee7,garth brooks,not counting you,country,205,246,1
+1171,song_ba033a6445d0918b761eb081,portishead,over,rock,92,109,1
+1172,song_ba29013cc9c62ecba85c20e2,florida georgia line,get your shine on,country,288,360,2
+1173,song_ba35531666c48e86cdbbffac,down low,johnny b,hip-hop,481,541,3
+1174,song_ba528d6fc68bd6c080dad1df,john lee hooker,one bourbon one scotch one beer,r&b,257,328,2
+1175,song_ba6705fc802a4594203455e2,oasis,i will believe,rock,163,176,1
+1176,song_ba67948176228cdd4a42c68c,dennis lloyd,nevermind,r&b,403,470,2
+1177,song_ba691648b5811d19a6bc86be,aerosmith,i dont want to miss a thing,rock,405,481,2
+1178,song_ba8615dddebf7f6b515c7f3c,sade,paradise,r&b,199,226,1
+1179,song_ba91146daa70364d7ed44eb9,america,daisy jane,rock,155,176,1
+1180,song_ba9c456b69b4c2925c4f8545,t rex,jeepster acoustic,rock,204,246,1
+1181,song_bb4b43e7cf68564ea4c5023c,surface,shower me with your love,r&b,243,262,2
+1182,song_bbc4c05c76b55637abe2da1c,leona lewis,happy,pop,340,383,2
+1183,song_bbd00aaf5c137f6ae027402d,quarashi,mr jinx,hip-hop,354,436,2
+1184,song_bbd64c7b96234ee1294311df,tlc,silly ho,hip-hop,736,1059,5
+1185,song_bc4fe6d44304641eeaaae98d,keyshia cole,shoulda let you go,r&b,553,708,3
+1186,song_bc5dd29291fb2b5ba6e79136,crazy town,butterfly,hip-hop,720,877,4
+1187,song_bc7e35626f1af351e3f5d22e,mystikal,shake ya ass,hip-hop,895,1148,5
+1188,song_bc95d43360713a5087cb3d54,immortal,damned in black,rock,112,124,1
+1189,song_bcc11ccfe4540cb73fdb89b0,linkin park,heavy,pop,315,355,2
+1190,song_bd332f835305f3f78a09634c,ja rule,never again,hip-hop,562,694,3
+1191,song_bd462a684daa525a17f2f880,toby keith,stays in mexico,country,326,362,2
+1192,song_bd543cf34c982baf888294a2,pink floyd,crying song,rock,53,56,1
+1193,song_bd56a6126feade1b369e5c86,lou bega,i got a girl,pop,468,516,3
+1194,song_bda61fbbaf227a713f0e30dd,destiny s child,say my name radio edit,r&b,427,565,3
+1195,song_be2b046164c0c8bbeb0da0dc,aretha franklin,what a fool believes,r&b,343,418,2
+1196,song_be52fb83318c3f9b6a39fa61,antiskeptic,change my ways,rock,200,235,1
+1197,song_be79b1fdbc26356c09705053,the kelly family,like a queen,pop,228,236,1
+1198,song_bea5eedab67009f76d37195a,snoop dogg,who am i whats my name clean,hip-hop,549,800,4
+1199,song_beb1c9eca38e55b569e2ab26,lorrie morgan,what part of no,country,217,269,2
+1200,song_bedafe5d777c7fbb55ddb483,eurythmics,i saved the world today,pop,231,281,2
+1201,song_bf1a63eb6e2df2ff394c45ca,elvis presley,viva las vegas,country,252,275,2
+1202,song_bf2a115d4322f8116810b518,nat king cole,its only a paper moon,pop,140,163,1
+1203,song_bf35ab604f4455d0189f0601,tracy byrd,watermelon crawl,country,318,376,2
+1204,song_bfa1b659cca96f3008d769c2,status quo,anniversary waltz part 2,pop,701,873,4
+1205,song_bfb1f2560ec648e618ca6dc6,elmore james,dust my broom,country,156,191,1
+1206,song_bfd06f821dc384964dbe54a9,plan b,prayin,hip-hop,378,466,2
+1207,song_bff58fab472791dcd191ba05,anne murray,o holy night,country,120,142,1
+1208,song_c015e03fe6782a06af2a98a4,suicidal tendencies,gaigan go home,pop,124,150,1
+1209,song_c048176c0443a6a5b70717c9,hank williams,long gone lonesome blues,country,199,240,1
+1210,song_c04a9bfc2859601e60dd0ead,misfits,scream,rock,160,214,1
+1211,song_c058671b518e1121c32518cb,warren g,i want it all,hip-hop,1086,1444,6
+1212,song_c075e6a15c9c90c6e5e29eb0,brenda lee,you can depend on me,country,126,149,1
+1213,song_c10b4a69704f9a8cb039f1e5,the notorious b i g,big poppa,hip-hop,782,1116,5
+1214,song_c17d41c6a127406debafb281,bloodhound gang,take the long way home,hip-hop,381,446,2
+1215,song_c1c197575040f9946f953db8,shania twain,it only hurts when im breathing,country,225,278,2
+1216,song_c217b7491ce22ded7d37928f,sheppard,let me down easy,rock,383,466,2
+1217,song_c2317c45ab3dd31e3ceb5a16,perry como,dream on little dreamer,country,122,148,1
+1218,song_c236764126b66e69eb682651,omc,how bizarre,hip-hop,347,473,2
+1219,song_c2465c4187d101ddc22eb445,sam hunt,body like a back road,country,303,358,2
+1220,song_c28b890043b133da9b203c7a,brad paisley,alcohol,country,332,392,2
+1221,song_c29a1c55128ea13dc723ad42,the hues corporation,rock the boat,r&b,387,419,2
+1222,song_c2d3746de9dce82d5a525048,keith whitley,some old side road,country,278,332,2
+1223,song_c2dbf1ea2596f0476f61d16d,billy ray cyrus,these boots are made for walkin,country,143,169,1
+1224,song_c2e2bc81e72431548d66c70f,breathe carolina,wooly,rock,314,369,2
+1225,song_c2fe04be121e903b3f7886e8,dj bobo,everybody,hip-hop,357,375,2
+1226,song_c32046ceba0652c02e257b06,kyuss,demon cleaner,rock,140,166,1
+1227,song_c3293306a4a38508a3e853ee,janet jackson,any time any place,r&b,327,406,2
+1228,song_c34699b032e6fe69811d6c39,shaggy,it wasnt me,hip-hop,634,800,4
+1229,song_c3505683232665952e262a57,post malone,better now,hip-hop,533,655,3
+1230,song_c3df1bd1623f35abf6836cf3,50 cent,in da club radio edit,hip-hop,736,1009,4
+1231,song_c45abc97ee120831df00b725,dwight yoakam,fast as you,country,290,344,2
+1232,song_c45cecb9fe830f9f63524e9a,kiss,shout it out loud live,rock,311,398,2
+1233,song_c47104fa70a7aa885b05f24e,stevie wonder,my cherie amour,r&b,166,190,1
+1234,song_c49a02f2871715998a327d68,missy elliott,lose control,hip-hop,727,993,4
+1235,song_c4b309619a6f567b7b23c516,timmy thomas,why cant we live together,r&b,134,167,1
+1236,song_c4d3cce85428f28339288b16,marvin gaye,mercy mercy me the ecology,r&b,112,129,1
+1237,song_c4f07adb1b71c364aa6852ab,luther vandross,never too much,r&b,356,411,2
+1238,song_c50d2cb0d4d738028339d8d4,joss stone,right to be wrong,r&b,340,403,2
+1239,song_c5289139e8455bc79ce8c3dd,whitney houston,i have nothing,r&b,328,384,2
+1240,song_c5a91abcc60f6f2dc895a5df,etta james,tell mama,hip-hop,169,185,1
+1241,song_c5effe4b822c022cd4c1fd37,travis tritt,foolish pride,country,251,283,2
+1242,song_c60675e2f9c4aeffbf070510,usher,confessions part ii,r&b,697,840,4
+1243,song_c61323b38aaac2d962dad790,ja rule,between me and you,hip-hop,779,1039,5
+1244,song_c62384352369f0080f7b24f9,chris ledoux,cadillac ranch,country,300,320,2
+1245,song_c649bd051f6224b2c2fc950a,50 cent,patiently waiting,hip-hop,1049,1429,6
+1246,song_c66a382e419333fb22349c32,george jones,walk through this world with me,country,116,131,1
+1247,song_c693a3dc400aba7dc682741d,dmx,ruff ryders anthem,hip-hop,635,875,4
+1248,song_c6cd6d30d8c5430bf23d7729,ice cube,ghetto vet,hip-hop,726,869,4
+1249,song_c71324443fabd5fd5d6ff835,imagination,just an illusion,r&b,282,399,2
+1250,song_c71a525820ea75d487d922f5,koreana,hand in hand,pop,229,245,1
+1251,song_c72aca70c280620a552c2ce6,brandy,another day in paradise,r&b,403,575,3
+1252,song_c769ac6e1c3396040dbdea21,vanilla ninja,tough enough radio edit,pop,127,138,1
+1253,song_c77c11f38943ac80c100994f,pain of salvation,where it hurts,rock,177,189,1
+1254,song_c787e48ff0907d4460b69935,madcon,beggin,hip-hop,416,603,3
+1255,song_c78d99ed1e90f4eeea9eb5ad,sade,somebody already broke my heart,r&b,186,205,1
+1256,song_c79497e893c4df1f7de674fd,dr dre,forgot about dre,hip-hop,948,1219,5
+1257,song_c7c712222be161e7dbc23e9e,george strait,does fort worth ever cross your mind,country,148,163,1
+1258,song_c7ccd923cd803912046150b2,alanis morissette,front row,rock,619,736,3
+1259,song_c82963d8cd5c83323980942f,steve earle,guitar town,country,269,304,2
+1260,song_c83b5fefc7d8c7d6766f05ca,sublime,superstar punani,hip-hop,423,491,2
+1261,song_c846f52881a29218adacd755,lady gaga,hair,pop,722,970,4
+1262,song_c8a01b9f5ecd580fa3009e11,chingy,right thurr,hip-hop,860,1270,5
+1263,song_c8d2bd969db7d935a7eb198c,electric light orchestra,sweet is the night,rock,269,312,2
+1264,song_c8de2c2e5aa44873b66d70b4,anne murray,broken hearted me,country,232,260,2
+1265,song_c90d752886390523b180b238,arctic monkeys,when the sun goes down,rock,402,483,2
+1266,song_c90eb20db0bd982212a31744,taylor swift,picture to burn radio edit,country,318,371,2
+1267,song_c94143939dbe6310854e0d57,red hot chili peppers,jungle man,rock,319,395,2
+1268,song_c96807516735ffc0f42d8b17,modest mouse,i came as a rat,rock,290,358,2
+1269,song_c97777301e6eeab904d68c35,fort minor,remember the name,hip-hop,707,867,4
+1270,song_c9827d0fa14bf13612fc3159,midnight star,curious,r&b,382,517,3
+1271,song_c9c3f15eaad1e9a5c34e96a8,van morrison,brown eyed girl alternate version,pop,293,387,2
+1272,song_ca3800baa76a3789bed53402,2 brothers on the 4th floor,theres a key,pop,180,201,1
+1273,song_ca46de4b4df61645f1bd8ea8,counting crows,a long december,rock,257,281,2
+1274,song_ca556903ea91a705629c8334,chairmen of the board,give me just a little more time,r&b,266,300,2
+1275,song_ca6f1c63e18db206c01be6db,lorrie morgan,will you still love me tomorrow,country,120,127,1
+1276,song_caa0dcf436a0b78a229aec0b,marilyn manson,lamb of god,rock,260,294,2
+1277,song_caf5d10b903103273f6066a1,thompson square,are you gonna kiss me or not,country,309,336,2
+1278,song_cb1b7d0f9d187fc1c218a840,alabama,christmas in dixie,country,134,165,1
+1279,song_cba5722c5830d7e3f50e420c,nightwish,higher than hope remastered,rock,187,209,1
+1280,song_cbba96dd99cf04b3a83ac619,george benson,give me the night,r&b,607,920,4
+1281,song_cbd6464069e50e528d90c130,cannibal corpse,addicted to vaginal skin,rock,228,263,2
+1282,song_cc1765d527f05db874690df8,kenny chesney,the good stuff,country,381,450,2
+1283,song_cc1bf604a024e5685f7ef4a5,angra,time,rock,321,381,2
+1284,song_cc7f407d4358b7e46e78c583,black eyed peas,request line,hip-hop,576,695,3
+1285,song_cd17f9f072854a31bfd39083,carrie underwood,songs like this,country,276,317,2
+1286,song_cd704d2d866c0590c15aacc2,pitbull,fireball,hip-hop,569,774,4
+1287,song_cd862d802b352cdbfbcaa3f0,they might be giants,the famous polka,pop,68,77,1
+1288,song_cd8f5e04a8092c043ee816a8,rush,superconductor,rock,272,342,2
+1289,song_cdaf07cd5fb2c0111f7e637c,george strait,ace in the hole,country,261,283,2
+1290,song_cdc6e17f7c88654d265a3328,alicia keys,doesnt mean anything,r&b,287,354,2
+1291,song_cdcf7cce4a434067a5da0fbf,garth brooks,against the grain,country,273,329,2
+1292,song_ce23ef18c255cb6025cfb29c,daniel merriweather wale,change,hip-hop,457,524,3
+1293,song_ce33448833d78e9bbdd0c887,fleetwood mac,tusk mono,pop,99,127,1
+1294,song_ce49be0bb97f3a227037352b,bob dylan,man in the long black coat,rock,262,297,2
+1295,song_ce76f0d43652b33bbd343553,aretha franklin,think,r&b,355,476,2
+1296,song_cee322c100f696f71c8a472c,goanna,razors edge,rock,330,431,2
+1297,song_ceeaf972f105f5967ce80ec1,green day,80,rock,284,311,2
+1298,song_ceff5389b6d3347966392c9d,tim mcgraw,better than i used to be,country,313,351,2
+1299,song_cf109d8762af1aee1665a637,operation ivy,artificial life,rock,251,286,2
+1300,song_cf5476e0449e5993db5216b0,hank williams jr,born to boogie,country,324,347,2
+1301,song_cfa621af815d8f8a29875872,dr dre,the next episode,hip-hop,466,700,3
+1302,song_cfd4a8650e836897960f9a9a,willie nelson,i gotta get drunk,country,236,263,2
+1303,song_d0254cd6a409cfe6812016c7,prince,batdance,r&b,435,611,3
+1304,song_d05e6875d8e8fbd3d6660b87,kate bush,hounds of love,pop,277,330,2
+1305,song_d05fb224013894170b4b6a0a,fontella bass,rescue me,pop,261,324,2
+1306,song_d081b0ddbefe2953e3141ead,leann rimes,on the side of angels,country,199,232,1
+1307,song_d0e94fe410f801356a18fa52,katie melua,crawling up a hill,r&b,302,326,2
+1308,song_d1638fc388d159316d06119e,lionel richie,the only one,r&b,310,339,2
+1309,song_d177a229f76fcd2d0b23e7f0,chaka khan,im every woman,r&b,347,496,2
+1310,song_d17e7df4b63eee9d9a563eaf,maxi priest,art of seduction,r&b,417,483,2
+1311,song_d1b6c275afdc44274970b7b4,depeche mode,something to do,pop,273,329,2
+1312,song_d1f506d2de2be9947d8bc445,sister hazel,all for you acoustic,pop,338,404,2
+1313,song_d29bdbd1f110f5e01f6c19a6,roberta flack,feel like makin love,r&b,118,168,1
+1314,song_d2f6f65039c056cb5b86daea,sugarland,hello,country,239,268,2
+1315,song_d30aefcdf1243265c710d0fa,bruce springsteen,my hometown,rock,250,279,2
+1316,song_d3661222fb6158a553d78ce8,starsailor,silence is easy,rock,207,227,1
+1317,song_d39a25af5efdc3a5c7fccbae,mariah carey,someday,pop,416,503,2
+1318,song_d3ba05a1dea92f0834cdcfe7,little big town,boondocks,country,482,599,3
+1319,song_d3d07e948b93ab73cad57385,buddy holly,fools paradise,country,246,296,2
+1320,song_d3d8a6adcecf139926bebc86,emmylou harris,angel eyes,country,87,97,1
+1321,song_d427890232199b663742d3ac,eddie rabbitt,drivin my life away,country,264,386,2
+1322,song_d44819d965503f9f31758d33,twiztid,mutant x,hip-hop,296,371,2
+1323,song_d4817b1f9f4c804cf9c3f142,elvis presley,slowly but surely,country,230,280,2
+1324,song_d4b1a6cd1dcc882979f75889,dr dre,bad intentions,hip-hop,518,722,3
+1325,song_d4cacf682b9ae615070265ce,garth brooks,that ol wind,country,271,299,2
+1326,song_d4caf40c44294fae42ff77d2,bill monroe,old joe clark,country,133,154,1
+1327,song_d4f8c57cb1ee5416c9e70701,fates warning,point of view,rock,219,228,1
+1328,song_d5032127ab2c59250d6e9de1,lil wayne,lollipop,hip-hop,943,1467,6
+1329,song_d5114b8cc372b8a729079edf,u2,the fly,rock,306,378,2
+1330,song_d53b38941908dfec390179f3,within temptation,forsaken,rock,225,270,2
+1331,song_d5c39aa4fe904b144f757728,salt n pepa,whatta man,hip-hop,837,1048,5
+1332,song_d5f99e49568285190d96f035,martina mcbride,concrete angel,country,243,267,2
+1333,song_d60362f6eef7a4d3a3e348f0,elvis presley,suspicious minds,country,311,397,2
+1334,song_d60d61a20f1709bc899d3050,anne murray,old cape cod,country,160,179,1
+1335,song_d622c8fa47f3a8720e116c23,george benson,in your eyes remastered,pop,234,252,1
+1336,song_d65ebd54ee7ea1fea5993763,eminem,marshall mathers,hip-hop,1118,1464,6
+1337,song_d6636f365dbc1e4871884c9d,limp bizkit,hot dog,hip-hop,476,600,3
+1338,song_d6c208a1eb404d7451680d85,brenda lee,im sorry,country,130,170,1
+1339,song_d6d0ab8fd9fb448e232ef155,alabama,food on the table,country,312,328,2
+1340,song_d71d1ebb4356401f74e4f902,modjo,lady hear me tonight,pop,306,397,2
+1341,song_d738bd07d5f1eb179776b922,martina mcbride,i just call you mine,country,273,299,2
+1342,song_d79aae16671939f4daa18b87,porcupine tree,a smart kid,rock,122,136,1
+1343,song_d7d8917dfbf607aac7ce9d5b,iggy pop,i wanna be your dog live,pop,116,127,1
+1344,song_d7e6ad80717feba5a13bc656,war,the world is a ghetto,hip-hop,100,130,1
+1345,song_d7ebf06e18f4fbddd468523d,paradise lost,the last time,rock,177,189,1
+1346,song_d7f4ddfcb4b9384863d0da57,don williams,it must be love,country,228,277,2
+1347,song_d80ebf018d49c49cba3227d9,rise against,heaven knows demo,pop,217,240,1
+1348,song_d82ffd60a750653aa6bdc1fc,george jones,almost persuaded,country,139,148,1
+1349,song_d87d99f8ec3b7e91e29b0c83,fake,taste maximum,rock,254,350,2
+1350,song_d88b63c241e5e9fe01cda0a5,snoop dogg,who am i whats my name,hip-hop,587,929,4
+1351,song_d89a98e3dcd59fc592acd2b2,sade,cherry pie,r&b,537,617,3
+1352,song_d8b01eb5a690d70176abc487,sonata arctica,black sheep,rock,218,268,2
+1353,song_d8b37696d940becc7f2a775f,iron maiden,the thin line between love and hate,rock,313,335,2
+1354,song_d92271caba0ec878cc49766b,miranda lambert,over you,country,167,191,1
+1355,song_d98a7de1139919939f5827da,janet jackson,thats the way love goes,r&b,571,748,3
+1356,song_d995b3922924e2284f3201e7,anathema,pitiless,hip-hop,123,137,1
+1357,song_d9b3871d2046a984871b8ee8,rita coolidge,your love has lifted me higher and higher,pop,183,224,1
+1358,song_d9c6394b2cb4afc2c7aa1d7d,alan jackson,farewell party,country,166,183,1
+1359,song_d9d2dd0cff7e410a5c714f9f,depeche mode,more than a party,pop,163,210,1
+1360,song_da3a5ed67d3d146de658fabb,otis redding,sittin on the dock of the bay,r&b,198,255,1
+1361,song_da439f96841b6e5ebc7c3072,salt n pepa,push it,hip-hop,391,526,3
+1362,song_da743da47a3581ec2a8feab8,don williams,i recall a gipsy woman,pop,121,134,1
+1363,song_da7b4134f76dc4b2b360e125,renee olstead,taking a chance on love,pop,171,183,1
+1364,song_da80e9840c73866fa3fae453,sawyer brown,this time,country,187,206,1
+1365,song_da90d7743dc38964d0f93fe0,crystal gayle,ready for the times to get better,country,166,220,1
+1366,song_daedc7329c42ae8ea9a2a498,the drifters,on broadway,r&b,237,310,2
+1367,song_dafb6c305c74ec15b9a0f9fe,anita baker,giving you the best that i got,r&b,308,344,2
+1368,song_db04c62cbd2dd31a798254fd,lil wayne,prom queen,hip-hop,353,405,2
+1369,song_db0f9c137d29e6660a7954b5,avicii,silhouettes original radio edit,pop,251,282,2
+1370,song_db147dbfce56ce1a3ba1848b,thousand foot krutch,phenomenon,hip-hop,361,428,2
+1371,song_db77cc211fa517c09dc77748,sheryl crow,easy,country,239,306,2
+1372,song_dba74ee1304761b39ac74bc5,alicia keys,fallin,r&b,241,347,2
+1373,song_dbbb012666c5f7ed4ef8e4d9,shania twain,waiter bring me water,country,275,362,2
+1374,song_dbdf27905078faecd906b939,calloway,i wanna be rich,hip-hop,316,354,2
+1375,song_dc170c8e6624a9b33153f1ce,home free,everything will be okay,country,301,375,2
+1376,song_dca211bf5f50abdb1ef6925a,madeleine peyroux,youre gonna make me lonesome when you go,r&b,285,340,2
+1377,song_dcd413c207370a02489335ae,blaze ya dead homie,juggalo anthem,hip-hop,922,1383,6
+1378,song_dd19a0e1286737463d21090e,jewel,dont,pop,118,135,1
+1379,song_dd6f327d53decfbe9510d5eb,billy ray cyrus,words by heart,country,231,243,1
+1380,song_dd7b2cd1d76f14788a7e8512,king diamond,mansion in sorrow,pop,211,249,1
+1381,song_dd8feb80a650f8513a233fb6,hank williams,i dont care if tomorrow never comes,country,185,205,1
+1382,song_dd9bcd62aa7385864d2601cb,slade,gudbuy tjane,pop,321,412,2
+1383,song_dda25d8e7f1a2c008b141233,swv,right here,r&b,493,595,3
+1384,song_ddb4c53ab8d99454e69f765b,george jones,there goes my everything,country,113,125,1
+1385,song_ddb7fd864d3ebd523b3ef141,social distortion,dont drag me down,rock,211,234,1
+1386,song_ddcd4fa8bf2274eaf49a80b9,take that,higher than higher,pop,477,583,3
+1387,song_de12b824b70cd990a381dab8,limp bizkit,n 2 gether now,hip-hop,893,1161,5
+1388,song_de65d5254d9d9a7eb09ea54d,sawyer brown,the race is on,country,302,362,2
+1389,song_deb5e9918e320a5340c527d5,john denver,matthew,country,372,405,2
+1390,song_debe719116faf32de1e6de21,new kids on the block,if you go away,r&b,308,339,2
+1391,song_dece284e8a8c3c9e54b53ae0,all 4 one,i can love you like that,r&b,435,461,2
+1392,song_df064be2ca27cdc967f7af23,red hot chili peppers,i could have lied,rock,238,270,2
+1393,song_df406973b522eda2d220f043,stevie wonder,i wish,r&b,254,288,2
+1394,song_df4248b945f317f230f077d4,t spoon,toms party,pop,376,518,3
+1395,song_df909e598454c2ab1742dc67,our lady peace,innocent,pop,312,354,2
+1396,song_dfa5375869bc2689378e6667,eminem,sing for the moment,hip-hop,894,1138,5
+1397,song_dfcbc67f974502802efc6045,sasha,please please please,pop,300,366,2
+1398,song_dff3a7d709d000ca7783b6e6,glenn frey,the heat is on soundtrack version,rock,329,436,2
+1399,song_e051e04ef1e557905789ca9d,mourning beloveth,it almost looked human,pop,143,174,1
+1400,song_e06488b5663d723cfd14ba4a,aretha franklin,soul serenade,r&b,123,144,1
+1401,song_e0798b0fe46d67a7c7576758,roxette,crash boom bang,pop,287,349,2
+1402,song_e0d9fb039edd4099f67c531e,sesame street,abc def ghi,pop,516,734,3
+1403,song_e162f2051cea8ea2a24c6aed,restless heart,sweet whiskey lies,country,212,232,1
+1404,song_e1d2324cc0e29f6c99382621,scorpions,drifting sun,rock,235,270,2
+1405,song_e1fe796c5e40fea88c8948dd,led zeppelin,black country woman,rock,378,527,3
+1406,song_e228e8fa3fd7cc7f0549be9e,buddy holly,peggy sue,country,180,213,1
+1407,song_e25298519c735aef2698178e,collin raye,my kind of girl,hip-hop,304,336,2
+1408,song_e27a1a9947335275abca0b29,twista,overnight celebrity,hip-hop,888,1045,5
+1409,song_e2aad24800c77bb98ef811b2,savatage,strange wings,pop,142,152,1
+1410,song_e30fa99704e5dce01d9bd5d3,bobby thurston,check out the groove instrumental,r&b,314,399,2
+1411,song_e343ab72de944f0ea03a2717,missy elliott,one minute man,hip-hop,574,741,3
+1412,song_e35dc694317bc84b9dff2048,dragonforce,prepare for war,rock,217,238,1
+1413,song_e38d7195c4564a9cd5960166,deicide,fuck your god,rock,457,500,2
+1414,song_e3c12fc1b28fc8a93937820d,sonny cher,little man,pop,292,357,2
+1415,song_e3d3a9bd7df58f6c6f52b983,diana ross,touch me in the morning,r&b,368,447,2
+1416,song_e3dc5c20c07f08250bb62d9c,chingy,balla baby,hip-hop,665,954,4
+1417,song_e444385dc5d6d00c8fb6f662,french affair,do what you like,pop,309,381,2
+1418,song_e46eab9a537703c21a305488,the temptations,night and day,r&b,191,216,1
+1419,song_e47b79f28b76e0f69ad5e1e8,gabrielle,sunshine,pop,302,351,2
+1420,song_e4ae5c8ddfdf87a045cc2174,millencolin,move your car,rock,250,275,2
+1421,song_e4f101600f3c28f2b2d54f3b,eminem,mockingbird,hip-hop,961,1192,5
+1422,song_e50763aa29f819df65cff997,tq,westside,hip-hop,923,1215,5
+1423,song_e53857882a1b9de269063f31,sam and the womp,bom bom,hip-hop,272,401,2
+1424,song_e56e7022495932166f26525a,deana carter,strawberry wine,country,223,246,1
+1425,song_e5a03868520424faadaca1b0,fats domino,blueberry hill,r&b,106,122,1
+1426,song_e5d91e5328505b871837dacb,alan jackson,its five oclock somewhere,country,410,518,3
+1427,song_e5db69cf2516e0391f652f83,the beatles,p s i love you,rock,164,205,1
+1428,song_e5ffbc11e3a79622e11653b9,kathy mattea,455 rocket,pop,289,336,2
+1429,song_e63efc107f75e8f51340b7b5,limbonic art,solace of the shadows,pop,156,186,1
+1430,song_e687bb985fc02a6873de9670,black rob,whoa,hip-hop,707,915,4
+1431,song_e69ef169c5fefed3098315fe,roxette,she doesnt live here anymore,pop,205,238,1
+1432,song_e6af6950d3bb966f950e89eb,linkin park,nobodys listening,hip-hop,493,604,3
+1433,song_e6ccf1772f6d996f348f3278,scooter,endless summer,pop,182,247,1
+1434,song_e6cf909ad2be6da2264c1ddf,nelly,just a dream,hip-hop,550,680,3
+1435,song_e6ddfbf71505ca2aa6878249,tracy chapman,for my lover,r&b,275,330,2
+1436,song_e6e5b4f174bc8d9679b09d62,elvis presley,for the good times,country,181,205,1
+1437,song_e715e7875f3003b664aa0ae5,black eyed peas,fly away,hip-hop,552,711,3
+1438,song_e731dfb008d4e83a196c1e3e,rick astley,she wants to dance with me,pop,234,272,2
+1439,song_e75486dd1a13a5ad1e4f0c0a,eminem,rap god,hip-hop,1650,2181,9
+1440,song_e761c45e3234549d92fcc466,john anderson,when it comes to you,country,260,285,2
+1441,song_e7724f75256e192efac61d83,ed sheeran,sing,pop,629,939,4
+1442,song_e7c09e743a952af34170c7cf,patti page,tennessee waltz,country,140,144,1
+1443,song_e7c62c4d4ce877d0f02bb088,black eyed peas,lets get retarded,hip-hop,588,1009,4
+1444,song_e82cfef6c17fda6e11010876,inspection 12,immortal beloved,pop,93,104,1
+1445,song_e83e43c6df5ed76856665ab7,nickelback,side of a bullet,rock,346,394,2
+1446,song_e840878960c2633c56688247,the verve,lucky man,rock,332,411,2
+1447,song_e89ca4f5423086454f451560,eagles,doolin dalton,country,157,191,1
+1448,song_e8c89d0c56ec478762ab25b8,queens of the stone age,i never came,rock,191,228,1
+1449,song_e8c8cf4bb51fb929f1eb9472,rascal flatts,i melt,country,207,242,1
+1450,song_e90a408a63ed147f34e4f126,the ordinary boys,i luv u,pop,246,305,2
+1451,song_e90a4a2e6454b5d101449006,gloria estefan,live for loving you,pop,320,407,2
+1452,song_e90b7a60c766a8a462df73c0,type o negative,everyone i love is dead,rock,192,237,1
+1453,song_e92a41514e44e44a292172fb,alicia keys,pray for forgiveness,r&b,312,363,2
+1454,song_e94387f0dd1695b43aac7b9f,jay z,feelin it,hip-hop,852,1067,5
+1455,song_e98162cf45ea39fba0057ac1,james brown,out of sight,r&b,197,244,1
+1456,song_e9b677fa5720d5c4fdbed3a9,queen,you dont fool me,rock,434,584,3
+1457,song_e9dcaf2e11d86d7dd427b356,queen,ride the wild wind,rock,238,302,2
+1458,song_e9f3f1705dff6d615d9eb656,chris rea,two roads,pop,201,217,1
+1459,song_ea2d7842be5843fe08cbcbc7,dc talk,so help me god,hip-hop,571,774,4
+1460,song_ea606c9fbbac4cc032880b34,entombed,stranger aeons,rock,114,142,1
+1461,song_ea84d4af5a951a27fe5cdd63,the four tops,loco in acapulco,r&b,355,446,2
+1462,song_ea9172c78181b7ef665c8483,one direction,little things,pop,356,410,2
+1463,song_eac38b9cab51fe38c408fffb,akon,bananza belly dancer,hip-hop,607,758,3
+1464,song_eb2c7fdd567210323951280e,sara evans,suds in the bucket,country,387,434,2
+1465,song_eb37d1adc89c4b2dddf45a0e,pet shop boys,you only tell me you love me when youre drunk,pop,211,248,1
+1466,song_eb3d459cb9e4325f7f0b5a2e,muse,uno,rock,182,194,1
+1467,song_eb41b19b1380e19cd70fd0db,frank sinatra,the lady is a tramp,pop,228,272,2
+1468,song_eb72e70381b54898fd505ea1,genesis,domino live,rock,777,1010,4
+1469,song_eb9f3678d91c07f610d9b9c3,alicia keys,karma,r&b,446,527,3
+1470,song_ebc9b7af93e74f99b1844068,the jackson 5,ill be there,r&b,344,467,2
+1471,song_ebe12364dfc5701462ef5cba,aretha franklin,chain of fools,r&b,213,303,2
+1472,song_ec5ea3b4c70a8cbf2f3f17f9,charlie wilson,there goes my baby,hip-hop,247,290,2
+1473,song_ec87c9f3785824d2147e6569,megadeth,diadems,rock,191,223,1
+1474,song_ecaba21d342e88e51c5aaf3f,david bowie,im afraid of americans,rock,359,433,2
+1475,song_ecacc9f486b30b8d1e09f86c,chaka khan,through the fire,r&b,328,369,2
+1476,song_ecdab44d04bfe1896e3fc465,tavares,more than a woman,r&b,303,331,2
+1477,song_ecdce32e073f2e0013ce65d7,pantera,goddamn electric,rock,237,275,2
+1478,song_ed011872091cb85beae105d2,dark tranquillity,insanitys crescendo,rock,325,415,2
+1479,song_ed4ba437dd013c9ab9544c30,eminem,business,hip-hop,810,1063,5
+1480,song_ed4d400bd88b509d132d3f1d,strung out,asking for the world,rock,175,198,1
+1481,song_ed5740f1448804a8485fe6a9,vonda shepard,hooked on a feeling,pop,185,212,1
+1482,song_ed63c3294baa1a5415147c7c,neil diamond,play me,rock,181,209,1
+1483,song_ed7b0ffdfbe4b5e43e781753,frank sinatra,im a fool to want you,pop,128,142,1
+1484,song_eddcf39ef042d64a83a287a3,the emotions,best of my love,r&b,326,390,2
+1485,song_ee03869b31b83a642a90baad,mi casa,jika,r&b,161,199,1
+1486,song_ee0a3c6028e324a8fd9f49a4,ariana grande,dangerous woman,r&b,424,656,3
+1487,song_ee0eb11db51c46f8e49a0f4f,olivia newton john,hopelessly devoted to you,rock,163,197,1
+1488,song_ee20a29255dd01bf7812bf34,the supremes,love is like an itching in my heart,r&b,305,398,2
+1489,song_ee9f7f8f3eb352d2ff8390e9,rodney atkins,caught up in the country,country,343,400,2
+1490,song_ef0b9cf66fa9481d02fb0436,slut,virus,pop,164,182,1
+1491,song_ef4d47acfcc10106fc47963c,50 cent,candy shop,hip-hop,629,804,4
+1492,song_ef5361d44532ed71a21a8a62,coolio,too hot,hip-hop,680,853,4
+1493,song_ef556728e00216abf768544a,sandie shaw,puppet on a string,pop,208,230,1
+1494,song_ef7088cee58f5d1cbf8f3c55,chad brock,evangeline,country,274,330,2
+1495,song_ef883c0491d174f1de77be3e,eurythmics,there must be an angel playing with my heart,rock,304,338,2
+1496,song_ef9ae6acb68adf92918b9a5e,shaggy,hope,hip-hop,510,571,3
+1497,song_efb41ec9974389c1a6432fdf,status quo,the anniversary waltz part 1,pop,518,608,3
+1498,song_efd0cf57879b89c7c3ba051d,eagles,new york minute,country,343,362,2
+1499,song_efe316d0a3d20b1326662ef6,dream theater,build me up break me down,rock,236,275,2
+1500,song_f006681fb30cfa8098f3d4d9,the jackson 5,abc,r&b,480,683,3
+1501,song_f015b8ce91292e405f2d8c0c,702,get it together,r&b,386,441,2
+1502,song_f02004a97b856f5af16c20b5,will smith,gettin jiggy wit it,hip-hop,713,964,4
+1503,song_f06fd7183fe233b196612c50,the supremes,i hear a symphony stereo version,r&b,213,255,1
+1504,song_f0ad8c55be4a2b790547edd5,bobby mcferrin,dont worry be happy,r&b,333,421,2
+1505,song_f0b6a4ad412810138f903e8a,linkin park,enth e nd,hip-hop,607,700,3
+1506,song_f0e6c512bc89b65632b44840,kenny rogers,daytime friends,country,300,333,2
+1507,song_f11fe4d53516ef12dcadc8a5,alma cogan,dreamboat,pop,124,150,1
+1508,song_f18f33d62ec3cb51c6e4ae85,willie nelson,moon river,country,99,119,1
+1509,song_f1d4e801b7cd6c78c907d5b2,d12,purple hills,hip-hop,852,1167,5
+1510,song_f1dd7ac42e686a7997365e16,tlc,creep,r&b,494,618,3
+1511,song_f2923f6b35d7b7601d23f1fb,janis joplin,move over,rock,326,386,2
+1512,song_f2b8a9a0f1cf9b0923d19d7c,shania twain,i wont leave you lonely,country,152,178,1
+1513,song_f2f748139c036b8533011875,ub40,the earth dies screaming edit,pop,179,191,1
+1514,song_f2ff48f5bd74abb87007ba0f,sikth,scent of the obscene,rock,203,246,1
+1515,song_f3a29baaba543219e7d5959d,matt cardle,when we collide,hip-hop,229,263,2
+1516,song_f3cc922a9f6c6804a909f1a5,velvet revolver,big machine,rock,395,463,2
+1517,song_f3cee47f811201e729613285,janet jackson,again,r&b,239,265,2
+1518,song_f3ef097114616b80a6430d77,sir mix a lot,jump on it,hip-hop,825,1106,5
+1519,song_f406a0bebadd040c19f6acd5,king diamond,more than pain,pop,167,233,1
+1520,song_f4104945887474fa21b8a9d1,marty stuart,tempted,country,179,207,1
+1521,song_f433ca9adfda4be1b8ae593c,shadows fall,a fire in babylon,rock,172,191,1
+1522,song_f43a72eadf4132a273aaaef5,the three degrees,dirty ol man,r&b,327,394,2
+1523,song_f45ba471c71edcdc37faf5e5,the spinners,just as long as we have love,r&b,283,313,2
+1524,song_f50506acf173b51543247d26,death,overactive imagination,rock,113,130,1
+1525,song_f50e4e72631c636b96a7b3ad,iced earth,the last laugh,rock,247,293,2
+1526,song_f510ed879c0fe7ac36ff7477,dire straits,the mans too strong,rock,240,262,2
+1527,song_f54c545fa6fd98fbbf616520,absolom,secret,pop,99,105,1
+1528,song_f55c99c24f9f3c473ebb46fb,shakespears sister,hello turn your radio on,pop,290,334,2
+1529,song_f592101c6415bf77da38f56f,george strait,check yes or no,country,285,323,2
+1530,song_f5b2907d56138ff8038028f8,collective soul,she gathers rain,rock,132,142,1
+1531,song_f5d41a9b6036d053c128f3f1,another level,freak me,hip-hop,469,533,3
+1532,song_f63242f2be776e5dcea41b70,turbonegro,prince of the rodeo,pop,198,282,2
+1533,song_f6427b9f95068bfe4584435c,hank thompson,deep in the heart of texas,country,134,191,1
+1534,song_f64c0a124eb4eb5ee83fdcf5,annihilator,maximum satan,rock,241,274,2
+1535,song_f664432998080693fc20d287,johnny horton,honky tonk hardwood floor,country,301,377,2
+1536,song_f6b046cea4e4718fd99895d6,jay z,public service announcement,hip-hop,533,667,3
+1537,song_f6df13e32fd660148a3de7ff,leann rimes,you light up my life,country,155,166,1
+1538,song_f700ae7eca729a0e37dd8bd4,cradle of filth,of mist and midnight skies,pop,394,484,2
+1539,song_f774b2c95c2bc7c94bcf6e7c,suede,saturday night,rock,254,283,2
+1540,song_f793a24058a6b456a801a31b,eminem,hailies song,hip-hop,700,874,4
+1541,song_f7b6d680e9db531fa60c1743,george strait,all my exs live in texas live,country,219,257,2
+1542,song_f7c804c511e08c6b47f1fe3c,in flames,trigger live,rock,335,365,2
+1543,song_f7fe456144c82e660125c694,12 stones,my life,pop,170,180,1
+1544,song_f80889226ed305a022b34c90,ludacris,move bitch,hip-hop,711,943,4
+1545,song_f84087a439712749ebba384d,bill monroe,little maggie,country,128,144,1
+1546,song_f8e896c0d9a80afa9205e94b,dimmu borgir,prudences fall,rock,91,127,1
+1547,song_f90f8ef175a280db91a1e905,power quest,into the light,pop,159,167,1
+1548,song_f94636cc27f1276b1c6c2300,one direction,you i,pop,266,297,2
+1549,song_f94650c86a34f297aa1c1b64,taylor swift,teardrops on my guitar,country,317,360,2
+1550,song_f9548e1b239b57a06d69eecf,taylor swift,jump then fall,country,412,475,2
+1551,song_f96e26ef60b48b18b5e4cdf0,rascal flatts,me and my gang,country,369,456,2
+1552,song_f9f53eced074730d0aba1edb,xtc,rook,pop,223,274,2
+1553,song_f9fd7a2d4f6e83681f1f8f60,garth brooks,standing outside the fire,country,263,286,2
+1554,song_fa10767981e0fc58322773b3,new found glory,understatement,rock,315,375,2
+1555,song_fa18ac5773992ea1f54e2dc4,dr dre,xxplosive,hip-hop,551,751,3
+1556,song_fa536d04654cad9166fb2a45,arthur conley,sweet soul music,r&b,229,307,2
+1557,song_fa6128f038f0e8a374a43939,evanescence,understanding,pop,357,404,2
+1558,song_faf7eff21566cfe07274482c,anne murray,you needed me,country,202,220,1
+1559,song_fb324ea37754092c2178968c,soulsister,the way to your heart,pop,308,370,2
+1560,song_fb6843c7b93759a6b90a474a,depeche mode,i feel loved,pop,115,123,1
+1561,song_fb80b1aec339655be7c48460,slipknot,sic live version,rock,280,345,2
+1562,song_fbc19d81a99f8d8b360c9f15,zz top,planet of women,rock,191,222,1
+1563,song_fbc89fe98b7dbdb506f3d3ca,blind blake,police dog blues,country,168,202,1
+1564,song_fbc9b28ffa3cfb10fbf7263e,janet jackson,where are you now,r&b,398,475,2
+1565,song_fbd6fbc5d329be86ef7fa532,karen ramirez,looking for love original version,pop,429,486,2
+1566,song_fc2fd1592c554fb5fd313874,john lennon,isolation,rock,116,134,1
+1567,song_fc336c6e30484293fd91032c,brandy,right here departed,r&b,516,642,3
+1568,song_fc6450fa27cb245db2b037d1,melody gardot,pretend i dont exist,pop,137,151,1
+1569,song_fca556b4161a1cdf5a2f6cc5,jim reeves,i love you because,country,141,155,1
+1570,song_fcbaae3d7acf338079b6c421,the supremes,floy joy,r&b,273,394,2
+1571,song_fcfd6d136c05f41199a3e5c9,bone thugs n harmony,look into my eyes,hip-hop,1011,1309,6
+1572,song_fd017c12a53f6865e1021d79,jimmy buffett,a pirate looks at 40,country,247,294,2
+1573,song_fd0bcccd98b724a18ce4e102,jay z,dirt off your shoulder,hip-hop,693,893,4
+1574,song_fd0c9dc3c42869f24d4da478,robbie williams,rudebox,hip-hop,654,829,4
+1575,song_fd94b81c21354eead1833e1d,trisha yearwood,how do i live,country,232,258,2
+1576,song_fdb72e2b82374ce3d6806257,patsy cline,crazy,country,102,122,1
+1577,song_fdbfdf3ef962daa67cc18b7d,tracy byrd,big love,country,226,241,1
+1578,song_fdcd6b7e27153bad5db42eaa,george strait,what do you say to that,country,186,207,1
+1579,song_fdd88d04cb9e431fc1bbf5a3,they might be giants,doctor worm,rock,229,265,2
+1580,song_fded5ef1f175231bb4ebb8d5,eminem,one shot 2 shot,hip-hop,1081,1393,6
+1581,song_fe0109ec7642d7fc7f639351,stevie wonder,rain your love down,r&b,356,402,2
+1582,song_fe134e9d18002432b1c4c5ed,katy perry,roar,pop,458,529,3
+1583,song_fe17d58bc955c4bb94a4ec7d,sam smith,stay with me,r&b,191,254,1
+1584,song_fe3447a1129cb15c032ce0cc,gorillaz,rock the house,hip-hop,585,733,3
+1585,song_fe6c837a469b006eda778297,paul gilbert,bumblebee,pop,182,201,1
+1586,song_fe7804ca94dfe6b05a93ccf3,cypress hill,catastrophe,hip-hop,710,891,4
+1587,song_fecdb9a4313e7fd03aa24606,garbage,breaking up the girl,rock,228,271,2
+1588,song_fed2301f4ddf9d955ccb6bd6,loudness,slaughter house,pop,158,177,1
+1589,song_fedf72b45946ade6fc3a5fcb,louis armstrong,they cant take that away from me,pop,163,188,1
+1590,song_ff17e3f081f749d2546d61eb,soul ii soul,keep on movin,r&b,289,350,2
+1591,song_ff3bbed3ec2ce7c2047271ff,janet jackson,black cat,r&b,351,415,2
+1592,song_ff495b42b03de4e2ba75c5f5,nofx,electricity,rock,62,66,1
+1593,song_ff7247958ef0779dd6f08b15,blu cantrell,hit em up style oops,r&b,683,858,4
+1594,song_fffa07ef586babe2fae31381,alabama,lady down on love,country,195,213,1
