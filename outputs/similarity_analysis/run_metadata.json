@@ -1,0 +1,39 @@
+{
+  "songs": 1595,
+  "embedding_dimensions": 384,
+  "neighbors": 10,
+  "min_artist_songs": 5,
+  "eligible_artists": 50,
+  "umap_settings": {
+    "n_components": 2,
+    "n_neighbors": 15,
+    "min_dist": 0.1,
+    "metric": "cosine",
+    "random_state": 42,
+    "n_jobs": 1,
+    "compatibility_layout": true
+  },
+  "pca_explained_variance_ratio": [
+    0.07013356685638428,
+    0.06486398726701736
+  ],
+  "input_sha256": {
+    "songs": "30821fae77731bc38d80fc888d06ad6736e74a6554a3618b131dbdf9efbb5af9",
+    "embedding_metadata": "35fc84cbb224a78548d273fe79f7b44a78289abc855989e2f7b777f5d83f955e",
+    "embeddings": "f39d134a298e5dd9d564646492caa9c44e69affd1beb453594c5413504b61d7d",
+    "lda_topics": "f1e292668a34fe4fa0cbf0a48cf1d34ea6098e3ccba95168c493e8f04ed30142",
+    "bertopic_results": "f5964ebe570946ab5974c9a27b338330fcbb9ca7ddbfbc1dd5950b6dcc1261a4"
+  },
+  "package_versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "umap-learn": "0.6.0",
+    "plotly": "7.2.0",
+    "ipykernel": "7.4.0",
+    "nbformat": "5.11.1"
+  },
+  "bertopic_query_policy": "Exclude -1 queries; retain all songs as neighbor candidates.",
+  "inference": "Descriptive; no significance tests performed."
+}

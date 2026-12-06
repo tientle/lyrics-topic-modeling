@@ -1,0 +1,1226 @@
+artist_1,songs_1,artist_2,songs_2,cosine_similarity
+JAY-Z,9,The Notorious B.I.G.,5,0.9452491
+JAY-Z,9,Dr. Dre,7,0.9399246
+Dr. Dre,7,The Notorious B.I.G.,5,0.9341609
+JAY-Z,9,50 Cent,6,0.9331197
+50 Cent,6,The Notorious B.I.G.,5,0.9318996
+Black Eyed Peas,10,R. Kelly,8,0.9260154
+Alicia Keys,8,Janet Jackson,7,0.91554236
+Alicia Keys,8,Whitney Houston,7,0.9102475
+Eminem,37,JAY-Z,9,0.9037753
+JAY-Z,9,Coolio,5,0.9037101
+Alicia Keys,8,Sade,7,0.9025553
+Eminem,37,The Notorious B.I.G.,5,0.9012005
+Sade,7,Janet Jackson,7,0.90015125
+Eminem,37,Cypress Hill,6,0.9000645
+Dr. Dre,7,50 Cent,6,0.8991702
+Elvis Presley,19,George Strait,14,0.89640844
+Eminem,37,Limp Bizkit,5,0.8948238
+Eminem,37,Dr. Dre,7,0.89397424
+Eminem,37,Insane Clown Posse,8,0.892857
+Whitney Houston,7,Janet Jackson,7,0.89014244
+Sade,7,Whitney Houston,7,0.8896678
+R. Kelly,8,Flo Rida,6,0.8873479
+Coolio,5,The Notorious B.I.G.,5,0.8873071
+Dr. Dre,7,Snoop Dogg,5,0.8866869
+Black Eyed Peas,10,Will Smith,7,0.88637763
+R. Kelly,8,50 Cent,6,0.8860954
+Elvis Presley,19,Stevie Wonder,10,0.8853359
+Dr. Dre,7,Coolio,5,0.8846518
+George Strait,14,Garth Brooks,10,0.88433933
+Black Eyed Peas,10,Limp Bizkit,5,0.8805851
+R. Kelly,8,Will Smith,7,0.87995017
+Eminem,37,50 Cent,6,0.8796114
+JAY-Z,9,Snoop Dogg,5,0.8791641
+Snoop Dogg,5,The Notorious B.I.G.,5,0.8790994
+Black Eyed Peas,10,50 Cent,6,0.87904876
+Black Eyed Peas,10,Flo Rida,6,0.87826216
+Aretha Franklin,11,Alicia Keys,8,0.8779202
+50 Cent,6,Coolio,5,0.87522453
+Elvis Presley,19,Shania Twain,9,0.8743008
+Elvis Presley,19,Taylor Swift,9,0.87403095
+R. Kelly,8,Akon,5,0.8726429
+Insane Clown Posse,8,Twiztid,5,0.8723466
+Aretha Franklin,11,Shania Twain,9,0.87187624
+R. Kelly,8,Limp Bizkit,5,0.8705728
+Eminem,37,Twiztid,5,0.86896133
+Taylor Swift,9,Alicia Keys,8,0.8688749
+Alicia Keys,8,Usher,7,0.8686226
+Elvis Presley,19,Alan Jackson,6,0.8680545
+Stevie Wonder,10,Diana Ross,7,0.86793196
+Alicia Keys,8,Diana Ross,7,0.86740017
+Sade,7,Diana Ross,7,0.8672604
+Cypress Hill,6,Limp Bizkit,5,0.86702913
+Alicia Keys,8,Chaka Khan,5,0.8665434
+Flo Rida,6,50 Cent,6,0.86584496
+Black Eyed Peas,10,The Notorious B.I.G.,5,0.86567676
+Aretha Franklin,11,Janet Jackson,7,0.8656552
+Black Eyed Peas,10,JAY-Z,9,0.86522174
+Elvis Presley,19,Alicia Keys,8,0.8646853
+Elvis Presley,19,George Jones,8,0.86453795
+JAY-Z,9,R. Kelly,8,0.86425364
+50 Cent,6,Snoop Dogg,5,0.86373615
+JAY-Z,9,Cypress Hill,6,0.86366796
+Elvis Presley,19,Diana Ross,7,0.8636537
+Will Smith,7,Flo Rida,6,0.86291856
+Limp Bizkit,5,The Notorious B.I.G.,5,0.86169916
+Diana Ross,7,Janet Jackson,7,0.8614394
+Whitney Houston,7,Diana Ross,7,0.8613717
+Stevie Wonder,10,Alicia Keys,8,0.8613453
+Black Eyed Peas,10,Akon,5,0.8611803
+R. Kelly,8,The Notorious B.I.G.,5,0.8610898
+Taylor Swift,9,Sade,7,0.8610358
+Stevie Wonder,10,Sade,7,0.859872
+Shania Twain,9,Whitney Houston,7,0.85985386
+Shania Twain,9,Taylor Swift,9,0.85876966
+Sade,7,Alan Jackson,6,0.8587338
+Elvis Presley,19,Sade,7,0.85821015
+Janet Jackson,7,Chaka Khan,5,0.85793185
+Eminem,37,Black Eyed Peas,10,0.85772574
+Elvis Presley,19,Whitney Houston,7,0.85593027
+50 Cent,6,Limp Bizkit,5,0.8555679
+Alicia Keys,8,Alan Jackson,6,0.8554767
+Eminem,37,Coolio,5,0.8553765
+Elvis Presley,19,Don Williams,6,0.85504514
+Shania Twain,9,Alicia Keys,8,0.8540431
+Eminem,37,Beastie Boys,5,0.8530524
+Taylor Swift,9,Janet Jackson,7,0.85303074
+Taylor Swift,9,Whitney Houston,7,0.8528969
+R. Kelly,8,Coolio,5,0.8528936
+Cypress Hill,6,50 Cent,6,0.85243887
+Black Eyed Peas,10,Coolio,5,0.8522982
+Aretha Franklin,11,Diana Ross,7,0.8521634
+Black Eyed Peas,10,Snoop Dogg,5,0.8519207
+Elvis Presley,19,Garth Brooks,10,0.85188043
+JAY-Z,9,Limp Bizkit,5,0.8509313
+Cypress Hill,6,The Notorious B.I.G.,5,0.85084563
+Flo Rida,6,Limp Bizkit,5,0.84960705
+Stevie Wonder,10,Shania Twain,9,0.8485419
+Elvis Presley,19,Aretha Franklin,11,0.8480548
+50 Cent,6,Akon,5,0.8473836
+JAY-Z,9,Will Smith,7,0.84690386
+Dr. Dre,7,Limp Bizkit,5,0.84670484
+Eminem,37,R. Kelly,8,0.84651446
+Shania Twain,9,Diana Ross,7,0.84644336
+Elvis Presley,19,Anne Murray,8,0.8453415
+Stevie Wonder,10,Whitney Houston,7,0.8451323
+Eminem,37,Snoop Dogg,5,0.8447667
+Aretha Franklin,11,Black Eyed Peas,10,0.8446359
+Flo Rida,6,The Notorious B.I.G.,5,0.84445304
+Shania Twain,9,Sade,7,0.8441526
+Shania Twain,9,Janet Jackson,7,0.8436948
+Taylor Swift,9,Usher,7,0.8433862
+Aretha Franklin,11,Van Halen,6,0.84303164
+Stevie Wonder,10,George Jones,8,0.84300286
+Aretha Franklin,11,Sade,7,0.8428097
+Black Eyed Peas,10,Dr. Dre,7,0.842716
+Elvis Presley,19,Janet Jackson,7,0.8412269
+Black Eyed Peas,10,Van Halen,6,0.8411107
+Aretha Franklin,11,Whitney Houston,7,0.8405194
+Sade,7,Chaka Khan,5,0.84021926
+Dr. Dre,7,Cypress Hill,6,0.83978945
+JAY-Z,9,Flo Rida,6,0.8393497
+Diana Ross,7,Alan Jackson,6,0.8390111
+George Strait,14,Stevie Wonder,10,0.83859164
+Will Smith,7,50 Cent,6,0.8384719
+George Strait,14,Taylor Swift,9,0.83698076
+Janet Jackson,7,Usher,7,0.836584
+Aretha Franklin,11,Chaka Khan,5,0.8362377
+Stevie Wonder,10,Janet Jackson,7,0.83618754
+Stevie Wonder,10,Anne Murray,8,0.8360111
+Garth Brooks,10,Taylor Swift,9,0.8345387
+Aretha Franklin,11,Usher,7,0.83448297
+Aretha Franklin,11,R. Kelly,8,0.83436644
+Whitney Houston,7,Chaka Khan,5,0.83390695
+Limp Bizkit,5,Twiztid,5,0.8327597
+George Strait,14,Alan Jackson,6,0.83141387
+R. Kelly,8,Usher,7,0.831311
+Flo Rida,6,Akon,5,0.8312685
+Taylor Swift,9,Alan Jackson,6,0.83124423
+Stevie Wonder,10,Taylor Swift,9,0.8311872
+Sade,7,Usher,7,0.83106655
+Will Smith,7,The Notorious B.I.G.,5,0.83052105
+Will Smith,7,Coolio,5,0.83032453
+Elvis Presley,19,Sheryl Crow,5,0.83022785
+JAY-Z,9,Akon,5,0.8300979
+Taylor Swift,9,Diana Ross,7,0.82988155
+R. Kelly,8,Van Halen,6,0.8294934
+Cypress Hill,6,Coolio,5,0.8288421
+R. Kelly,8,Snoop Dogg,5,0.8286407
+Shania Twain,9,R. Kelly,8,0.82812405
+Usher,7,Chaka Khan,5,0.82794446
+Aretha Franklin,11,Taylor Swift,9,0.82781935
+Stevie Wonder,10,Don Williams,6,0.8276585
+Eminem,37,Prince,5,0.8275758
+Stevie Wonder,10,Alan Jackson,6,0.82714045
+Elvis Presley,19,Van Halen,6,0.82697153
+Shania Twain,9,Van Halen,6,0.826832
+R. Kelly,8,Dr. Dre,7,0.82576734
+Shania Twain,9,Chaka Khan,5,0.82567376
+Usher,7,Akon,5,0.8254159
+Insane Clown Posse,8,Dr. Dre,7,0.8249282
+George Strait,14,Alicia Keys,8,0.82478654
+Elvis Presley,19,Alabama,7,0.82390916
+Beastie Boys,5,The Notorious B.I.G.,5,0.82368165
+Shania Twain,9,Alan Jackson,6,0.8233805
+Will Smith,7,Limp Bizkit,5,0.82320446
+Snoop Dogg,5,Coolio,5,0.82238597
+JAY-Z,9,Insane Clown Posse,8,0.8218614
+Alabama,7,Don Williams,6,0.8216981
+Whitney Houston,7,Alan Jackson,6,0.82088774
+Alicia Keys,8,Sheryl Crow,5,0.8208821
+R. Kelly,8,Cypress Hill,6,0.8208022
+Will Smith,7,Dr. Dre,7,0.8204336
+Eminem,37,Flo Rida,6,0.8202529
+Insane Clown Posse,8,The Notorious B.I.G.,5,0.820033
+George Strait,14,Whitney Houston,7,0.81998575
+The Notorious B.I.G.,5,Akon,5,0.8198185
+George Strait,14,Don Williams,6,0.81977063
+Dream Theater,5,In Flames,5,0.81965667
+Limp Bizkit,5,Coolio,5,0.8189383
+Aretha Franklin,11,Akon,5,0.81839967
+Diana Ross,7,Don Williams,6,0.8182664
+George Strait,14,Shania Twain,9,0.8182398
+Aretha Franklin,11,Stevie Wonder,10,0.817906
+Diana Ross,7,Vince Gill,5,0.8171096
+Alicia Keys,8,Vince Gill,5,0.8167204
+Alicia Keys,8,George Jones,8,0.816708
+Aretha Franklin,11,Otis Redding,6,0.81643647
+Cypress Hill,6,Twiztid,5,0.8164078
+Black Eyed Peas,10,Usher,7,0.816397
+George Jones,8,Diana Ross,7,0.8163653
+JAY-Z,9,Beastie Boys,5,0.8161226
+Black Eyed Peas,10,Cypress Hill,6,0.8158152
+George Strait,14,Sade,7,0.8153521
+Elvis Presley,19,Chaka Khan,5,0.81525713
+Stevie Wonder,10,Vince Gill,5,0.81510526
+Janet Jackson,7,Alan Jackson,6,0.8145108
+Shania Twain,9,Don Williams,6,0.8140786
+Stevie Wonder,10,Chaka Khan,5,0.81400144
+Janet Jackson,7,Vince Gill,5,0.813894
+Whitney Houston,7,Sheryl Crow,5,0.81365585
+Muse,5,Vince Gill,5,0.81359255
+Snoop Dogg,5,Akon,5,0.81355727
+Alicia Keys,8,Van Halen,6,0.8132296
+George Jones,8,Alan Jackson,6,0.8127154
+George Jones,8,Sade,7,0.8125669
+Whitney Houston,7,Usher,7,0.81234145
+Dr. Dre,7,Beastie Boys,5,0.8119653
+Alicia Keys,8,Don Williams,6,0.81193507
+Garth Brooks,10,Whitney Houston,7,0.81176126
+Will Smith,7,Akon,5,0.81158745
+Shania Twain,9,Akon,5,0.81108826
+Flo Rida,6,Cypress Hill,6,0.8109709
+Janet Jackson,7,Sheryl Crow,5,0.8106902
+George Strait,14,Sheryl Crow,5,0.810592
+Elvis Presley,19,Otis Redding,6,0.8105741
+Shania Twain,9,George Jones,8,0.81049085
+George Jones,8,Don Williams,6,0.8100896
+Aretha Franklin,11,Don Williams,6,0.80999994
+Anne Murray,8,Diana Ross,7,0.8099298
+Shania Twain,9,Usher,7,0.8098216
+Garth Brooks,10,Sheryl Crow,5,0.80953676
+Janet Jackson,7,Don Williams,6,0.80949426
+DC Talk,5,In Flames,5,0.80896974
+Diana Ross,7,Chaka Khan,5,0.80894315
+Garth Brooks,10,Stevie Wonder,10,0.80891156
+Shania Twain,9,Otis Redding,6,0.80887204
+Alicia Keys,8,Muse,5,0.8086142
+Snoop Dogg,5,Limp Bizkit,5,0.8084609
+Sade,7,Vince Gill,5,0.80823493
+Eminem,37,Will Smith,7,0.8082307
+Black Eyed Peas,10,Shania Twain,9,0.808227
+Elvis Presley,19,Usher,7,0.80810255
+Alicia Keys,8,Otis Redding,6,0.80804217
+Sade,7,Muse,5,0.8079807
+Taylor Swift,9,George Jones,8,0.8076306
+Taylor Swift,9,Chaka Khan,5,0.80750626
+Insane Clown Posse,8,Limp Bizkit,5,0.80750483
+Garth Brooks,10,Alicia Keys,8,0.80732155
+Elvis Presley,19,Johnny Cash,5,0.807165
+Stevie Wonder,10,Sheryl Crow,5,0.80711216
+George Jones,8,Whitney Houston,7,0.80636847
+JAY-Z,9,Twiztid,5,0.80600244
+Alicia Keys,8,Akon,5,0.8054512
+Black Eyed Peas,10,Prince,5,0.805173
+Elvis Presley,19,Willie Nelson,6,0.8047742
+Whitney Houston,7,Vince Gill,5,0.8044607
+Flo Rida,6,Snoop Dogg,5,0.8043598
+Van Halen,6,Akon,5,0.80402863
+Flo Rida,6,Van Halen,6,0.8039962
+Diana Ross,7,Sheryl Crow,5,0.80383605
+Taylor Swift,9,Don Williams,6,0.80372155
+Sade,7,Patsy Cline,7,0.8035254
+Janet Jackson,7,Patsy Cline,7,0.8028574
+Shania Twain,9,Flo Rida,6,0.80245745
+Stevie Wonder,10,Alabama,7,0.80230796
+Aretha Franklin,11,Alan Jackson,6,0.8020555
+Aretha Franklin,11,George Jones,8,0.80153334
+Alabama,7,Janet Jackson,7,0.80150765
+Whitney Houston,7,Don Williams,6,0.80097026
+Black Eyed Peas,10,Alicia Keys,8,0.8008657
+Coolio,5,Akon,5,0.80078566
+Alicia Keys,8,Patsy Cline,7,0.8006288
+George Strait,14,Willie Nelson,6,0.80062336
+Stevie Wonder,10,Willie Nelson,6,0.80044305
+Garth Brooks,10,Sade,7,0.80038327
+George Strait,14,Diana Ross,7,0.80026495
+Limp Bizkit,5,Beastie Boys,5,0.80017674
+George Strait,14,Johnny Cash,5,0.80011845
+Stevie Wonder,10,Patsy Cline,7,0.79995066
+Twiztid,5,The Notorious B.I.G.,5,0.79953575
+Dream Theater,5,DC Talk,5,0.7989808
+Dr. Dre,7,Twiztid,5,0.7988991
+Taylor Swift,9,Vince Gill,5,0.7988023
+Insane Clown Posse,8,Beastie Boys,5,0.79851574
+Taylor Swift,9,Sheryl Crow,5,0.797954
+Dr. Dre,7,Flo Rida,6,0.79775023
+George Strait,14,Janet Jackson,7,0.797631
+Whitney Houston,7,Muse,5,0.79753125
+Elvis Presley,19,Pet Shop Boys,8,0.79718316
+R. Kelly,8,Alicia Keys,8,0.7970893
+Diana Ross,7,Usher,7,0.7970354
+George Jones,8,Usher,7,0.79696566
+Flo Rida,6,Beastie Boys,5,0.7968316
+Elvis Presley,19,Vince Gill,5,0.7967289
+Cypress Hill,6,Snoop Dogg,5,0.79631203
+Eminem,37,Linkin Park,5,0.79625165
+50 Cent,6,Beastie Boys,5,0.79623145
+Black Eyed Peas,10,Beastie Boys,5,0.7961249
+George Strait,14,George Jones,8,0.796034
+Eminem,37,Akon,5,0.7959085
+Taylor Swift,9,Johnny Cash,5,0.79585385
+Janet Jackson,7,Muse,5,0.7958505
+Alabama,7,Diana Ross,7,0.7957572
+Sade,7,Sheryl Crow,5,0.79574776
+Whitney Houston,7,Otis Redding,6,0.79544646
+Elvis Presley,19,Patsy Cline,7,0.79530674
+George Strait,14,Aretha Franklin,11,0.7950577
+Diana Ross,7,Otis Redding,6,0.7948403
+Usher,7,50 Cent,6,0.7947954
+Garth Brooks,10,Alan Jackson,6,0.79464
+Taylor Swift,9,R. Kelly,8,0.7945488
+Van Halen,6,Chaka Khan,5,0.7945087
+R. Kelly,8,Prince,5,0.79419047
+Black Eyed Peas,10,Otis Redding,6,0.79362875
+Diana Ross,7,Patsy Cline,7,0.79342437
+Flo Rida,6,Coolio,5,0.7932552
+Stevie Wonder,10,Otis Redding,6,0.79308647
+Shania Twain,9,Sheryl Crow,5,0.79303676
+Insane Clown Posse,8,Cypress Hill,6,0.7927524
+Sade,7,Don Williams,6,0.79234964
+Anne Murray,8,Sade,7,0.79230624
+Alicia Keys,8,Alabama,7,0.7921857
+Elvis Presley,19,R. Kelly,8,0.7921208
+Alan Jackson,6,Don Williams,6,0.79134
+Will Smith,7,Van Halen,6,0.7912361
+R. Kelly,8,Chaka Khan,5,0.7911841
+Van Halen,6,Don Williams,6,0.7911707
+Garth Brooks,10,Don Williams,6,0.7908051
+Will Smith,7,Snoop Dogg,5,0.7907755
+Usher,7,Van Halen,6,0.79051745
+Elvis Presley,19,Black Eyed Peas,10,0.7903819
+George Jones,8,Janet Jackson,7,0.7902965
+Taylor Swift,9,Akon,5,0.7900038
+Aretha Franklin,11,Flo Rida,6,0.78917146
+Limp Bizkit,5,Akon,5,0.7879916
+Sheryl Crow,5,Vince Gill,5,0.786944
+R. Kelly,8,Otis Redding,6,0.78693414
+Alicia Keys,8,Anne Murray,8,0.7866587
+Usher,7,Otis Redding,6,0.78655803
+Garth Brooks,10,Johnny Cash,5,0.7864203
+Cypress Hill,6,Akon,5,0.78616667
+George Strait,14,Alabama,7,0.78599644
+Garth Brooks,10,Shania Twain,9,0.7858768
+Anne Murray,8,Vince Gill,5,0.7848224
+Taylor Swift,9,Van Halen,6,0.7847755
+George Strait,14,Anne Murray,8,0.7846536
+Garth Brooks,10,Vince Gill,5,0.7846345
+Garth Brooks,10,Dream Theater,5,0.7844472
+Anne Murray,8,Don Williams,6,0.784102
+Will Smith,7,Beastie Boys,5,0.78410065
+R. Kelly,8,Beastie Boys,5,0.7840642
+Garth Brooks,10,Janet Jackson,7,0.783497
+Shania Twain,9,Alabama,7,0.78345555
+Aretha Franklin,11,50 Cent,6,0.78271425
+Cypress Hill,6,Linkin Park,5,0.78269184
+Otis Redding,6,Akon,5,0.7826528
+The Notorious B.I.G.,5,Prince,5,0.782589
+Eminem,37,Garth Brooks,10,0.7823518
+Diana Ross,7,Muse,5,0.78215826
+Usher,7,Alan Jackson,6,0.7819351
+Dr. Dre,7,Akon,5,0.78169864
+Black Eyed Peas,10,Chaka Khan,5,0.7815409
+Beastie Boys,5,Coolio,5,0.78146374
+Whitney Houston,7,Patsy Cline,7,0.7811793
+Shania Twain,9,50 Cent,6,0.78100145
+Cypress Hill,6,Beastie Boys,5,0.7804274
+Janet Jackson,7,Van Halen,6,0.7803685
+Insane Clown Posse,8,50 Cent,6,0.78028965
+Twiztid,5,Coolio,5,0.77970123
+George Jones,8,Chaka Khan,5,0.7796459
+Anne Murray,8,Sheryl Crow,5,0.7796445
+Eminem,37,Taylor Swift,9,0.7795817
+Van Halen,6,Otis Redding,6,0.7794714
+Alabama,7,Otis Redding,6,0.77918136
+Diana Ross,7,Willie Nelson,6,0.77898407
+50 Cent,6,Twiztid,5,0.77846444
+50 Cent,6,Otis Redding,6,0.77832186
+Garth Brooks,10,Diana Ross,7,0.77739376
+Alan Jackson,6,Sheryl Crow,5,0.7773518
+Don Williams,6,Sheryl Crow,5,0.7771158
+Usher,7,Flo Rida,6,0.7765137
+George Jones,8,Anne Murray,8,0.7762868
+Van Halen,6,50 Cent,6,0.7755286
+Flo Rida,6,Otis Redding,6,0.7754179
+Taylor Swift,9,50 Cent,6,0.77491623
+Anne Murray,8,Alan Jackson,6,0.77486145
+Willie Nelson,6,Don Williams,6,0.7744973
+George Jones,8,Willie Nelson,6,0.7743646
+Sade,7,Van Halen,6,0.7743331
+Anne Murray,8,Janet Jackson,7,0.77420866
+Will Smith,7,Cypress Hill,6,0.7739541
+Stevie Wonder,10,Muse,5,0.7736193
+Limp Bizkit,5,Prince,5,0.773425
+Pet Shop Boys,8,Sheryl Crow,5,0.7725814
+Aretha Franklin,11,Vince Gill,5,0.7724539
+Chaka Khan,5,Akon,5,0.7721857
+Anne Murray,8,Patsy Cline,7,0.771839
+Flo Rida,6,Prince,5,0.7717637
+Elvis Presley,19,Flo Rida,6,0.7713818
+George Strait,14,Vince Gill,5,0.771288
+Aretha Franklin,11,Garth Brooks,10,0.7712004
+50 Cent,6,Prince,5,0.7711792
+Usher,7,Don Williams,6,0.77108735
+Sade,7,Alabama,7,0.77107495
+Alan Jackson,6,Van Halen,6,0.7707783
+Alicia Keys,8,Pet Shop Boys,8,0.7704426
+Patsy Cline,7,Alan Jackson,6,0.7700244
+Whitney Houston,7,Van Halen,6,0.76992506
+Alabama,7,Whitney Houston,7,0.76973164
+Alan Jackson,6,Otis Redding,6,0.76922005
+George Strait,14,Van Halen,6,0.7690791
+Elvis Presley,19,50 Cent,6,0.76874846
+Garth Brooks,10,Van Halen,6,0.7687195
+Black Eyed Peas,10,Taylor Swift,9,0.76841605
+Patsy Cline,7,Chaka Khan,5,0.7683585
+Alabama,7,Usher,7,0.76821846
+Janet Jackson,7,Otis Redding,6,0.76819927
+Taylor Swift,9,Flo Rida,6,0.7681764
+Stevie Wonder,10,Pet Shop Boys,8,0.76772517
+Aretha Franklin,11,Alabama,7,0.767398
+Alabama,7,Sheryl Crow,5,0.7671608
+Sade,7,Otis Redding,6,0.76706636
+Taylor Swift,9,Alabama,7,0.76705444
+George Strait,14,R. Kelly,8,0.767046
+Insane Clown Posse,8,Coolio,5,0.76681036
+Black Eyed Peas,10,Twiztid,5,0.76678956
+Aretha Franklin,11,Sheryl Crow,5,0.7660764
+Shania Twain,9,Patsy Cline,7,0.7653429
+Usher,7,Cypress Hill,6,0.7650209
+JAY-Z,9,Prince,5,0.764524
+Sheryl Crow,5,Chaka Khan,5,0.76365393
+Garth Brooks,10,George Jones,8,0.76362294
+Taylor Swift,9,Pet Shop Boys,8,0.7634277
+Anne Murray,8,Whitney Houston,7,0.7632161
+Elvis Presley,19,Akon,5,0.7631665
+Sade,7,Willie Nelson,6,0.7630167
+George Strait,14,Pet Shop Boys,8,0.76301575
+Whitney Houston,7,Akon,5,0.76298743
+Stevie Wonder,10,Van Halen,6,0.76248217
+Taylor Swift,9,Anne Murray,8,0.7624776
+Garth Brooks,10,Muse,5,0.7621627
+Aretha Franklin,11,Anne Murray,8,0.76214194
+Don Williams,6,Otis Redding,6,0.7621158
+R. Kelly,8,Whitney Houston,7,0.7618193
+Black Eyed Peas,10,Linkin Park,5,0.7617682
+Aretha Franklin,11,Snoop Dogg,5,0.7615276
+Anne Murray,8,Willie Nelson,6,0.7612064
+Alabama,7,Chaka Khan,5,0.7610325
+Eminem,37,George Strait,14,0.7605187
+R. Kelly,8,Alabama,7,0.76041687
+Van Halen,6,Prince,5,0.7602531
+Stevie Wonder,10,Usher,7,0.76000434
+Aretha Franklin,11,Patsy Cline,7,0.7589303
+Eminem,37,Van Halen,6,0.7587646
+Van Halen,6,Limp Bizkit,5,0.7587375
+Aretha Franklin,11,Will Smith,7,0.758522
+Aretha Franklin,11,Limp Bizkit,5,0.7581733
+Otis Redding,6,Chaka Khan,5,0.75808674
+Insane Clown Posse,8,Snoop Dogg,5,0.7577691
+George Jones,8,Patsy Cline,7,0.75716966
+Sheryl Crow,5,Muse,5,0.7571465
+Shania Twain,9,Pet Shop Boys,8,0.756897
+Diana Ross,7,Van Halen,6,0.7567976
+Will Smith,7,Twiztid,5,0.756697
+Pet Shop Boys,8,Whitney Houston,7,0.75662863
+Janet Jackson,7,Akon,5,0.75659156
+R. Kelly,8,Twiztid,5,0.7565066
+Anne Murray,8,DC Talk,5,0.75636685
+George Jones,8,Otis Redding,6,0.7561206
+Garth Brooks,10,In Flames,5,0.75607765
+Alicia Keys,8,50 Cent,6,0.7556014
+Don Williams,6,Chaka Khan,5,0.75521135
+Aretha Franklin,11,Muse,5,0.75518423
+Usher,7,Snoop Dogg,5,0.7548595
+Shania Twain,9,Will Smith,7,0.7547958
+Taylor Swift,9,Otis Redding,6,0.7546843
+Snoop Dogg,5,Twiztid,5,0.7545575
+Whitney Houston,7,Johnny Cash,5,0.75446224
+Alan Jackson,6,Vince Gill,5,0.7542808
+Shania Twain,9,Vince Gill,5,0.7540421
+Sade,7,Akon,5,0.75379837
+Limp Bizkit,5,Linkin Park,5,0.753778
+Garth Brooks,10,Anne Murray,8,0.75369465
+Alicia Keys,8,DC Talk,5,0.75343126
+Stevie Wonder,10,R. Kelly,8,0.75342834
+Usher,7,Limp Bizkit,5,0.75320864
+Elvis Presley,19,Muse,5,0.7529279
+Sade,7,Johnny Cash,5,0.7528814
+Shania Twain,9,Anne Murray,8,0.7528435
+Van Halen,6,Sheryl Crow,5,0.7527157
+Garth Brooks,10,Pet Shop Boys,8,0.7526731
+Alan Jackson,6,Chaka Khan,5,0.7526261
+Black Eyed Peas,10,Stevie Wonder,10,0.75257844
+Alicia Keys,8,Johnny Cash,5,0.7524871
+Flo Rida,6,Twiztid,5,0.75200576
+George Strait,14,Black Eyed Peas,10,0.7516821
+Eminem,37,Elvis Presley,19,0.7509228
+Taylor Swift,9,Cypress Hill,6,0.7508033
+Stevie Wonder,10,Johnny Cash,5,0.75052583
+R. Kelly,8,Sade,7,0.75043696
+Black Eyed Peas,10,Diana Ross,7,0.7500618
+Black Eyed Peas,10,Whitney Houston,7,0.7500295
+Shania Twain,9,Willie Nelson,6,0.749728
+Patsy Cline,7,Vince Gill,5,0.74965364
+Pet Shop Boys,8,Diana Ross,7,0.74939895
+Shania Twain,9,Muse,5,0.7491996
+George Strait,14,Chaka Khan,5,0.74885434
+George Strait,14,Usher,7,0.74884295
+Eminem,37,Usher,7,0.74879307
+Alan Jackson,6,Johnny Cash,5,0.74862397
+Taylor Swift,9,Willie Nelson,6,0.7486182
+George Jones,8,Vince Gill,5,0.7485655
+Otis Redding,6,Sheryl Crow,5,0.7485475
+Alicia Keys,8,Flo Rida,6,0.74825317
+Muse,5,Chaka Khan,5,0.74813217
+Taylor Swift,9,Patsy Cline,7,0.7477883
+George Strait,14,Dream Theater,5,0.7477554
+Garth Brooks,10,Chaka Khan,5,0.74774194
+Flo Rida,6,Chaka Khan,5,0.74749404
+Elvis Presley,19,DC Talk,5,0.747328
+Garth Brooks,10,Alabama,7,0.7472003
+Garth Brooks,10,R. Kelly,8,0.7469332
+Whitney Houston,7,Willie Nelson,6,0.7465889
+George Strait,14,Coolio,5,0.74642
+George Jones,8,Alabama,7,0.74625903
+R. Kelly,8,George Jones,8,0.7462086
+Shania Twain,9,Prince,5,0.74609405
+Garth Brooks,10,DC Talk,5,0.7458967
+Taylor Swift,9,Muse,5,0.7458953
+Shania Twain,9,Johnny Cash,5,0.74575794
+R. Kelly,8,Janet Jackson,7,0.7457483
+Black Eyed Peas,10,Sade,7,0.7455332
+Don Williams,6,Vince Gill,5,0.7454645
+Insane Clown Posse,8,Prince,5,0.7453305
+George Strait,14,Otis Redding,6,0.74507374
+Willie Nelson,6,Sheryl Crow,5,0.7450242
+R. Kelly,8,Don Williams,6,0.7448212
+George Jones,8,Sheryl Crow,5,0.74463266
+Patsy Cline,7,Willie Nelson,6,0.74426585
+George Jones,8,Van Halen,6,0.7437489
+50 Cent,6,Chaka Khan,5,0.74368215
+Whitney Houston,7,50 Cent,6,0.74363226
+Black Eyed Peas,10,Insane Clown Posse,8,0.74352956
+Usher,7,Sheryl Crow,5,0.74309987
+Alicia Keys,8,Willie Nelson,6,0.74292356
+George Strait,14,Flo Rida,6,0.7424061
+Whitney Houston,7,Flo Rida,6,0.7423618
+Black Eyed Peas,10,Janet Jackson,7,0.7422585
+Garth Brooks,10,Prince,5,0.74201924
+George Strait,14,50 Cent,6,0.74186873
+George Jones,8,Johnny Cash,5,0.7417002
+Black Eyed Peas,10,Alabama,7,0.74165267
+Snoop Dogg,5,Beastie Boys,5,0.74148095
+Garth Brooks,10,Black Eyed Peas,10,0.74120957
+DC Talk,5,Vince Gill,5,0.74047405
+Elvis Presley,19,In Flames,5,0.7401755
+Otis Redding,6,Prince,5,0.7401505
+Sade,7,50 Cent,6,0.73977345
+Cypress Hill,6,Prince,5,0.73969096
+JAY-Z,9,Van Halen,6,0.7394426
+Anne Murray,8,Alabama,7,0.739427
+George Strait,14,In Flames,5,0.7391327
+Black Eyed Peas,10,Sheryl Crow,5,0.73900753
+Alabama,7,Van Halen,6,0.73891866
+Alicia Keys,8,Limp Bizkit,5,0.7386934
+Alan Jackson,6,Willie Nelson,6,0.7386484
+Insane Clown Posse,8,Will Smith,7,0.73856497
+Usher,7,The Notorious B.I.G.,5,0.7382582
+Eminem,37,Alicia Keys,8,0.7377648
+George Jones,8,Flo Rida,6,0.73753774
+Prince,5,Akon,5,0.7374456
+Beastie Boys,5,Twiztid,5,0.73720735
+Taylor Swift,9,Limp Bizkit,5,0.7368998
+R. Kelly,8,Alan Jackson,6,0.73652387
+Van Halen,6,Snoop Dogg,5,0.7359905
+Alicia Keys,8,Cypress Hill,6,0.73597026
+Garth Brooks,10,Cypress Hill,6,0.7358894
+Alan Jackson,6,Muse,5,0.73549616
+Willie Nelson,6,Vince Gill,5,0.7353345
+Alan Jackson,6,50 Cent,6,0.7351066
+Garth Brooks,10,Otis Redding,6,0.73509556
+Patsy Cline,7,Sheryl Crow,5,0.73508626
+Aretha Franklin,11,Prince,5,0.7350744
+R. Kelly,8,Diana Ross,7,0.73484915
+Eminem,37,Pet Shop Boys,8,0.73470944
+Sheryl Crow,5,DC Talk,5,0.7345287
+Garth Brooks,10,Willie Nelson,6,0.7344869
+Shania Twain,9,Snoop Dogg,5,0.7344222
+Alabama,7,Alan Jackson,6,0.7342162
+JAY-Z,9,Usher,7,0.733943
+Garth Brooks,10,Flo Rida,6,0.7337837
+Twiztid,5,Prince,5,0.73303825
+Shania Twain,9,Limp Bizkit,5,0.7329626
+Elvis Presley,19,Dream Theater,5,0.73281014
+Van Halen,6,Coolio,5,0.73269063
+Elvis Presley,19,Prince,5,0.7325192
+George Jones,8,Muse,5,0.7324817
+R. Kelly,8,Sheryl Crow,5,0.73218143
+Coolio,5,Prince,5,0.73190033
+Elvis Presley,19,Limp Bizkit,5,0.7318314
+Van Halen,6,The Notorious B.I.G.,5,0.7317191
+Janet Jackson,7,Willie Nelson,6,0.7314264
+George Jones,8,Akon,5,0.73105574
+Insane Clown Posse,8,Flo Rida,6,0.730949
+Eminem,37,Aretha Franklin,11,0.730433
+Patsy Cline,7,Don Williams,6,0.73035246
+Taylor Swift,9,Prince,5,0.7300833
+Pet Shop Boys,8,Sade,7,0.7299014
+Will Smith,7,Prince,5,0.7293852
+Beastie Boys,5,Prince,5,0.72922426
+Eminem,37,Johnny Cash,5,0.7291536
+Janet Jackson,7,Johnny Cash,5,0.7290686
+Pet Shop Boys,8,Alan Jackson,6,0.7288331
+Garth Brooks,10,Usher,7,0.7283094
+Aretha Franklin,11,Willie Nelson,6,0.72827065
+George Strait,14,Muse,5,0.7277835
+George Jones,8,Pet Shop Boys,8,0.72771335
+Snoop Dogg,5,Chaka Khan,5,0.7276672
+Sade,7,Limp Bizkit,5,0.7275724
+Limp Bizkit,5,Chaka Khan,5,0.7274953
+Whitney Houston,7,Cypress Hill,6,0.72734696
+Whitney Houston,7,DC Talk,5,0.72701937
+George Strait,14,Limp Bizkit,5,0.72689754
+Garth Brooks,10,Coolio,5,0.7267314
+Don Williams,6,Akon,5,0.72631025
+Pet Shop Boys,8,Chaka Khan,5,0.7262695
+Alicia Keys,8,In Flames,5,0.7262677
+Sade,7,Flo Rida,6,0.7259051
+George Strait,14,Patsy Cline,7,0.72577345
+Van Halen,6,Cypress Hill,6,0.72536105
+Diana Ross,7,Johnny Cash,5,0.7249458
+George Strait,14,Cypress Hill,6,0.72489756
+Usher,7,Johnny Cash,5,0.72488195
+Black Eyed Peas,10,Don Williams,6,0.7247603
+Elvis Presley,19,Coolio,5,0.7247342
+Dream Theater,5,Sheryl Crow,5,0.72432965
+Otis Redding,6,Limp Bizkit,5,0.7241164
+Sheryl Crow,5,In Flames,5,0.7236732
+Garth Brooks,10,Limp Bizkit,5,0.72359174
+Elvis Presley,19,Cypress Hill,6,0.7234663
+Elvis Presley,19,Snoop Dogg,5,0.7233204
+Eminem,37,Shania Twain,9,0.723071
+Pet Shop Boys,8,Van Halen,6,0.7229666
+Snoop Dogg,5,Prince,5,0.72245914
+Willie Nelson,6,Chaka Khan,5,0.72186863
+Aretha Franklin,11,The Notorious B.I.G.,5,0.72169495
+Sade,7,Cypress Hill,6,0.7215046
+Dream Theater,5,Vince Gill,5,0.7214398
+Aretha Franklin,11,DC Talk,5,0.72135305
+Chaka Khan,5,Vince Gill,5,0.7212108
+Flo Rida,6,Linkin Park,5,0.72090995
+Taylor Swift,9,Will Smith,7,0.72075856
+Chaka Khan,5,Johnny Cash,5,0.72068477
+Flo Rida,6,Alan Jackson,6,0.7205564
+JAY-Z,9,Taylor Swift,9,0.7204575
+Taylor Swift,9,Snoop Dogg,5,0.72035366
+Dr. Dre,7,Prince,5,0.7203286
+Sheryl Crow,5,Akon,5,0.7202862
+R. Kelly,8,Insane Clown Posse,8,0.72010684
+Eminem,37,Sheryl Crow,5,0.7199619
+Whitney Houston,7,Limp Bizkit,5,0.7197594
+George Strait,14,Will Smith,7,0.71956617
+Stevie Wonder,10,DC Talk,5,0.7195464
+Beastie Boys,5,Akon,5,0.7195419
+Janet Jackson,7,DC Talk,5,0.7190711
+Flo Rida,6,Don Williams,6,0.71900934
+Elvis Presley,19,JAY-Z,9,0.71891755
+Black Eyed Peas,10,George Jones,8,0.7185034
+Alicia Keys,8,Snoop Dogg,5,0.7184446
+Elvis Presley,19,Will Smith,7,0.718243
+Alabama,7,Willie Nelson,6,0.7181904
+Sheryl Crow,5,Johnny Cash,5,0.7169975
+Whitney Houston,7,Dream Theater,5,0.7165341
+Diana Ross,7,Akon,5,0.716424
+Black Eyed Peas,10,Alan Jackson,6,0.7164218
+Elvis Presley,19,The Notorious B.I.G.,5,0.7163414
+JAY-Z,9,Shania Twain,9,0.7162133
+Don Williams,6,Johnny Cash,5,0.7161226
+Anne Murray,8,Johnny Cash,5,0.7160226
+Eminem,37,Whitney Houston,7,0.71599156
+Taylor Swift,9,The Notorious B.I.G.,5,0.7159588
+Stevie Wonder,10,50 Cent,6,0.71549356
+Cypress Hill,6,Chaka Khan,5,0.7154123
+Eminem,37,Chaka Khan,5,0.7152892
+Diana Ross,7,Flo Rida,6,0.71525866
+Stevie Wonder,10,Akon,5,0.7152226
+JAY-Z,9,Otis Redding,6,0.7150622
+Black Eyed Peas,10,Pet Shop Boys,8,0.71494913
+Garth Brooks,10,50 Cent,6,0.71486634
+Twiztid,5,Linkin Park,5,0.7145809
+Whitney Houston,7,In Flames,5,0.7140769
+Dream Theater,5,Muse,5,0.71393883
+Stevie Wonder,10,Flo Rida,6,0.71376246
+George Jones,8,50 Cent,6,0.7137393
+Otis Redding,6,The Notorious B.I.G.,5,0.7135316
+Diana Ross,7,DC Talk,5,0.71337116
+Stevie Wonder,10,Dream Theater,5,0.71301746
+George Strait,14,Akon,5,0.7130007
+Usher,7,Muse,5,0.71286136
+George Strait,14,DC Talk,5,0.7127517
+Shania Twain,9,Cypress Hill,6,0.7125522
+Pet Shop Boys,8,Cypress Hill,6,0.7123791
+Anne Murray,8,Muse,5,0.71214396
+Shania Twain,9,The Notorious B.I.G.,5,0.71036345
+Stevie Wonder,10,In Flames,5,0.71031594
+Eminem,37,Alan Jackson,6,0.7101883
+Van Halen,6,Twiztid,5,0.70990896
+Garth Brooks,10,Linkin Park,5,0.70956767
+Usher,7,Coolio,5,0.70934564
+R. Kelly,8,Pet Shop Boys,8,0.70926124
+Sade,7,Snoop Dogg,5,0.70894206
+Aretha Franklin,11,Johnny Cash,5,0.70865023
+Alan Jackson,6,Akon,5,0.7083477
+DC Talk,5,Muse,5,0.70812887
+Willie Nelson,6,Johnny Cash,5,0.7078731
+Eminem,37,Sade,7,0.7078452
+Alicia Keys,8,Dream Theater,5,0.7078401
+Garth Brooks,10,Akon,5,0.7076693
+Janet Jackson,7,Dream Theater,5,0.7074393
+Beastie Boys,5,Linkin Park,5,0.7073323
+Diana Ross,7,50 Cent,6,0.7072854
+Anne Murray,8,In Flames,5,0.7072294
+Will Smith,7,Usher,7,0.7069057
+R. Kelly,8,Linkin Park,5,0.70600873
+Alicia Keys,8,Prince,5,0.7054709
+Pet Shop Boys,8,Janet Jackson,7,0.7052325
+Don Williams,6,Muse,5,0.7047955
+Garth Brooks,10,Patsy Cline,7,0.704624
+Aretha Franklin,11,JAY-Z,9,0.7043329
+Sheryl Crow,5,Prince,5,0.70428246
+Pet Shop Boys,8,In Flames,5,0.70384616
+Pet Shop Boys,8,Johnny Cash,5,0.70367473
+Diana Ross,7,Limp Bizkit,5,0.70326763
+Usher,7,Prince,5,0.7030713
+Garth Brooks,10,Twiztid,5,0.70284045
+Don Williams,6,50 Cent,6,0.7026961
+Van Halen,6,DC Talk,5,0.70220333
+Anne Murray,8,Pet Shop Boys,8,0.7021654
+Otis Redding,6,Snoop Dogg,5,0.7020911
+Janet Jackson,7,Flo Rida,6,0.70209014
+DC Talk,5,Chaka Khan,5,0.701159
+In Flames,5,Vince Gill,5,0.7011542
+George Strait,14,JAY-Z,9,0.7008836
+Alabama,7,Flo Rida,6,0.7008467
+Whitney Houston,7,Prince,5,0.700397
+George Strait,14,Prince,5,0.7001963
+Dream Theater,5,Twiztid,5,0.69985
+Alabama,7,Akon,5,0.6996168
+Anne Murray,8,Dream Theater,5,0.6993773
+Janet Jackson,7,50 Cent,6,0.69913566
+Alan Jackson,6,Limp Bizkit,5,0.69886816
+Stevie Wonder,10,Limp Bizkit,5,0.6986799
+George Strait,14,The Notorious B.I.G.,5,0.6985798
+Alabama,7,Patsy Cline,7,0.69840807
+Taylor Swift,9,Coolio,5,0.69820464
+Eminem,37,Otis Redding,6,0.6981728
+Aretha Franklin,11,Pet Shop Boys,8,0.69807166
+Otis Redding,6,Vince Gill,5,0.6980228
+Willie Nelson,6,Otis Redding,6,0.69800967
+The Notorious B.I.G.,5,Chaka Khan,5,0.6971457
+Will Smith,7,Otis Redding,6,0.697004
+Aretha Franklin,11,Coolio,5,0.69662505
+Pet Shop Boys,8,Dream Theater,5,0.69599396
+Sade,7,DC Talk,5,0.6955514
+Aretha Franklin,11,Dream Theater,5,0.6952252
+Linkin Park,5,Prince,5,0.6950981
+Twiztid,5,Akon,5,0.69499385
+Limp Bizkit,5,Sheryl Crow,5,0.6947371
+Diana Ross,7,In Flames,5,0.6946553
+Van Halen,6,Muse,5,0.69459814
+Alicia Keys,8,The Notorious B.I.G.,5,0.6939065
+Diana Ross,7,Prince,5,0.69378465
+Sade,7,Prince,5,0.6934346
+Dr. Dre,7,Usher,7,0.69332176
+Will Smith,7,Chaka Khan,5,0.69318557
+Diana Ross,7,Dream Theater,5,0.6929046
+Patsy Cline,7,Otis Redding,6,0.69273674
+Aretha Franklin,11,Cypress Hill,6,0.6927245
+Chaka Khan,5,Prince,5,0.6925201
+Alabama,7,50 Cent,6,0.6924077
+Cypress Hill,6,Sheryl Crow,5,0.6923291
+R. Kelly,8,Muse,5,0.6922798
+Van Halen,6,In Flames,5,0.6920534
+Insane Clown Posse,8,Linkin Park,5,0.6909561
+Eminem,37,Dream Theater,5,0.69068164
+Pet Shop Boys,8,Limp Bizkit,5,0.6904059
+Pet Shop Boys,8,Vince Gill,5,0.6903601
+Taylor Swift,9,DC Talk,5,0.6895804
+Flo Rida,6,Sheryl Crow,5,0.689313
+Pet Shop Boys,8,50 Cent,6,0.6886254
+Janet Jackson,7,Snoop Dogg,5,0.68861
+Usher,7,Vince Gill,5,0.6885546
+Otis Redding,6,Coolio,5,0.68845063
+Otis Redding,6,Muse,5,0.6883906
+Garth Brooks,10,JAY-Z,9,0.6883673
+Anne Murray,8,Van Halen,6,0.6881207
+Patsy Cline,7,Van Halen,6,0.6879959
+Eminem,37,Stevie Wonder,10,0.6876249
+Janet Jackson,7,Cypress Hill,6,0.687354
+Shania Twain,9,Coolio,5,0.6869222
+JAY-Z,9,Alicia Keys,8,0.6866263
+Anne Murray,8,Otis Redding,6,0.6865821
+Stevie Wonder,10,Prince,5,0.68656105
+Pet Shop Boys,8,Otis Redding,6,0.6864737
+JAY-Z,9,Pet Shop Boys,8,0.68620926
+JAY-Z,9,Chaka Khan,5,0.6853539
+Alicia Keys,8,Will Smith,7,0.6846978
+Janet Jackson,7,In Flames,5,0.68447596
+Don Williams,6,Dream Theater,5,0.6843873
+Anne Murray,8,Chaka Khan,5,0.68435085
+George Strait,14,Snoop Dogg,5,0.6842182
+Eminem,37,Diana Ross,7,0.68395704
+Pet Shop Boys,8,Don Williams,6,0.6839033
+Linkin Park,5,Coolio,5,0.6837984
+Alicia Keys,8,Coolio,5,0.6836068
+Johnny Cash,5,Prince,5,0.6834564
+Patsy Cline,7,Muse,5,0.683407
+Pet Shop Boys,8,Prince,5,0.6833383
+Alan Jackson,6,Prince,5,0.6832464
+50 Cent,6,Sheryl Crow,5,0.6832279
+Pet Shop Boys,8,DC Talk,5,0.68301654
+Coolio,5,Chaka Khan,5,0.68299687
+Van Halen,6,Vince Gill,5,0.6829253
+Pet Shop Boys,8,Flo Rida,6,0.682658
+Linkin Park,5,The Notorious B.I.G.,5,0.6824556
+Pet Shop Boys,8,Usher,7,0.6824018
+Janet Jackson,7,Limp Bizkit,5,0.6823959
+JAY-Z,9,Linkin Park,5,0.6822664
+Alabama,7,Vince Gill,5,0.6819074
+Alan Jackson,6,The Notorious B.I.G.,5,0.6819023
+Cypress Hill,6,Dream Theater,5,0.6811107
+Dream Theater,5,Linkin Park,5,0.6810785
+Garth Brooks,10,The Notorious B.I.G.,5,0.68072146
+Pet Shop Boys,8,Linkin Park,5,0.68068224
+Usher,7,Patsy Cline,7,0.68056405
+Muse,5,Akon,5,0.6801025
+Cypress Hill,6,Johnny Cash,5,0.6800806
+Dream Theater,5,Limp Bizkit,5,0.6800746
+DC Talk,5,Johnny Cash,5,0.6798218
+Sade,7,Dream Theater,5,0.6796332
+Diana Ross,7,Snoop Dogg,5,0.6795703
+Will Smith,7,Linkin Park,5,0.67905843
+George Strait,14,Twiztid,5,0.6786822
+Sheryl Crow,5,Coolio,5,0.67867243
+Pet Shop Boys,8,Patsy Cline,7,0.6785368
+Van Halen,6,Linkin Park,5,0.67814034
+Alicia Keys,8,Linkin Park,5,0.6781072
+Pet Shop Boys,8,Muse,5,0.67806226
+George Jones,8,Limp Bizkit,5,0.6778721
+Limp Bizkit,5,Muse,5,0.6775347
+Whitney Houston,7,Snoop Dogg,5,0.6770233
+Garth Brooks,10,Will Smith,7,0.67696244
+Muse,5,In Flames,5,0.6764394
+Pet Shop Boys,8,Willie Nelson,6,0.67623454
+Elvis Presley,19,Twiztid,5,0.6758293
+Shania Twain,9,Dream Theater,5,0.6756529
+Black Eyed Peas,10,Muse,5,0.6753606
+Don Williams,6,Snoop Dogg,5,0.6753098
+Johnny Cash,5,Vince Gill,5,0.67506826
+Don Williams,6,DC Talk,5,0.6749657
+Whitney Houston,7,Linkin Park,5,0.67489314
+Pet Shop Boys,8,Akon,5,0.67471284
+Sade,7,The Notorious B.I.G.,5,0.67419595
+Dream Theater,5,Chaka Khan,5,0.6727585
+Aretha Franklin,11,In Flames,5,0.67260444
+Van Halen,6,Johnny Cash,5,0.6722713
+Taylor Swift,9,Twiztid,5,0.6722172
+Linkin Park,5,In Flames,5,0.67203915
+Chaka Khan,5,In Flames,5,0.6718038
+Eminem,37,Don Williams,6,0.6712527
+Patsy Cline,7,Johnny Cash,5,0.67104554
+JAY-Z,9,Alan Jackson,6,0.6709113
+Willie Nelson,6,Dream Theater,5,0.6708853
+Sade,7,In Flames,5,0.6708322
+Taylor Swift,9,Dream Theater,5,0.6707568
+Insane Clown Posse,8,Akon,5,0.6704332
+50 Cent,6,Linkin Park,5,0.67030823
+Eminem,37,George Jones,8,0.6702563
+Don Williams,6,In Flames,5,0.6701875
+Usher,7,Willie Nelson,6,0.6697581
+Muse,5,Johnny Cash,5,0.6693395
+Shania Twain,9,DC Talk,5,0.6688897
+Van Halen,6,Dream Theater,5,0.6685548
+Whitney Houston,7,Will Smith,7,0.66834575
+Linkin Park,5,Muse,5,0.66813374
+Garth Brooks,10,Snoop Dogg,5,0.6680612
+Cypress Hill,6,Otis Redding,6,0.6679999
+Don Williams,6,Limp Bizkit,5,0.6668966
+George Jones,8,Snoop Dogg,5,0.66609055
+Whitney Houston,7,The Notorious B.I.G.,5,0.66593385
+Alabama,7,Muse,5,0.6653649
+Whitney Houston,7,Coolio,5,0.6646895
+George Jones,8,Cypress Hill,6,0.664444
+R. Kelly,8,Vince Gill,5,0.664272
+50 Cent,6,Johnny Cash,5,0.6642213
+Don Williams,6,Coolio,5,0.66409624
+Cypress Hill,6,Muse,5,0.6639223
+Sade,7,Coolio,5,0.6638571
+Pet Shop Boys,8,The Notorious B.I.G.,5,0.66354287
+Stevie Wonder,10,Cypress Hill,6,0.6635368
+Pet Shop Boys,8,Alabama,7,0.66320837
+Alan Jackson,6,Coolio,5,0.6631192
+Sheryl Crow,5,Linkin Park,5,0.6630668
+Dr. Dre,7,Van Halen,6,0.6628348
+Alan Jackson,6,Snoop Dogg,5,0.66268325
+Van Halen,6,Beastie Boys,5,0.6625655
+Dr. Dre,7,Linkin Park,5,0.6623723
+Alabama,7,Limp Bizkit,5,0.66204005
+Stevie Wonder,10,Will Smith,7,0.6612058
+JAY-Z,9,Sade,7,0.66095364
+JAY-Z,9,Whitney Houston,7,0.6609469
+Alan Jackson,6,Cypress Hill,6,0.6607587
+Will Smith,7,Don Williams,6,0.6598492
+JAY-Z,9,Sheryl Crow,5,0.65982795
+Van Halen,6,Willie Nelson,6,0.6595828
+Stevie Wonder,10,Snoop Dogg,5,0.6593703
+Flo Rida,6,Muse,5,0.6592614
+Willie Nelson,6,In Flames,5,0.6592423
+Janet Jackson,7,Prince,5,0.6586977
+Eminem,37,Janet Jackson,7,0.6586062
+Sade,7,Will Smith,7,0.65858036
+Taylor Swift,9,In Flames,5,0.658548
+Johnny Cash,5,In Flames,5,0.6576101
+R. Kelly,8,Willie Nelson,6,0.6574852
+Will Smith,7,Alan Jackson,6,0.6574824
+Stevie Wonder,10,Coolio,5,0.6574485
+Don Williams,6,Cypress Hill,6,0.6572218
+Black Eyed Peas,10,Vince Gill,5,0.65646595
+Alabama,7,Will Smith,7,0.6563376
+Eminem,37,In Flames,5,0.65618896
+JAY-Z,9,George Jones,8,0.65611786
+Garth Brooks,10,Beastie Boys,5,0.65580076
+George Strait,14,Linkin Park,5,0.6554928
+Pet Shop Boys,8,Coolio,5,0.6554101
+Diana Ross,7,Cypress Hill,6,0.65442187
+Eminem,37,Muse,5,0.65418726
+Otis Redding,6,Johnny Cash,5,0.653737
+Linkin Park,5,Chaka Khan,5,0.65365726
+Shania Twain,9,In Flames,5,0.65360224
+Snoop Dogg,5,Linkin Park,5,0.653585
+Willie Nelson,6,Muse,5,0.65349823
+George Jones,8,DC Talk,5,0.6529774
+Muse,5,Prince,5,0.6528133
+George Jones,8,The Notorious B.I.G.,5,0.65137434
+Stevie Wonder,10,JAY-Z,9,0.6513289
+Dream Theater,5,Johnny Cash,5,0.65102905
+Linkin Park,5,Akon,5,0.65067214
+Twiztid,5,DC Talk,5,0.65038395
+Black Eyed Peas,10,Dream Theater,5,0.650226
+Aretha Franklin,11,Twiztid,5,0.6494622
+The Notorious B.I.G.,5,Johnny Cash,5,0.6487266
+Snoop Dogg,5,Johnny Cash,5,0.6483728
+Will Smith,7,Sheryl Crow,5,0.648095
+Taylor Swift,9,Dr. Dre,7,0.6474685
+Anne Murray,8,Usher,7,0.64729893
+Limp Bizkit,5,Johnny Cash,5,0.64728445
+Johnny Cash,5,Akon,5,0.6468871
+Elvis Presley,19,Beastie Boys,5,0.6465474
+Dr. Dre,7,Otis Redding,6,0.6464813
+George Strait,14,Dr. Dre,7,0.6462396
+Aretha Franklin,11,Dr. Dre,7,0.6456743
+Taylor Swift,9,Linkin Park,5,0.64504737
+Alabama,7,Coolio,5,0.64486146
+JAY-Z,9,Don Williams,6,0.6442054
+Elvis Presley,19,Dr. Dre,7,0.644119
+Pet Shop Boys,8,Will Smith,7,0.64399475
+Linkin Park,5,DC Talk,5,0.6439246
+R. Kelly,8,Patsy Cline,7,0.6433812
+Patsy Cline,7,Akon,5,0.6432774
+Flo Rida,6,Vince Gill,5,0.6432225
+Flo Rida,6,Johnny Cash,5,0.6431323
+Usher,7,Beastie Boys,5,0.6429006
+R. Kelly,8,Johnny Cash,5,0.6428552
+Diana Ross,7,The Notorious B.I.G.,5,0.64265054
+Taylor Swift,9,Beastie Boys,5,0.64231527
+Shania Twain,9,Beastie Boys,5,0.6420002
+Insane Clown Posse,8,Van Halen,6,0.6419226
+Stevie Wonder,10,The Notorious B.I.G.,5,0.6418676
+George Strait,14,Beastie Boys,5,0.6410653
+George Jones,8,Dream Theater,5,0.6402539
+Black Eyed Peas,10,Patsy Cline,7,0.64002615
+Snoop Dogg,5,Sheryl Crow,5,0.6397414
+Don Williams,6,Twiztid,5,0.6394016
+Will Smith,7,Diana Ross,7,0.6393766
+Garth Brooks,10,Insane Clown Posse,8,0.63910997
+Vince Gill,5,Akon,5,0.63891107
+Black Eyed Peas,10,Johnny Cash,5,0.6388347
+Flo Rida,6,Willie Nelson,6,0.6383725
+Alabama,7,Snoop Dogg,5,0.6382849
+Will Smith,7,Janet Jackson,7,0.6379962
+Sheryl Crow,5,Twiztid,5,0.63753486
+Elvis Presley,19,Linkin Park,5,0.6374985
+Janet Jackson,7,The Notorious B.I.G.,5,0.6371447
+Shania Twain,9,Twiztid,5,0.6369162
+Alan Jackson,6,Dream Theater,5,0.6369139
+Aretha Franklin,11,Linkin Park,5,0.63686866
+Coolio,5,Johnny Cash,5,0.6368314
+Willie Nelson,6,DC Talk,5,0.63653207
+Black Eyed Peas,10,Willie Nelson,6,0.63643277
+George Jones,8,Will Smith,7,0.6359116
+George Jones,8,Prince,5,0.6356653
+Limp Bizkit,5,Vince Gill,5,0.63551867
+Patsy Cline,7,DC Talk,5,0.63523483
+R. Kelly,8,Dream Theater,5,0.63510984
+Eminem,37,DC Talk,5,0.63507783
+Don Williams,6,The Notorious B.I.G.,5,0.6347849
+Patsy Cline,7,In Flames,5,0.6341645
+Usher,7,Linkin Park,5,0.63359576
+Alabama,7,Dream Theater,5,0.63357824
+Alicia Keys,8,Twiztid,5,0.6330056
+Garth Brooks,10,Dr. Dre,7,0.6323162
+Twiztid,5,In Flames,5,0.63201964
+Pet Shop Boys,8,Beastie Boys,5,0.6317526
+Janet Jackson,7,Coolio,5,0.6313802
+Alan Jackson,6,In Flames,5,0.63090837
+JAY-Z,9,Johnny Cash,5,0.63089854
+Black Eyed Peas,10,DC Talk,5,0.63074285
+Sheryl Crow,5,The Notorious B.I.G.,5,0.63061213
+Shania Twain,9,Linkin Park,5,0.6305593
+Otis Redding,6,Beastie Boys,5,0.6303825
+Prince,5,Vince Gill,5,0.62978333
+Willie Nelson,6,Akon,5,0.6282959
+Don Williams,6,Prince,5,0.6282011
+Cypress Hill,6,Vince Gill,5,0.6280959
+Eminem,37,Vince Gill,5,0.6277485
+Twiztid,5,Johnny Cash,5,0.62760186
+JAY-Z,9,Diana Ross,7,0.6274619
+Willie Nelson,6,50 Cent,6,0.6274461
+Aretha Franklin,11,Beastie Boys,5,0.62721926
+Eminem,37,Alabama,7,0.6264259
+Alicia Keys,8,Dr. Dre,7,0.62610435
+Black Eyed Peas,10,In Flames,5,0.6260112
+George Jones,8,Coolio,5,0.62574255
+Limp Bizkit,5,In Flames,5,0.62545556
+Pet Shop Boys,8,Twiztid,5,0.6252244
+Dr. Dre,7,Chaka Khan,5,0.6248015
+JAY-Z,9,Alabama,7,0.6246636
+Cypress Hill,6,In Flames,5,0.6246299
+Sade,7,Linkin Park,5,0.6245341
+Alabama,7,In Flames,5,0.6229019
+Anne Murray,8,Prince,5,0.62262636
+Linkin Park,5,Vince Gill,5,0.6225872
+Dream Theater,5,Prince,5,0.62239945
+Usher,7,Twiztid,5,0.6222574
+Shania Twain,9,Dr. Dre,7,0.62129766
+JAY-Z,9,Janet Jackson,7,0.62080616
+Alabama,7,DC Talk,5,0.62060285
+George Strait,14,Insane Clown Posse,8,0.6205537
+Alan Jackson,6,DC Talk,5,0.62039375
+Stevie Wonder,10,Linkin Park,5,0.61888045
+Alabama,7,Prince,5,0.6184059
+Whitney Houston,7,Twiztid,5,0.61767715
+Alabama,7,Johnny Cash,5,0.61759233
+Alabama,7,Cypress Hill,6,0.6174982
+Diana Ross,7,Coolio,5,0.61737204
+R. Kelly,8,Anne Murray,8,0.6172317
+Patsy Cline,7,Dream Theater,5,0.6171301
+Black Eyed Peas,10,Anne Murray,8,0.6160502
+Otis Redding,6,Linkin Park,5,0.61564213
+Diana Ross,7,Twiztid,5,0.6154735
+Flo Rida,6,Dream Theater,5,0.61537546
+Dream Theater,5,Coolio,5,0.6140049
+Willie Nelson,6,Limp Bizkit,5,0.6137402
+Alabama,7,The Notorious B.I.G.,5,0.61334145
+Willie Nelson,6,Cypress Hill,6,0.6129576
+Twiztid,5,Chaka Khan,5,0.6128988
+Otis Redding,6,In Flames,5,0.61252975
+George Jones,8,In Flames,5,0.61239916
+Diana Ross,7,Linkin Park,5,0.6122711
+Janet Jackson,7,Linkin Park,5,0.61226493
+Elvis Presley,19,Insane Clown Posse,8,0.61225915
+Stevie Wonder,10,Twiztid,5,0.6116712
+50 Cent,6,Muse,5,0.61166704
+Taylor Swift,9,Insane Clown Posse,8,0.6114702
+Eminem,37,Willie Nelson,6,0.6093147
+Prince,5,In Flames,5,0.60830367
+Dr. Dre,7,Alan Jackson,6,0.6073644
+Sade,7,Twiztid,5,0.6073383
+Anne Murray,8,Akon,5,0.6069254
+Patsy Cline,7,50 Cent,6,0.6058017
+R. Kelly,8,In Flames,5,0.60570604
+Insane Clown Posse,8,Johnny Cash,5,0.60456806
+Snoop Dogg,5,Muse,5,0.6043618
+DC Talk,5,Prince,5,0.60342693
+Cypress Hill,6,DC Talk,5,0.6030093
+Alan Jackson,6,Twiztid,5,0.60270923
+Sade,7,Dr. Dre,7,0.6021916
+Will Smith,7,Willie Nelson,6,0.6015878
+Usher,7,DC Talk,5,0.60084176
+50 Cent,6,Vince Gill,5,0.60016435
+Otis Redding,6,DC Talk,5,0.59996194
+Pet Shop Boys,8,Snoop Dogg,5,0.59949374
+R. Kelly,8,DC Talk,5,0.5992618
+Limp Bizkit,5,DC Talk,5,0.5976183
+Otis Redding,6,Dream Theater,5,0.5968379
+George Jones,8,Beastie Boys,5,0.5966918
+Pet Shop Boys,8,Dr. Dre,7,0.5961566
+Beastie Boys,5,Chaka Khan,5,0.5958659
+Insane Clown Posse,8,Dream Theater,5,0.5943544
+Willie Nelson,6,Snoop Dogg,5,0.5936445
+Dream Theater,5,Akon,5,0.59356564
+Patsy Cline,7,Flo Rida,6,0.5935299
+Patsy Cline,7,Limp Bizkit,5,0.5935104
+Beastie Boys,5,Johnny Cash,5,0.5926633
+Usher,7,In Flames,5,0.5915076
+50 Cent,6,Dream Theater,5,0.59124434
+Alan Jackson,6,Beastie Boys,5,0.5899072
+Alicia Keys,8,Beastie Boys,5,0.58980507
+DC Talk,5,Akon,5,0.58892965
+Willie Nelson,6,Coolio,5,0.58839166
+Beastie Boys,5,Sheryl Crow,5,0.5882168
+Twiztid,5,Muse,5,0.5880744
+The Notorious B.I.G.,5,Muse,5,0.5876154
+Linkin Park,5,Johnny Cash,5,0.5874866
+Coolio,5,Muse,5,0.5872796
+Dr. Dre,7,Sheryl Crow,5,0.58698195
+Aretha Franklin,11,Insane Clown Posse,8,0.58629227
+Otis Redding,6,Twiztid,5,0.58570164
+Whitney Houston,7,Dr. Dre,7,0.5851264
+George Jones,8,Linkin Park,5,0.58420354
+Insane Clown Posse,8,Pet Shop Boys,8,0.5831066
+Will Smith,7,Dream Theater,5,0.5825441
+Whitney Houston,7,Beastie Boys,5,0.58182764
+Janet Jackson,7,Twiztid,5,0.58128434
+Coolio,5,Vince Gill,5,0.5805827
+Patsy Cline,7,Snoop Dogg,5,0.5798893
+Eminem,37,Patsy Cline,7,0.57982594
+George Jones,8,Dr. Dre,7,0.57937884
+Dr. Dre,7,Johnny Cash,5,0.5791449
+Insane Clown Posse,8,Usher,7,0.5756574
+Anne Murray,8,Flo Rida,6,0.5755089
+Twiztid,5,Vince Gill,5,0.5751568
+Snoop Dogg,5,Vince Gill,5,0.57504535
+Shania Twain,9,Insane Clown Posse,8,0.57489055
+Dr. Dre,7,Don Williams,6,0.57482904
+George Jones,8,Twiztid,5,0.5746262
+Alabama,7,Dr. Dre,7,0.5746197
+Will Smith,7,Johnny Cash,5,0.5744804
+Stevie Wonder,10,Dr. Dre,7,0.57420325
+Will Smith,7,Patsy Cline,7,0.5740829
+Sade,7,Beastie Boys,5,0.57376575
+Flo Rida,6,In Flames,5,0.5736698
+Stevie Wonder,10,Beastie Boys,5,0.5730822
+Anne Murray,8,50 Cent,6,0.5728831
+JAY-Z,9,Muse,5,0.57268053
+Eminem,37,Anne Murray,8,0.5710011
+Will Smith,7,Vince Gill,5,0.57083297
+JAY-Z,9,Willie Nelson,6,0.570327
+50 Cent,6,DC Talk,5,0.5696792
+Usher,7,Dream Theater,5,0.56957054
+Insane Clown Posse,8,Sheryl Crow,5,0.5689027
+Willie Nelson,6,Prince,5,0.5685351
+Don Williams,6,Linkin Park,5,0.5679496
+50 Cent,6,In Flames,5,0.5672328
+Snoop Dogg,5,DC Talk,5,0.5671029
+Anne Murray,8,Limp Bizkit,5,0.56567186
+Willie Nelson,6,The Notorious B.I.G.,5,0.56555766
+JAY-Z,9,Dream Theater,5,0.5653295
+Dr. Dre,7,Diana Ross,7,0.56486833
+In Flames,5,Akon,5,0.56479025
+Patsy Cline,7,Prince,5,0.5640437
+Coolio,5,In Flames,5,0.56296337
+Will Smith,7,Muse,5,0.5628235
+Insane Clown Posse,8,Otis Redding,6,0.5604857
+DC Talk,5,Coolio,5,0.5597015
+Dr. Dre,7,Janet Jackson,7,0.55968624
+Dream Theater,5,The Notorious B.I.G.,5,0.5587154
+Insane Clown Posse,8,Alicia Keys,8,0.5569805
+Alabama,7,Twiztid,5,0.55682355
+Willie Nelson,6,Linkin Park,5,0.5560274
+Snoop Dogg,5,Dream Theater,5,0.5551643
+Alan Jackson,6,Linkin Park,5,0.5548916
+Will Smith,7,In Flames,5,0.5545526
+Willie Nelson,6,Twiztid,5,0.5540135
+Don Williams,6,Beastie Boys,5,0.5526241
+Anne Murray,8,Twiztid,5,0.55114114
+Flo Rida,6,DC Talk,5,0.5496855
+Insane Clown Posse,8,Whitney Houston,7,0.5479109
+Diana Ross,7,Beastie Boys,5,0.5467536
+Insane Clown Posse,8,DC Talk,5,0.5462465
+Anne Murray,8,Will Smith,7,0.54550034
+Insane Clown Posse,8,Chaka Khan,5,0.54445153
+Insane Clown Posse,8,In Flames,5,0.5438757
+JAY-Z,9,Patsy Cline,7,0.5415089
+JAY-Z,9,Vince Gill,5,0.541254
+Anne Murray,8,Snoop Dogg,5,0.53952724
+Insane Clown Posse,8,Alan Jackson,6,0.5391011
+The Notorious B.I.G.,5,Vince Gill,5,0.53733385
+Patsy Cline,7,Cypress Hill,6,0.5369627
+The Notorious B.I.G.,5,In Flames,5,0.53128713
+Dream Theater,5,Beastie Boys,5,0.5310711
+Anne Murray,8,Coolio,5,0.5304449
+Insane Clown Posse,8,Don Williams,6,0.52893937
+Insane Clown Posse,8,Diana Ross,7,0.5286714
+Anne Murray,8,Cypress Hill,6,0.5283097
+Alabama,7,Linkin Park,5,0.52717716
+Insane Clown Posse,8,George Jones,8,0.5267608
+Will Smith,7,DC Talk,5,0.52605116
+Patsy Cline,7,The Notorious B.I.G.,5,0.52584565
+Dr. Dre,7,Dream Theater,5,0.5217877
+Beastie Boys,5,In Flames,5,0.5208602
+Snoop Dogg,5,In Flames,5,0.5202675
+Alabama,7,Beastie Boys,5,0.5200458
+JAY-Z,9,In Flames,5,0.5195689
+Patsy Cline,7,Coolio,5,0.51818436
+Insane Clown Posse,8,Sade,7,0.5172828
+JAY-Z,9,DC Talk,5,0.51700467
+Stevie Wonder,10,Insane Clown Posse,8,0.515347
+Beastie Boys,5,Muse,5,0.51462084
+Dr. Dre,7,Muse,5,0.5107463
+Dr. Dre,7,Willie Nelson,6,0.50995207
+DC Talk,5,The Notorious B.I.G.,5,0.5098801
+JAY-Z,9,Anne Murray,8,0.5092713
+Willie Nelson,6,Beastie Boys,5,0.50798637
+Anne Murray,8,The Notorious B.I.G.,5,0.5075254
+Janet Jackson,7,Beastie Boys,5,0.50185704
+Patsy Cline,7,Linkin Park,5,0.49973688
+Beastie Boys,5,Vince Gill,5,0.49503416
+Patsy Cline,7,Twiztid,5,0.49243757
+Beastie Boys,5,DC Talk,5,0.4897509
+Insane Clown Posse,8,Muse,5,0.48726407
+Anne Murray,8,Linkin Park,5,0.48547822
+Insane Clown Posse,8,Vince Gill,5,0.4793548
+Dr. Dre,7,Vince Gill,5,0.4787024
+Insane Clown Posse,8,Willie Nelson,6,0.47583258
+Dr. Dre,7,In Flames,5,0.47561347
+Dr. Dre,7,DC Talk,5,0.46481138
+Insane Clown Posse,8,Alabama,7,0.46372843
+Insane Clown Posse,8,Janet Jackson,7,0.46366763
+Dr. Dre,7,Patsy Cline,7,0.46020812
+Patsy Cline,7,Beastie Boys,5,0.4587124
+Anne Murray,8,Beastie Boys,5,0.43951502
+Insane Clown Posse,8,Anne Murray,8,0.43875176
+Insane Clown Posse,8,Patsy Cline,7,0.43854693
+Anne Murray,8,Dr. Dre,7,0.42628244
