@@ -1,0 +1,46 @@
+song_id_a,title_a,song_id_b,title_b,cosine_similarity
+song_4aa3384f201c62f0f18acf90,Big Pimpin,song_c10b4a69704f9a8cb039f1e5,Big Poppa,0.81018335
+song_4aa3384f201c62f0f18acf90,Big Pimpin,song_5ae213ba5ee7cc9a64dbc308,Mo Money Mo Problems,0.7736798
+song_2f2ff8529a05b2373578b730,Can I Get A…,song_5ae213ba5ee7cc9a64dbc308,Mo Money Mo Problems,0.7721049
+song_4aa3384f201c62f0f18acf90,Big Pimpin,song_7fb84ac771747e25e2b921de,One More Chance,0.76777315
+song_58f5e47b0c268dd97515d7d3,Change Clothes,song_c10b4a69704f9a8cb039f1e5,Big Poppa,0.7643028
+song_2f2ff8529a05b2373578b730,Can I Get A…,song_c10b4a69704f9a8cb039f1e5,Big Poppa,0.76201874
+song_2f2ff8529a05b2373578b730,Can I Get A…,song_7fb84ac771747e25e2b921de,One More Chance,0.75247407
+song_55e87f4cf70a1f73ba83452d,Excuse Me Miss,song_7fb84ac771747e25e2b921de,One More Chance,0.7511564
+song_e94387f0dd1695b43aac7b9f,Feelin It,song_c10b4a69704f9a8cb039f1e5,Big Poppa,0.7504538
+song_fd0bcccd98b724a18ce4e102,Dirt Off Your Shoulder,song_5ae213ba5ee7cc9a64dbc308,Mo Money Mo Problems,0.74734783
+song_e94387f0dd1695b43aac7b9f,Feelin It,song_7fb84ac771747e25e2b921de,One More Chance,0.74712723
+song_e94387f0dd1695b43aac7b9f,Feelin It,song_5ae213ba5ee7cc9a64dbc308,Mo Money Mo Problems,0.74615216
+song_8d8f0cdf8c1c77d69e41b19a,99 Problems,song_5ae213ba5ee7cc9a64dbc308,Mo Money Mo Problems,0.7438693
+song_2f2ff8529a05b2373578b730,Can I Get A…,song_78d04c88281ff1dbeea3315f,Miss U,0.74347436
+song_f6b046cea4e4718fd99895d6,Public Service Announcement,song_5ae213ba5ee7cc9a64dbc308,Mo Money Mo Problems,0.74025226
+song_55e87f4cf70a1f73ba83452d,Excuse Me Miss,song_c10b4a69704f9a8cb039f1e5,Big Poppa,0.73956424
+song_4aa3384f201c62f0f18acf90,Big Pimpin,song_78d04c88281ff1dbeea3315f,Miss U,0.733532
+song_58f5e47b0c268dd97515d7d3,Change Clothes,song_7fb84ac771747e25e2b921de,One More Chance,0.7299214
+song_8d8f0cdf8c1c77d69e41b19a,99 Problems,song_7fb84ac771747e25e2b921de,One More Chance,0.7270823
+song_fd0bcccd98b724a18ce4e102,Dirt Off Your Shoulder,song_c10b4a69704f9a8cb039f1e5,Big Poppa,0.72603565
+song_fd0bcccd98b724a18ce4e102,Dirt Off Your Shoulder,song_7fb84ac771747e25e2b921de,One More Chance,0.7235489
+song_4aa3384f201c62f0f18acf90,Big Pimpin,song_9bc6f91e1fc3542342fc31bd,Ready to Die,0.72254455
+song_f6b046cea4e4718fd99895d6,Public Service Announcement,song_c10b4a69704f9a8cb039f1e5,Big Poppa,0.7206332
+song_fd0bcccd98b724a18ce4e102,Dirt Off Your Shoulder,song_78d04c88281ff1dbeea3315f,Miss U,0.71713334
+song_f6b046cea4e4718fd99895d6,Public Service Announcement,song_78d04c88281ff1dbeea3315f,Miss U,0.70985454
+song_111e55dbd6b5452d32a1821a,Empire State of Mind,song_c10b4a69704f9a8cb039f1e5,Big Poppa,0.70919883
+song_e94387f0dd1695b43aac7b9f,Feelin It,song_78d04c88281ff1dbeea3315f,Miss U,0.70872706
+song_8d8f0cdf8c1c77d69e41b19a,99 Problems,song_c10b4a69704f9a8cb039f1e5,Big Poppa,0.70618415
+song_e94387f0dd1695b43aac7b9f,Feelin It,song_9bc6f91e1fc3542342fc31bd,Ready to Die,0.70161134
+song_8d8f0cdf8c1c77d69e41b19a,99 Problems,song_78d04c88281ff1dbeea3315f,Miss U,0.70157987
+song_8d8f0cdf8c1c77d69e41b19a,99 Problems,song_9bc6f91e1fc3542342fc31bd,Ready to Die,0.70115095
+song_58f5e47b0c268dd97515d7d3,Change Clothes,song_5ae213ba5ee7cc9a64dbc308,Mo Money Mo Problems,0.69562274
+song_55e87f4cf70a1f73ba83452d,Excuse Me Miss,song_78d04c88281ff1dbeea3315f,Miss U,0.6908164
+song_58f5e47b0c268dd97515d7d3,Change Clothes,song_78d04c88281ff1dbeea3315f,Miss U,0.6730056
+song_111e55dbd6b5452d32a1821a,Empire State of Mind,song_5ae213ba5ee7cc9a64dbc308,Mo Money Mo Problems,0.67013764
+song_f6b046cea4e4718fd99895d6,Public Service Announcement,song_7fb84ac771747e25e2b921de,One More Chance,0.6649208
+song_111e55dbd6b5452d32a1821a,Empire State of Mind,song_7fb84ac771747e25e2b921de,One More Chance,0.6607744
+song_2f2ff8529a05b2373578b730,Can I Get A…,song_9bc6f91e1fc3542342fc31bd,Ready to Die,0.65580565
+song_fd0bcccd98b724a18ce4e102,Dirt Off Your Shoulder,song_9bc6f91e1fc3542342fc31bd,Ready to Die,0.6534498
+song_55e87f4cf70a1f73ba83452d,Excuse Me Miss,song_9bc6f91e1fc3542342fc31bd,Ready to Die,0.64992917
+song_55e87f4cf70a1f73ba83452d,Excuse Me Miss,song_5ae213ba5ee7cc9a64dbc308,Mo Money Mo Problems,0.64668536
+song_111e55dbd6b5452d32a1821a,Empire State of Mind,song_78d04c88281ff1dbeea3315f,Miss U,0.6390603
+song_58f5e47b0c268dd97515d7d3,Change Clothes,song_9bc6f91e1fc3542342fc31bd,Ready to Die,0.62068
+song_f6b046cea4e4718fd99895d6,Public Service Announcement,song_9bc6f91e1fc3542342fc31bd,Ready to Die,0.61640596
+song_111e55dbd6b5452d32a1821a,Empire State of Mind,song_9bc6f91e1fc3542342fc31bd,Ready to Die,0.5886664

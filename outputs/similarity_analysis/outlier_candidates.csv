@@ -1,0 +1,1596 @@
+embedding_index,song_id,title,artist,genre,bertopic_label,mean_neighbor_similarity
+425,song_48432040bc8a7234564b784e,Up and Down,Vengaboys,pop,Unassigned,0.29635188
+1592,song_ff495b42b03de4e2ba75c5f5,Electricity,NOFX,rock,Unassigned,0.304107
+26,song_04ca11db29d88c52e27d22a4,Kaw-Liga,Hank Williams,country,Unassigned,0.30813357
+880,song_8bb86ed31c413cdb6d88ca65,Teachers Pet,Extreme,pop,Rap Culture & Expression,0.33142382
+334,song_389c51af1179a8454b44b3f1,Electric Delight,Rockets,pop,Rap Culture & Expression,0.33677566
+963,song_9afc4590eec6812db88c13be,Mongoloid live,Devo,pop,Family & Generations,0.33845168
+514,song_54e3b95ee22fafad475c2a87,Where Or When,George Michael,pop,Unassigned,0.3474509
+1287,song_cd862d802b352cdbfbcaa3f0,The Famous Polka,They Might Be Giants,pop,Unassigned,0.34771925
+814,song_81d34c47a27089dd56d82143,Catch A Falling Star,Perry Como,hip-hop,Unassigned,0.3702066
+522,song_558c83c6a8244bc0ebb1ce1b,Politics Religion and Her,Sammy Kershaw,pop,Rap Culture & Expression,0.37864834
+578,song_5d2ab3d9fa32201f066591e5,Burn the Lies,Hatebreed,rock,Rap Culture & Expression,0.38030505
+1257,song_c7c712222be161e7dbc23e9e,Does Fort Worth Ever Cross Your Mind,George Strait,country,Unassigned,0.38212717
+1359,song_d9d2dd0cff7e410a5c714f9f,More Than a Party,Depeche Mode,pop,Unassigned,0.38280618
+363,song_3f664f8748963b23d484543b,Little Man,Gluecifer,pop,Nightlife & Social Energy,0.38527864
+1158,song_b87daf1d854b0cbfde38fb8f,Blowin in the Wind,The Hollies,pop,Unassigned,0.38695556
+783,song_7e78bdb9c05d7c4a5c473aef,In the Flesh?,Pink Floyd,rock,Unassigned,0.38718146
+1236,song_c4d3cce85428f28339288b16,Mercy Mercy Me The Ecology,Marvin Gaye,r&b,Darkness & Spirituality,0.3931276
+563,song_5a0c4b317ea81e6065d549a7,When I See An Elephant Fly,Josh Gracin,country,Unassigned,0.39394075
+1293,song_ce33448833d78e9bbdd0c887,Tusk Mono,Fleetwood Mac,pop,Unassigned,0.39701185
+512,song_54c5df53368ea1b831eaa8b1,Abilene,George Hamilton IV,country,Unassigned,0.3981518
+492,song_50c85de2603435f22ae92a95,How Do You?,Radiohead,rock,Unassigned,0.40042415
+1327,song_d4f8c57cb1ee5416c9e70701,Point of View,Fates Warning,rock,Life & Freedom,0.40123564
+955,song_9985b624185d2a7bb2875974,Theme from Shaft,Isaac Hayes,r&b,Rap Culture & Expression,0.40326452
+526,song_55f6d26ccf3f812ab5fed9c1,Kenji,Fort Minor,hip-hop,Rap Culture & Expression,0.40849367
+644,song_69278f31d6386a1c7b2b9921,Mum Changed The Locks,Frenzal Rhomb,rock,Unassigned,0.4130816
+785,song_7e82a0e416372e2693289c2c,Ernold Same,Blur,rock,Unassigned,0.4152461
+54,song_096e3de93de9f2a7287dec6c,Silver Bells,Elvis Presley,country,Unassigned,0.41698235
+1171,song_ba033a6445d0918b761eb081,Over,Portishead,rock,Life & Freedom,0.41813827
+1334,song_d60d61a20f1709bc899d3050,Old Cape Cod,Anne Murray,country,Unassigned,0.42001706
+1079,song_ace6416e9129b1cb3d152094,My Old Piano,Diana Ross,r&b,Romantic Attraction,0.4200484
+507,song_53f73953c0f57a31aec6fc98,All American Girls,Sister Sledge,r&b,Rap Culture & Expression,0.42014307
+1339,song_d6d0ab8fd9fb448e232ef155,Food On The Table,Alabama,country,Family & Generations,0.42047128
+672,song_6d0c9783bbca5ebaf9890928,Polyethylene Parts 1  2,Radiohead,rock,Struggle & Ambition,0.42229953
+541,song_57c813e749ec600d108d69c7,Shopping,Pet Shop Boys,pop,Rap Culture & Expression,0.42583036
+48,song_085128e547a4545ad49b3a46,Take Good Care of Her,Adam Wade,pop,Unassigned,0.4290494
+1005,song_a09f5465fd7cbdaa4b03b387,Come as You Are MTV Unplugged,Nirvana,rock,Rap Culture & Expression,0.42959252
+1447,song_e89ca4f5423086454f451560,Doolin-Dalton,Eagles,country,Rap Culture & Expression,0.4307262
+450,song_4b6ce0d90ca63393606da4d5,Uninvited,Alanis Morissette,rock,Turbulent Relationships,0.43123037
+234,song_2a4e0577c1fc938b4cb3fbd8,If That Isnt Love,Elvis Presley,country,Life & Freedom,0.43137473
+396,song_43a80804c16ac38c50a5730b,Wynonas Big Brown Beaver,Primus,rock,Unassigned,0.43305796
+515,song_54ffbbab09a5633dc5c587cb,Another Innocent Girl,Alkaline Trio,rock,Struggle & Ambition,0.43491426
+1019,song_a2e6763852f882b116de3798,Proudest Monkey,Dave Matthews Band,rock,Unassigned,0.435808
+1101,song_af789af48170a483c5eb9463,Broken Halos,Chris Stapleton,country,Darkness & Spirituality,0.43655825
+1490,song_ef0b9cf66fa9481d02fb0436,Virus,Slut,pop,Life & Freedom,0.4366904
+873,song_8b33bf185aa4ee3cb5339a06,Almighty God the Fountain of All Wisdom,Thomas Tomkins,pop,Darkness & Spirituality,0.438099
+401,song_4422ef229ac2dae3f0ec905e,Matchbox,Carl Perkins,country,Unassigned,0.43876958
+1402,song_e0d9fb039edd4099f67c531e,ABC-DEF-GHI,Sesame Street,pop,Rap Culture & Expression,0.44000825
+47,song_0850ef799097af02a7e51559,Christmas Wishes,Anne Murray,country,Loss & Emotional Connection,0.44049042
+532,song_568f46469755294a34fe2458,My Favorite Things,Luther Vandross,r&b,Struggle & Ambition,0.44059372
+1028,song_a49e34afad9c14d4a1729b58,Cool kids - acoustic,Echosmith,pop,Unassigned,0.44115123
+1566,song_fc2fd1592c554fb5fd313874,Isolation,John Lennon,rock,Life & Freedom,0.44125685
+1053,song_a95b3832811bfd9fb020760b,Something Special,Pet Shop Boys,pop,Unassigned,0.44265395
+831,song_84f0d673481a4d02caf081e7,She Thinks I Still Care,George Jones,country,Turbulent Relationships,0.44311175
+1288,song_cd8f5e04a8092c043ee816a8,Superconductor,Rush,rock,Unassigned,0.44365415
+298,song_334ed9c90e46fb4ce65ea08b,Wishin’ and Hopin’,Dusty Springfield,pop,Love & Devotion,0.44406456
+428,song_48848a66ac711c696ad7d732,Born Free,Andy Williams,country,Life & Freedom,0.44421086
+887,song_8d10aa2cc3990efdc99fdd3c,Sometimes You Have To Ask Yourself,MxPx,rock,Life & Freedom,0.4455513
+12,song_0286acf19922e69130636969,Just,Mark Ronson,r&b,Unassigned,0.4464202
+1086,song_ad4f7894d384f88f147a12a0,Softworld,Millencolin,rock,Rap Culture & Expression,0.44804683
+926,song_93149275b687ee77f5d0109d,Roll It Over,Oasis,rock,Unassigned,0.45193976
+1466,song_eb3d459cb9e4325f7f0b5a2e,Uno,Muse,rock,Unassigned,0.45253643
+13,song_0288309af480995e492ebab0,I Love New York Original Demo Version,Madonna,pop,Unassigned,0.45285648
+1524,song_f50506acf173b51543247d26,Overactive Imagination,Death,rock,Darkness & Spirituality,0.4533194
+713,song_73367cc12bd3b0f55c89e851,People,Mi-Sex,pop,Life & Freedom,0.454446
+687,song_6ef029c82dd449978fa607c5,Smile Lines,Incubus,rock,Unassigned,0.45749688
+1514,song_f2ff48f5bd74abb87007ba0f,Scent of the Obscene,SikTh,rock,Unassigned,0.4577995
+510,song_54577521febaefdb2d425ef8,Ordinary Dream,Electric Light Orchestra,rock,Life & Freedom,0.4589699
+1474,song_ecaba21d342e88e51c5aaf3f,Im Afraid of Americans,David Bowie,rock,Unassigned,0.45907745
+94,song_0f1e967764fb68d32b48c71a,Land of Competition,Bad Religion,rock,Unassigned,0.46388045
+1533,song_f6427b9f95068bfe4584435c,Deep In The Heart Of Texas,Hank Thompson,country,Loss & Emotional Connection,0.46463552
+1585,song_fe6c837a469b006eda778297,Bumblebee,Paul Gilbert,pop,Struggle & Ambition,0.4647409
+319,song_35cd561be464f77e30f8141a,Saturday in the Park,Chicago,rock,Rap Culture & Expression,0.46532345
+1090,song_ae1b3605b95c5f1b4a14e990,Mean Mr. Mustard,The Beatles,rock,Unassigned,0.46543783
+1199,song_beb1c9eca38e55b569e2ab26,What Part of No,Lorrie Morgan,country,Nightlife & Social Energy,0.46590012
+1425,song_e5a03868520424faadaca1b0,Blueberry Hill,Fats Domino,r&b,Romantic Attraction,0.46649137
+567,song_5a7a57d4a15f0b5a4f644b01,Just Tell Her Jim Said Hello,Elvis Presley,rock,Turbulent Relationships,0.46654248
+27,song_0535bbd53dc252e593f84ffa,No Angel,Milk Inc.,pop,Unassigned,0.46674666
+93,song_0f1b2ee3fc22364078fadc35,A Certain Shade Of Green Acoustic Version,Incubus,rock,Unassigned,0.46698347
+0,song_002c7d4966e886a0cb44ab3d,Heart Attack,Sum 41,rock,Unassigned,0.4677685
+184,song_1f4637a2a3ecb95462977226,They Got Lost,They Might Be Giants,pop,Unassigned,0.4685801
+1203,song_bf35ab604f4455d0189f0601,Watermelon Crawl,Tracy Byrd,country,Rap Culture & Expression,0.46947274
+119,song_1384eb853ebd35b15b8c4892,In the Night,Pet Shop Boys,pop,Rap Culture & Expression,0.46962327
+681,song_6e775942b497b85de527cfcb,Minstrel in the Gallery,Jethro Tull,rock,Rap Culture & Expression,0.46987644
+1342,song_d79aae16671939f4daa18b87,A Smart Kid,Porcupine Tree,rock,Unassigned,0.47021788
+1326,song_d4caf40c44294fae42ff77d2,Old Joe Clark,Bill Monroe,country,Rap Culture & Expression,0.47072297
+255,song_2cccd02ab9f4457fe44dad3e,Who Am I?,Lorenzo Fragola,pop,Life & Freedom,0.47119507
+1289,song_cdaf07cd5fb2c0111f7e637c,Ace in the Hole,George Strait,country,Unassigned,0.47170812
+1278,song_cb1b7d0f9d187fc1c218a840,Christmas in Dixie,Alabama,country,Unassigned,0.47181526
+328,song_36ec412d0a74330ee93dcfc3,Seminole Wind,John Anderson,country,Family & Generations,0.47264615
+1380,song_dd7b2cd1d76f14788a7e8512,Mansion In Sorrow,King Diamond,pop,Darkness & Spirituality,0.47344345
+930,song_93763cccedcee61376cda31d,The Battle of New Orleans,Johnny Horton,country,Unassigned,0.4740838
+284,song_3155e90c352a632e9f65e78d,Scarborough Fair,Paul Simon,pop,Unassigned,0.47454387
+1138,song_b4fe8124179ffe34d6fcb924,Prophecy,Death Angel,pop,Darkness & Spirituality,0.47476125
+600,song_5fe97a052d1fbe5d38880e6d,Moonchild,King Crimson,rock,Unassigned,0.4753848
+697,song_70707383c17b3b68e9d1862f,Eventually,Brenda Lee,country,Unassigned,0.47581697
+804,song_80189a94f880085a78797d09,Stan Instrumental,Eminem,hip-hop,Unassigned,0.47598177
+1311,song_d1b6c275afdc44274970b7b4,Something to Do,Depeche Mode,pop,Unassigned,0.4770933
+1235,song_c4b309619a6f567b7b23c516,Why Cant We Live Together,Timmy Thomas,r&b,Life & Freedom,0.47713557
+1579,song_fdd88d04cb9e431fc1bbf5a3,Doctor Worm,They Might Be Giants,rock,Unassigned,0.47723883
+628,song_6688ecac25835a2e834d00d8,Humans Being,Van Halen,rock,Loss & Emotional Connection,0.47898546
+866,song_8a81ac78761714c28b3a4a94,Half as Much,Patsy Cline,country,Unassigned,0.47957268
+1041,song_a739da8f60073b65f81288ae,Magic,Kenny Chesney,country,Unassigned,0.48172444
+131,song_14dacc053012814e4afcd56d,Smokey Mountain Boy,Elvis Presley,country,Life & Freedom,0.4822058
+1208,song_c015e03fe6782a06af2a98a4,Gaigan Go Home,Suicidal Tendencies,pop,Rap Culture & Expression,0.4822936
+1072,song_abbb2e1769daa9e0fe606c12,Jennifer Juniper,Donovan,pop,Unassigned,0.48242417
+1265,song_c90d752886390523b180b238,When the Sun Goes Down,Arctic Monkeys,rock,Unassigned,0.4826147
+1371,song_db77cc211fa517c09dc77748,Easy,Sheryl Crow,country,Unassigned,0.48361826
+1047,song_a856d6ff46977de85929c346,Please Mr. Postman,The Marvelettes,r&b,Unassigned,0.48371392
+629,song_668acd6fd940e0995b532bd3,Murder on Music Row,George Strait,country,Rap Culture & Expression,0.4839661
+296,song_3328189045e62c487d15beee,When,Shania Twain,country,Unassigned,0.48668432
+1467,song_eb41b19b1380e19cd70fd0db,The Lady Is a Tramp,Frank Sinatra,pop,Rap Culture & Expression,0.48738042
+276,song_30114fe442482cb154f2ac44,If I Were a Rich Man,Topol,pop,Unassigned,0.48807812
+474,song_4d5211d90ba1d93f9481fe52,To These Words I Beheld No Tongue,Theatre of Tragedy,pop,Darkness & Spirituality,0.48891506
+1461,song_ea84d4af5a951a27fe5cdd63,Loco in Acapulco,The Four Tops,r&b,Life & Freedom,0.48943466
+958,song_9a0776d4e084ad020481ab11,South of the Border,Patsy Cline,pop,Rap Culture & Expression,0.4896074
+179,song_1e427b13594b61639b265417,Fools Fall In Love,Elvis Presley,country,Unassigned,0.4897533
+1192,song_bd543cf34c982baf888294a2,Crying Song,Pink Floyd,rock,Life & Freedom,0.4904109
+851,song_886cc26bbe2da207d79df26c,Fever,Kylie Minogue,pop,Unassigned,0.4904763
+1078,song_acd364d42b26495a4144c4c0,Dargor Shadowlord of the Black Mountain Extended,Rhapsody of Fire,rock,Darkness & Spirituality,0.49082336
+706,song_72185464f1223395786d4ab8,Ka-Ching,Shania Twain,country,Rap Culture & Expression,0.49108905
+748,song_78a06da1bf7a0a51f22336cb,15 Step,Radiohead,rock,Nightlife & Social Energy,0.49118996
+1465,song_eb37d1adc89c4b2dddf45a0e,You Only Tell Me You Love Me When Youre Drunk,Pet Shop Boys,pop,Unassigned,0.49151817
+1168,song_b9a4e4d75652a04325cdded5,Land of the Free,Sonata Arctica,rock,Life & Freedom,0.49183884
+632,song_675a087dae7b0444ad943f18,Sign O the Times,Prince,r&b,Unassigned,0.4924458
+1202,song_bf2a115d4322f8116810b518,Its Only a Paper Moon,"Nat ""King"" Cole",pop,Unassigned,0.4929431
+66,song_0a7ae1bbca3e122911f7a52e,Memories Are Made of This,The Everly Brothers,pop,Love & Devotion,0.4934556
+226,song_2816b3b8b466c943f696cdca,Boogie Woogie Bugle Boy,Bette Midler,pop,Rap Culture & Expression,0.49347234
+1111,song_b0be27067884f951b54be76e,San Quentin,Johnny Cash,country,Unassigned,0.4937881
+849,song_884fac23ab4e470ed50641bd,Scars - remastered,Rush,pop,Darkness & Spirituality,0.4940098
+1338,song_d6c208a1eb404d7451680d85,Im Sorry,Brenda Lee,country,Heartbreak & Longing,0.49407896
+360,song_3f171802f4e925596d836166,The Girl Cant Help It,Little Richard,r&b,Unassigned,0.49451655
+1495,song_ef883c0491d174f1de77be3e,There Must Be an Angel Playing with My Heart,Eurythmics,rock,Unassigned,0.49517336
+722,song_74ccc0cb18d81fdf8f70ff35,New York Mining Disaster 1941,Bee Gees,rock,Unassigned,0.4952541
+445,song_4aeeb3d017293e7eb18de578,Birmingham,Amanda Marshall,pop,Unassigned,0.49528974
+1050,song_a8d3546ec0ff44e32032e4e5,Guess Things Happen That Way,Johnny Cash,country,Unassigned,0.49564457
+331,song_37539b1b634eb0c542ed29ca,The King,Accept,rock,Unassigned,0.49604946
+438,song_4a217d0b1d28f7605d8169b8,Typecast Modulator,Snapcase,pop,Darkness & Spirituality,0.49625072
+1249,song_c71324443fabd5fd5d6ff835,Just an Illusion,Imagination,r&b,Unassigned,0.49879256
+862,song_89fe9c790b2afda839ffbf66,Fight for Your Right,Beastie Boys,hip-hop,Rap Culture & Expression,0.49881688
+126,song_1464c8ee845fc3c8fb26542a,Green Lights,Aloe Blacc,r&b,Unassigned,0.50043815
+357,song_3e7c113831cbeb62be347d5f,Everybody Loves My Baby,Louis Armstrong,pop,Unassigned,0.5012151
+477,song_4da22980ef0eba717328388c,Pinball Wizard,Elton John,rock,Rap Culture & Expression,0.50140077
+1546,song_f8e896c0d9a80afa9205e94b,Prudences Fall,Dimmu Borgir,rock,Darkness & Spirituality,0.5017096
+1191,song_bd462a684daa525a17f2f880,Stays in Mexico,Toby Keith,country,Unassigned,0.5017761
+249,song_2c57d7167fefe049a3a252fd,Sanzen,dredg,hip-hop,Life & Freedom,0.50198805
+1362,song_da743da47a3581ec2a8feab8,I Recall A Gipsy Woman,Don Williams,pop,Unassigned,0.50411814
+669,song_6cd9da2815b9f061e6eafb98,Smile,Trini Lopez,pop,Life & Freedom,0.5043426
+641,song_68790473df6a6596acda90e5,Virgin Blood Spiller,Barathrum,pop,Darkness & Spirituality,0.5044963
+659,song_6b5d2e88caea61924d6a19f3,God Blessed Texas,Little Texas,country,Unassigned,0.50473154
+931,song_93b72d60393c68fcf78f79f4,Plasticine,Placebo,rock,Unassigned,0.505766
+213,song_2478ddf37a61caebc84abf76,Suddenly Last Summer,The Motels,pop,Life & Freedom,0.50587773
+1188,song_bc95d43360713a5087cb3d54,Damned in Black,Immortal,rock,Darkness & Spirituality,0.50602263
+1552,song_f9f53eced074730d0aba1edb,Rook,XTC,pop,Darkness & Spirituality,0.5061843
+1299,song_cf109d8762af1aee1665a637,Artificial Life,Operation Ivy,rock,Struggle & Ambition,0.5062454
+365,song_3fb24445620c064682242d0a,Shine On You Crazy Diamond part 2,Pink Floyd,pop,Rap Culture & Expression,0.5063189
+316,song_35007af4ce17c6e0560cbea9,North To Alaska,Johnny Horton,country,Unassigned,0.50695795
+165,song_1a462d2446186cbdcf050ccf,All in Love Is Fair,Stevie Wonder,r&b,Unassigned,0.5076816
+456,song_4bc660a3769b5ba6f0fbd5ed,Ballad of a Teenage Queen,Johnny Cash,country,Unassigned,0.50782704
+947,song_97d3404b763a5c4524b50b65,Before the Vision,Iced Earth,rock,Darkness & Spirituality,0.5080903
+92,song_0e7e97eadf2800d67043000d,Birmingham Turnaround,Keith Whitley,country,Family & Generations,0.5081272
+842,song_87301a6a158d7cf50db44057,Made In Japan,Buck Owens,country,Unassigned,0.50866854
+836,song_8665cbc4d7c3d06a29335012,When Im Sixty-Four,The Beatles,pop,Unassigned,0.5086984
+1197,song_be79b1fdbc26356c09705053,Like A Queen,The Kelly Family,pop,Unassigned,0.50901854
+1349,song_d87d99f8ec3b7e91e29b0c83,Taste Maximum,Fake,rock,Unassigned,0.5091385
+95,song_0f30358b20b6380137df77eb,Right Place Wrong Time,Dr. John,rock,Unassigned,0.5091669
+478,song_4dc6d6437e8edeaf16c19228,Pleasure Slave,Manowar,rock,Loss & Emotional Connection,0.51007485
+370,song_406ca33da301918d0465a965,The Other Woman,Caro Emerald,pop,Unassigned,0.5107901
+374,song_409dc9f004b4034d097258da,Great Awakening,Rise Against,rock,Darkness & Spirituality,0.5109555
+262,song_2e2fa668e3f2d99289dd8b1a,Milk,Garbage,rock,Romantic Attraction,0.51103354
+646,song_69625d79a1dfdee324209165,Go Tell It on the Mountain,Anne Murray,country,Darkness & Spirituality,0.51134574
+22,song_03b9d0798efc4b004d32ceaa,Under the Same Sun,Scorpions,rock,Life & Freedom,0.51155263
+1124,song_b2c85a19cd4920c7326f9e07,Transilvanian Hunger,Darkthrone,rock,Darkness & Spirituality,0.5118977
+1568,song_fc6450fa27cb245db2b037d1,Pretend I Dont Exist,Melody Gardot,pop,Heartbreak & Longing,0.51191235
+857,song_89308e3919e29acba3a84ee6,How Do I Deal,Jennifer Love Hewitt,pop,Life & Freedom,0.5121105
+1530,song_f5b2907d56138ff8038028f8,She Gathers Rain,Collective Soul,rock,Darkness & Spirituality,0.51249284
+1267,song_c94143939dbe6310854e0d57,Jungle Man,Red Hot Chili Peppers,rock,Unassigned,0.5134395
+302,song_33dda9e320bdbc7ef4f41707,Nothings Gonna Change My Clothes,They Might Be Giants,rock,Struggle & Ambition,0.51383
+1157,song_b7f4943a247e2fd754e99cc9,Questions,Home Town Hero,pop,Unassigned,0.51397485
+1471,song_ebe12364dfc5701462ef5cba,Chain of Fools,Aretha Franklin,r&b,Nightlife & Social Energy,0.51398003
+389,song_42b7733c18177d39acd76843,Jack and Jill,Raydio,r&b,Romantic Attraction,0.5140721
+1507,song_f11fe4d53516ef12dcadc8a5,Dreamboat,Alma Cogan,pop,Unassigned,0.51430833
+676,song_6d7fe3bb82ef093cf82c234c,Johnny B. Goode,Elvis Presley,country,Unassigned,0.51433
+655,song_6ad5e7f20485f38ede2d1a77,Schools Out,Sevendust,rock,Unassigned,0.5147887
+1542,song_f7c804c511e08c6b47f1fe3c,Trigger - Live,In Flames,rock,Unassigned,0.5149939
+911,song_90814f698ae0d00c302523be,The Witch,The Rattles,pop,Unassigned,0.51511884
+985,song_9e40f5aa7c686d2fdefbbfd5,Covered with Sores,Cannibal Corpse,rock,Darkness & Spirituality,0.51520836
+908,song_906295213a57f452ebd889be,Try a Little Tenderness,Otis Redding,r&b,Romantic Attraction,0.51537716
+244,song_2bdafca9d65c20e37cb00dea,Every Once In a While,BlackHawk,country,Turbulent Relationships,0.51610106
+610,song_628db729ff00ecc3a40f020a,Only Prettier,Miranda Lambert,country,Unassigned,0.5163927
+208,song_23eaf1040e75ffb39a7b4e39,Girls Girls Girls,Sailor,pop,Unassigned,0.5166621
+242,song_2b8d5e0a9604975de2f67cf1,Do They Mean Us?,Skyclad,pop,Rap Culture & Expression,0.51670265
+1273,song_ca46de4b4df61645f1bd8ea8,A Long December,Counting Crows,rock,Life & Freedom,0.51689494
+473,song_4d3076dc479eb761ad5403a5,Georgia on My Mind,Willie Nelson,country,Unassigned,0.5170833
+232,song_29f9dec80793bf62280c7139,When You Walk In The Room,Pam Tillis,country,Darkness & Spirituality,0.51714844
+1085,song_ad4345c6556f19707dc48334,Garden Party,Marillion,rock,Rap Culture & Expression,0.51793706
+1189,song_bcc11ccfe4540cb73fdb89b0,Heavy,Linkin Park,pop,Life & Freedom,0.5179696
+470,song_4ce8194be2a474be7d0e5b9b,Even Cowgirls Get The Blues,Emmylou Harris,country,Unassigned,0.5184051
+1541,song_f7b6d680e9db531fa60c1743,All My Exs Live In Texas Live,George Strait,country,Unassigned,0.5186246
+1114,song_b149b204959cd916ddc666a2,Shrinking Universe,Muse,rock,Darkness & Spirituality,0.5188936
+1226,song_c32046ceba0652c02e257b06,Demon Cleaner,Kyuss,rock,Rap Culture & Expression,0.5189877
+369,song_40649519ea431317697d0ad2,Let There Be Peace On Earth,Vince Gill,country,Life & Freedom,0.51902837
+317,song_35182f19883172654503f3df,Jamaica,William Billings,pop,Darkness & Spirituality,0.51910365
+941,song_96b5b16bfcd18d00e14818f5,Shoots and Ladders,Korn,rock,Rap Culture & Expression,0.5192324
+837,song_8685bc107483887679fb96a3,Gangsters,The Specials,rock,Rap Culture & Expression,0.51980233
+36,song_0780df61f7923740b78d2c4d,Cyco Vision,Suicidal Tendencies,rock,Unassigned,0.5198252
+714,song_735c1c94b3f8836e43e8c9f2,Somebody Loves Me,George Gershwin,pop,Love & Devotion,0.51995885
+79,song_0cf0636e4caf7db7eed8e94d,Futurama,Non Phixion,hip-hop,Rap Culture & Expression,0.5201882
+1445,song_e83e43c6df5ed76856665ab7,Side of a Bullet,Nickelback,rock,Unassigned,0.5202402
+1420,song_e4ae5c8ddfdf87a045cc2174,Move Your Car,Millencolin,rock,Unassigned,0.5202678
+1506,song_f0e6c512bc89b65632b44840,Daytime Friends,Kenny Rogers,country,Unassigned,0.5207001
+340,song_3a665b1a9335b5bb572e9b40,Nothing New,Gob,pop,Unassigned,0.52091426
+819,song_82cff1b5d6d70335944bc916,Last Date,Skeeter Davis,country,Heartbreak & Longing,0.5213276
+520,song_556e95b5cd8468d5b563171d,The Day The Work Is Done,Take That,pop,Unassigned,0.52157694
+1520,song_f4104945887474fa21b8a9d1,Tempted,Marty Stuart,country,Unassigned,0.52169615
+264,song_2e872cfc8ce78e42ce2fecc9,The Downhill Walk,Millencolin,pop,Unassigned,0.521845
+1508,song_f18f33d62ec3cb51c6e4ae85,Moon River,Willie Nelson,country,Unassigned,0.5222442
+415,song_4648fee340af3f89c231bf6c,Sugar and Spice,The Searchers,pop,Romantic Attraction,0.5224675
+663,song_6bae7cf0b78f22ccf3710e7c,Keep Your Eyes On The Twisted,Pink Cream 69,pop,Rap Culture & Expression,0.52322316
+865,song_8a5c023781084f73542100e5,Rubberneckin Paul Oakenfold Remix,Elvis Presley,country,Unassigned,0.52345943
+1547,song_f90f8ef175a280db91a1e905,Into The Light,Power Quest,pop,Darkness & Spirituality,0.5244318
+274,song_2fcfd69a6bf272afa6a808d5,Hollywood Nights Live,Bob Seger,rock,Unassigned,0.5247618
+992,song_9f03428461f0ad000568b622,Suite-Pee,System of a Down,rock,Darkness & Spirituality,0.52536833
+221,song_268e4c95cf90b000ca479a26,How Could an Angel Break My Heart,Toni Braxton,r&b,Unassigned,0.5253953
+939,song_967d56b089a152080ebbff0e,Temple Of Everlasting Light,Kula Shaker,pop,Darkness & Spirituality,0.52543044
+14,song_029824296ab68079af992eea,Begin Again,Taylor Swift,country,Unassigned,0.52548015
+491,song_50a03e2e948332654dc3f74c,Forgiving You Was Easy,Willie Nelson,country,Heartbreak & Longing,0.5257173
+966,song_9b8e66f0cd3cf0f828b5fbfc,Kodachrome,Paul Simon,rock,Unassigned,0.5259436
+853,song_8880f6711d11cee5570142f2,Dumb MTV Unplugged,Nirvana,rock,Struggle & Ambition,0.5265341
+41,song_07f25c6b970eb2dfb30d13f3,If I Could Make a Living,Clay Walker,country,Unassigned,0.52661395
+1145,song_b62ae254e980393c86f832ed,My Special Prayer,Percy Sledge,r&b,Unassigned,0.52666056
+1281,song_cbd6464069e50e528d90c130,Addicted to Vaginal Skin,Cannibal Corpse,rock,Darkness & Spirituality,0.5268011
+386,song_4251fc92b48d6e095e41f110,Welcome Back,John Sebastian,rock,Unassigned,0.527063
+320,song_362a71bbc3ee64609122a8e2,Here in the Real World,Alan Jackson,country,Loss & Emotional Connection,0.527089
+1488,song_ee20a29255dd01bf7812bf34,Love Is Like An Itching In My Heart,The Supremes,r&b,Turbulent Relationships,0.5271352
+101,song_0fb609724989940bcafa3749,Yes We Can Can,The Pointer Sisters,r&b,Life & Freedom,0.5273485
+874,song_8b34babf0a40766e58b365d9,Curiosity,Pain of Salvation,rock,Unassigned,0.5273954
+468,song_4cd7353a218c5c31985e8d96,White Liar,Miranda Lambert,country,Rap Culture & Expression,0.5276676
+1433,song_e6ccf1772f6d996f348f3278,Endless Summer,Scooter,pop,Unassigned,0.52775353
+327,song_36e9d878c54ebca13b469774,Adalida,George Strait,country,Nightlife & Social Energy,0.5277589
+258,song_2d2638b91290c6da0246d38b,Every Praise,Hezekiah Walker,r&b,Darkness & Spirituality,0.52794516
+1373,song_dbbb012666c5f7ed4ef8e4d9,Waiter Bring Me Water,Shania Twain,country,Rap Culture & Expression,0.5279484
+1148,song_b64d6c353ce6e233b20d58f3,Everyday People,Sly and the Family Stone,r&b,Struggle & Ambition,0.5283973
+1008,song_a0e0879f43fbf89b191b105b,Back in Babys Arms,Patsy Cline,country,Unassigned,0.5285567
+716,song_7381f38467671dfa24adc35c,Boogie Fever,The Sylvers,r&b,Unassigned,0.5293287
+1480,song_ed4d400bd88b509d132d3f1d,Asking for the World,Strung Out,rock,Turbulent Relationships,0.52967376
+778,song_7daf8d9584afd2ed597a0660,Son of a Son of a Sailor,Jimmy Buffett,country,Unassigned,0.5297692
+841,song_86b9c2628a85a276877a18bc,Sun Is Shining,Bob Marley Vs. Funkstar De Luxe,pop,Unassigned,0.5300967
+364,song_3f7340f88f475688ad07a38f,Shindo,Less Than Jake,rock,Life & Freedom,0.5304273
+690,song_6fc08b1dfcfc9ef95d8ca693,Burning Flag,Marilyn Manson,rock,Rap Culture & Expression,0.53064626
+21,song_0385352277498598f6f19bdf,Modern Times,J-five,hip-hop,Rap Culture & Expression,0.53076726
+40,song_07e0566f48fbd962d0089604,The Court of the Crimson King,King Crimson,rock,Unassigned,0.530806
+216,song_25bcebe6f7ac1b9107971a40,Ode to Billie Joe,Bobbie Gentry,country,Rap Culture & Expression,0.530868
+1382,song_dd9bcd62aa7385864d2601cb,Gudbuy TJane,Slade,pop,Nightlife & Social Energy,0.53130215
+1320,song_d3d8a6adcecf139926bebc86,Angel Eyes,Emmylou Harris,country,Unassigned,0.53133994
+1040,song_a7060c9d334e15c65e87e707,Saginaw Michigan,Lefty Frizzell,country,Family & Generations,0.5317571
+494,song_514433873d579979bdf627f3,Half Life,10 Years,rock,Darkness & Spirituality,0.53229916
+604,song_61ef07c10c9ca290c6e7941a,One I Want,Van Halen,rock,Unassigned,0.5326414
+1523,song_f45ba471c71edcdc37faf5e5,Just As Long As We Have Love,The Spinners,r&b,Turbulent Relationships,0.5333241
+64,song_0a5012472ba88e728dbb390c,I Always Get Lucky With You,George Jones,country,Unassigned,0.5336882
+144,song_1679cb2f2dce6bb201ae022a,Food for the Gods,In Flames,rock,Darkness & Spirituality,0.53385985
+375,song_40aafe7015890ca832e6663b,Its You,The Specials,pop,Rap Culture & Expression,0.5340017
+689,song_6fabd7ac351d6628a846c56c,Why Do Fools Fall in Love?,Diana Ross,r&b,Life & Freedom,0.53409314
+1294,song_ce49be0bb97f3a227037352b,Man in the Long Black Coat,Bob Dylan,rock,Darkness & Spirituality,0.5342744
+1130,song_b3904b2ec2c1ec44fb69f0e4,Mr. Mom,Lonestar,country,Unassigned,0.5343199
+942,song_96cf33949bf1207526de6235,From A Jack To A King,Ned Miller,country,Unassigned,0.5344953
+904,song_8fd400d3e6c54de4898145e6,One Night a Day,Garth Brooks,country,Struggle & Ambition,0.5347305
+838,song_86868d754879dc8cd63b9b07,We Shall Be Free,Garth Brooks,country,Life & Freedom,0.5347333
+1017,song_a2ddb483dd0b1a279ff14f4b,Crucible,Halford,pop,Darkness & Spirituality,0.5350555
+52,song_095cf1efe0dc4a8f441ea6c9,Smoke Break,Carrie Underwood,country,Unassigned,0.5353561
+123,song_1441b7039486977712093c5c,Lost Not Forgotten,Dream Theater,rock,Darkness & Spirituality,0.53547776
+335,song_38bdf91a01cd94dc0f0ee59d,Me and Mrs. Jones,Billy Paul,r&b,Unassigned,0.53558075
+744,song_77b866690d673b2eb7bc987d,Crazy Acoustic Version,Seal,pop,Life & Freedom,0.53600895
+1389,song_deb5e9918e320a5340c527d5,Matthew,John Denver,country,Family & Generations,0.536271
+625,song_65f6868e883a0aae8d40f678,Pride,Ray Price,country,Turbulent Relationships,0.536336
+686,song_6ee2d9e65684b59e4a91d8a9,Vertical Expression of Horizontal Desire,The Bellamy Brothers,country,Unassigned,0.5365919
+201,song_22af132939cc52753e8c7ea5,Son of Sam acoustic,Elliott Smith,pop,Unassigned,0.5366052
+1217,song_c2317c45ab3dd31e3ceb5a16,Dream on Little Dreamer,Perry Como,country,Romantic Attraction,0.5368775
+156,song_1836f6a728fbd74ccf2f50be,Secret Lovers,Atlantic Starr,r&b,Turbulent Relationships,0.5369106
+1244,song_c62384352369f0080f7b24f9,Cadillac Ranch,Chris LeDoux,country,Rap Culture & Expression,0.53702235
+1161,song_b8b53ab48848cb931fb0d0d6,The Mighty Quinn Quinn the Eskimo,Manfred Mann,pop,Unassigned,0.53709805
+1272,song_ca3800baa76a3789bed53402,Theres A Key,2 Brothers On The 4th Floor,pop,Unassigned,0.5374594
+1572,song_fd017c12a53f6865e1021d79,A Pirate Looks at 40,Jimmy Buffett,country,Unassigned,0.5374975
+539,song_573b3c97ac5684448e079f66,Who Let the Dogs Out?,Baha Men,hip-hop,Rap Culture & Expression,0.5375465
+134,song_15745e5ae502356041759be8,Milkshake,Kelis,r&b,Rap Culture & Expression,0.537769
+1291,song_cdcf7cce4a434067a5da0fbf,Against the Grain,Garth Brooks,country,Rap Culture & Expression,0.53850687
+1000,song_a0069cc7be4b0e8d5bf10187,The Blind House,Porcupine Tree,rock,Life & Freedom,0.539296
+1498,song_efd0cf57879b89c7c3ba051d,New York Minute,Eagles,country,Struggle & Ambition,0.53949463
+1296,song_cee322c100f696f71c8a472c,Razors Edge,Goanna,rock,Struggle & Ambition,0.53982747
+1424,song_e56e7022495932166f26525a,Strawberry Wine,Deana Carter,country,Unassigned,0.5402564
+1214,song_c17d41c6a127406debafb281,Take the Long Way Home,Bloodhound Gang,hip-hop,Struggle & Ambition,0.54057103
+161,song_1994a4475545cec10568415b,Souls to Deny,Suffocation,rock,Darkness & Spirituality,0.54138756
+387,song_42561bed6aa87808a3405990,Colors of the Wind,Vanessa Williams,r&b,Darkness & Spirituality,0.54154366
+894,song_8e36475bc7cef5db3d065f2b,Paper Moon,Natalie Cole,pop,Unassigned,0.5423089
+914,song_913f1fdb9a28014452831431,Never Meant,American Football,rock,Unassigned,0.5423454
+605,song_61fed512f1a65ce61182a7b1,Climb That Mountain High,Reba McEntire,country,Life & Freedom,0.54236555
+1115,song_b1795b5c488d5872cf2428c2,Hell Yeah,Bloodhound Gang,hip-hop,Rap Culture & Expression,0.5424532
+1035,song_a61d67fed38c0d9e0abc166d,Johnny Reb,Johnny Horton,country,Rap Culture & Expression,0.5427949
+915,song_9174f4ce3fcf254b1c58b326,I Am Yours,Derek and the Dominos,rock,Unassigned,0.5430644
+110,song_1211ae1d5eee677bb2fac0ca,Downstroy,Soulfly,rock,Darkness & Spirituality,0.5432461
+882,song_8c79c79480cfb63f14ac5bc1,Man to Man,Gary Allan,country,Turbulent Relationships,0.5435305
+444,song_4ac4264029fadc888c0ec1f0,Send One Your Love,Stevie Wonder,r&b,Love & Devotion,0.5437376
+504,song_530b756824cd778bb8d5335c,Wine Colored Roses,George Jones,country,Turbulent Relationships,0.54394495
+558,song_59a42f4e254232e0316c39d5,From A Jack To A King,Ricky Van Shelton,country,Unassigned,0.54476607
+44,song_0823fade90a59a9dd64d78c9,Cameosis,Cameo,pop,Rap Culture & Expression,0.5453974
+759,song_7a77c57a10bbe43a4b0fcfcb,Summer Breeze Live,The Isley Brothers,r&b,Unassigned,0.5455577
+858,song_89596f7ecf5fee7975aa4984,Im Coming Out,Diana Ross,pop,Heartbreak & Longing,0.5455869
+1403,song_e162f2051cea8ea2a24c6aed,Sweet Whiskey Lies,Restless Heart,country,Struggle & Ambition,0.545776
+188,song_202bfaa556210d125e2ebf75,Im From The Country,Tracy Byrd,country,Rap Culture & Expression,0.5459906
+1576,song_fdb72e2b82374ce3d6806257,Crazy,Patsy Cline,country,Desire & Attachment,0.5461244
+936,song_957fa291640b3eb3010b8040,Thank God Im A Country Boy live,John Denver,country,Unassigned,0.5462712
+1356,song_d995b3922924e2284f3201e7,Pitiless,Anathema,hip-hop,Life & Freedom,0.54728794
+1207,song_bff58fab472791dcd191ba05,O Holy Night,Anne Murray,country,Darkness & Spirituality,0.54746467
+86,song_0da37a34b8e93124bfc164c6,Heads Carolina Tails California,Jo Dee Messina,country,Unassigned,0.547537
+1193,song_bd56a6126feade1b369e5c86,I Got a Girl,Lou Bega,pop,Unassigned,0.54794484
+1306,song_d081b0ddbefe2953e3141ead,On the Side of Angels,LeAnn Rimes,country,Unassigned,0.54832053
+620,song_64f991b323b5881236a9572c,Are You Sure Hank Done It This Way,Waylon Jennings,country,Unassigned,0.54861915
+1029,song_a4de2b804422bafc78609667,Time To Wonder,Fury In The Slaughterhouse,hip-hop,Life & Freedom,0.54900444
+924,song_92bdca9edae1086f38913d21,Promised Land,Elvis Presley,country,Family & Generations,0.5490417
+792,song_7f5401dd47b309da144d8615,Cry Like a Baby,Kasey Chambers,country,Life & Freedom,0.54907817
+1195,song_be2b046164c0c8bbeb0da0dc,What a Fool Believes,Aretha Franklin,r&b,Unassigned,0.5495287
+1146,song_b64671c47a5041691e2c04f4,Hollywood Seven,Jon English,pop,Unassigned,0.54955685
+239,song_2adb5eddc35c3182cdbbe1fa,Tennessee Waltz,Anne Murray,country,Unassigned,0.5496036
+1056,song_a9ad44b1a03d1e2f4f5c055b,A Little Bit Me a Little Bit You,The Monkees,pop,Nightlife & Social Energy,0.5497076
+1,song_00626cb6b39a29faa73c8c50,Desert Rose radio edit,Sting,pop,Unassigned,0.54991555
+711,song_72fae5afc7fac1fe0bc75557,Would You Lay with Me In a Field of Stone,Willie Nelson,country,Unassigned,0.54991937
+928,song_932a99249efc634fb9a43486,Guarded,Disturbed,rock,Darkness & Spirituality,0.5499647
+215,song_24b169fdc33783f6cb092b70,I Love This Bar,Toby Keith,country,Rap Culture & Expression,0.5501774
+117,song_13649813e8f4c890b003337e,Love etc.,Pet Shop Boys,pop,Turbulent Relationships,0.5502634
+1352,song_d8b01eb5a690d70176abc487,Black Sheep,Sonata Arctica,rock,Darkness & Spirituality,0.55068505
+1532,song_f63242f2be776e5dcea41b70,Prince Of The Rodeo,Turbonegro,pop,Rap Culture & Expression,0.5507742
+441,song_4a67291dfbbb9d7dee79ac08,I Believe I Can Fly,R. Kelly,r&b,Life & Freedom,0.5509711
+1549,song_f94650c86a34f297aa1c1b64,Teardrops On My Guitar,Taylor Swift,country,Love & Devotion,0.55116665
+1112,song_b0e640b851d06baaa221e868,Razzamatazz,Quincy Jones,r&b,Unassigned,0.55159986
+433,song_494c1dd97c8c0bc91d532f0a,Is This the Way to Amarillo,Tony Christie,pop,Unassigned,0.55161726
+355,song_3e722f8673624fd6fb05670a,Peace of Mind,George Strait,country,Unassigned,0.5517125
+87,song_0dad8320e3558eace68b48bb,Eye for an Eye,Soulfly,rock,Darkness & Spirituality,0.55201495
+324,song_36949de0d4d647533a801b61,Speak Now,Taylor Swift,country,Unassigned,0.55212486
+1218,song_c236764126b66e69eb682651,How Bizarre,OMC,hip-hop,Rap Culture & Expression,0.5521754
+142,song_166b0eef2cacdfee456deb9f,Would You Catch a Falling Star,John Anderson,country,Unassigned,0.5522388
+1348,song_d82ffd60a750653aa6bdc1fc,Almost Persuaded,George Jones,country,Turbulent Relationships,0.55244374
+250,song_2c5cd71f99d75fa4163de84a,My Glorious,Chris Tomlin,pop,Darkness & Spirituality,0.55264217
+1276,song_caa0dcf436a0b78a229aec0b,Lamb of God,Marilyn Manson,rock,Struggle & Ambition,0.5528802
+1594,song_fffa07ef586babe2fae31381,Lady Down On Love,Alabama,country,Turbulent Relationships,0.55291307
+688,song_6f12ae2c245723818fb3725c,Time Again Live,Asia,pop,Unassigned,0.55292404
+1109,song_b09cc25e81f6b97d1fb8899c,Cowboys Like Us Live,George Strait,country,Unassigned,0.5531489
+1545,song_f84087a439712749ebba384d,Little Maggie,Bill Monroe,country,Unassigned,0.55357677
+844,song_87375cca82c7ab106736af43,Love of a Woman,Travis Tritt,country,Unassigned,0.5538313
+1038,song_a65f470c6c1759c384a3025c,More Than Fine,Switchfoot,rock,Unassigned,0.5540027
+652,song_6a802b457b8388e68d504b7a,Dreamin,Vanessa Williams,r&b,Life & Freedom,0.55447406
+310,song_346930f2fcb8feb4aeca913a,Shadows Over A Lost Kingdom,Dissection,rock,Darkness & Spirituality,0.55474865
+1302,song_cfd4a8650e836897960f9a9a,I Gotta Get Drunk,Willie Nelson,country,Struggle & Ambition,0.55491847
+618,song_648a90205a433f96b514c349,Starseed,Our Lady Peace,pop,Unassigned,0.5551744
+1135,song_b4738ec7c47f40609812b40a,Rabbit In Your Headlights,UNKLE,rock,Struggle & Ambition,0.55527896
+196,song_21868cd71c28e3d669da838a,Planet Hell,Nightwish,rock,Darkness & Spirituality,0.5558927
+111,song_12564942fa5b8d71705699b5,What It Is Radio Edit,Mark Knopfler,pop,Unassigned,0.5560399
+830,song_84059a0833642590f2657699,Tonight,Elton John,pop,Unassigned,0.5563752
+1081,song_ad232c34952428750f6514a1,White Man,Queen,rock,Rap Culture & Expression,0.5564504
+1519,song_f406a0bebadd040c19f6acd5,More Than Pain,King Diamond,pop,Darkness & Spirituality,0.5564606
+252,song_2c673255e4203f361db61077,For a Taste of Eternity,Moonspell,rock,Darkness & Spirituality,0.5565102
+1094,song_ae3eaf54a7f811b8257fbfc1,Things I Should Have Said,The Grass Roots,pop,Turbulent Relationships,0.55673397
+34,song_0674119a8b3b777b9e1d26a8,I Am the Walrus Live,Oasis,rock,Rap Culture & Expression,0.5568185
+1360,song_da3a5ed67d3d146de658fabb,Sittin On The Dock of the Bay,Otis Redding,r&b,Unassigned,0.55687934
+584,song_5dd8f0321001af8f0571e7bd,Rowboat,Coal Chamber,rock,Romantic Attraction,0.5571068
+333,song_3854c7e6acb57f52e2b9400c,What About Now,Lonestar,country,Unassigned,0.5571122
+537,song_56f4a40265c84b84155a0681,Zoom,Fat Larry's Band,hip-hop,Unassigned,0.5573185
+1513,song_f2f748139c036b8533011875,The earth dies screaming - edit,UB40,pop,Darkness & Spirituality,0.55744696
+1374,song_dbdf27905078faecd906b939,I Wanna Be Rich,Calloway,hip-hop,Desire & Attachment,0.5576895
+409,song_44fbff0e2d89119cb01c57ba,Pictures,System of a Down,rock,Unassigned,0.5577292
+737,song_76c775a3607247d9b1225386,Kentucky Rain,Elvis Presley,country,Family & Generations,0.5580306
+89,song_0dd135fae1ec0912532dd157,Shine On You Crazy Diamond part 1,Pink Floyd,pop,Darkness & Spirituality,0.5581815
+56,song_098b35731418e193a0a2d7f5,Sunshine Reggae,Laid Back,r&b,Nightlife & Social Energy,0.55822104
+495,song_515986c758a45eee74ecd5d2,Hey Bartender,The Blues Brothers,r&b,Rap Culture & Expression,0.5587768
+701,song_712a4169b07edb8cd38d277d,We All Get Lucky Sometimes,Lee Roy Parnell,country,Unassigned,0.559104
+350,song_3cac464b43ef90a7932b8659,Swanee,George Gershwin,pop,Nightlife & Social Energy,0.5592311
+1316,song_d3661222fb6158a553d78ce8,Silence Is Easy,Starsailor,rock,Turbulent Relationships,0.5597559
+847,song_87ae239680ada9399e572a82,Son of a Preacher Man,Dusty Springfield,r&b,Family & Generations,0.56014705
+1570,song_fcbaae3d7acf338079b6c421,Floy Joy,The Supremes,r&b,Nightlife & Social Energy,0.56016535
+309,song_3459cd7591c8d129a7918e4d,Greedy Dog,Israel Vibration,pop,Unassigned,0.56032497
+897,song_8e99511a35156f9fde31553c,Six Days on the Road,Sawyer Brown,country,Unassigned,0.5609001
+1368,song_db04c62cbd2dd31a798254fd,Prom Queen,Lil Wayne,hip-hop,Turbulent Relationships,0.56120336
+485,song_4f04d6868d500ae1181fd1fe,Black  White Eyes,Syd Matters,pop,Rap Culture & Expression,0.5612506
+581,song_5d9ee5d1bfce149da606018f,Ed Is Dead Live,Pixies,rock,Struggle & Ambition,0.56160146
+448,song_4b4d2fe3a7784b3622b63257,Sorrow About to Fall,Electric Light Orchestra,rock,Unassigned,0.56165993
+419,song_47829314b5cbb068930184ff,Future Times/Rejoice,Yes,pop,Darkness & Spirituality,0.56214464
+666,song_6bf4d005a35dd2755e3e8a79,One Woman,Isaac Hayes,r&b,Unassigned,0.56219685
+1588,song_fed2301f4ddf9d955ccb6bd6,Slaughter House,Loudness,pop,Rap Culture & Expression,0.5625171
+540,song_575baa4a652e0d923cbad3ba,To Ride Shoot Straight and Speak the Truth,Entombed,rock,Unassigned,0.5625589
+1297,song_ceeaf972f105f5967ce80ec1,80,Green Day,rock,Life & Freedom,0.5628637
+1395,song_df909e598454c2ab1742dc67,Innocent,Our Lady Peace,pop,Struggle & Ambition,0.5631308
+555,song_59776262d646f0fd99c99b5a,The Insight and the Catharsis,Dimmu Borgir,rock,Darkness & Spirituality,0.5631536
+1460,song_ea606c9fbbac4cc032880b34,Stranger Aeons,Entombed,rock,Darkness & Spirituality,0.56325173
+613,song_63d63e176ef119d2e5eb8548,Get Off,Prince,r&b,Rap Culture & Expression,0.56369096
+1220,song_c28b890043b133da9b203c7a,Alcohol,Brad Paisley,country,Rap Culture & Expression,0.5636984
+1054,song_a98ede519de38086639c92dd,The Breaks,Kurtis Blow,hip-hop,Rap Culture & Expression,0.5637369
+900,song_8ebfdbfed8851002c6e3f0a8,Catch the Rainbow,Rainbow,rock,Darkness & Spirituality,0.5641335
+1393,song_df406973b522eda2d220f043,I Wish,Stevie Wonder,r&b,Unassigned,0.5642392
+245,song_2bdd87db85f8861d339b013c,Flowerbed,Take That,pop,Unassigned,0.56428593
+1134,song_b433adb544e5fa6d3476a128,I Ran So Far Away,A Flock of Seagulls,pop,Unassigned,0.56430024
+969,song_9bb3314566e47335dec0317f,Teenagers,My Chemical Romance,rock,Rap Culture & Expression,0.5645753
+1345,song_d7ebf06e18f4fbddd468523d,The Last Time,Paradise Lost,rock,Unassigned,0.5651533
+1510,song_f1dd7ac42e686a7997365e16,Creep,TLC,r&b,Unassigned,0.5653702
+961,song_9abae62b635456ca121350b4,Love Love Love,James Blunt,pop,Heartbreak & Longing,0.5654121
+1049,song_a8c7df87f165df9a88eac4b4,One More Day,Diamond Rio,country,Loss & Emotional Connection,0.5656555
+1093,song_ae3c491cf19f3a4c46b5e8b1,Wreck on the Highway,Bruce Springsteen,rock,Family & Generations,0.56572515
+349,song_3c80c69b4d2d03e81ed7dbf8,Tender When I Want to Be,Mary Chapin Carpenter,country,Love & Devotion,0.565872
+772,song_7cadb827c8d7344d63a699ed,She Wears Red Feathers,Guy Mitchell,pop,Unassigned,0.5660883
+167,song_1a69d87a00b3396fee79438c,Aicha,Outlandish,hip-hop,Unassigned,0.56619614
+1051,song_a8d621359ddbc9ad5ae9e1f3,Brick House,Commodores,r&b,Rap Culture & Expression,0.5662413
+679,song_6e3c6b46072b265ca912ef38,I Dont Think About Her No More,Don Williams,country,Unassigned,0.56644684
+273,song_2f9aac85bee1d56abc3e5d6c,We All Die Young,Steel Dragon,pop,Darkness & Spirituality,0.5664979
+1438,song_e731dfb008d4e83a196c1e3e,She Wants To Dance With Me,Rick Astley,pop,Nightlife & Social Energy,0.5665639
+1563,song_fbc89fe98b7dbdb506f3d3ca,Police Dog Blues,Blind Blake,country,Desire & Attachment,0.56657726
+147,song_175773d6d26a96bfb9bff0cd,Moonchild,Iron Maiden,rock,Darkness & Spirituality,0.5669731
+1409,song_e2aad24800c77bb98ef811b2,Strange Wings,Savatage,pop,Darkness & Spirituality,0.56702644
+860,song_89dee31670d6461082fd50bb,Love Without End Amen,George Strait,country,Family & Generations,0.5670777
+1397,song_dfcbc67f974502802efc6045,Please Please Please,Sasha,pop,Unassigned,0.5670995
+1493,song_ef556728e00216abf768544a,Puppet on a String,Sandie Shaw,pop,Unassigned,0.5673176
+3,song_011491b4b4985c1068148c9f,Emerencia,King Diamond,rock,Darkness & Spirituality,0.5673327
+1039,song_a69c9fd80337e45ad3643936,We Have No Secrets,Carly Simon,pop,Love & Devotion,0.5673388
+734,song_768b91fc1813bc8b2eddb2b6,The Crown And The Ring,Manowar,pop,Darkness & Spirituality,0.5675703
+609,song_625399348b10085138aab0c9,We Are Each Other,The Beautiful South,pop,Unassigned,0.5677153
+675,song_6d253b2f8e842c6da3c5e3f8,Everyones Waiting,Missy Higgins,pop,Unassigned,0.5680727
+1159,song_b8879bb2c748190fe38b0eed,Tormentor of Christian Souls,Dimmu Borgir,rock,Darkness & Spirituality,0.56814766
+292,song_32eaa1886170668d8e70cd38,Spotlight Kid,Rainbow,rock,Unassigned,0.5681931
+1553,song_f9fd7a2d4f6e83681f1f8f60,Standing Outside the Fire,Garth Brooks,country,Darkness & Spirituality,0.5682111
+770,song_7c8fa146b165fb95c4756597,When You Fall In Love,Johnny Lee,country,Turbulent Relationships,0.56824416
+1353,song_d8b37696d940becc7f2a775f,The Thin Line Between Love and Hate,Iron Maiden,rock,Life & Freedom,0.56838435
+176,song_1caf569f2bade4bafe0ce6af,Thin Line Between Love and Hate,The Persuaders,r&b,Turbulent Relationships,0.56866723
+405,song_44b1a10dd6d28c6a83a0bb5e,Suspicion,Terry Stafford,country,Turbulent Relationships,0.5687211
+800,song_7f98e82ad4b5042bcc9469c5,Memories at the Window,Black Oak Arkansas,rock,Loss & Emotional Connection,0.56876034
+1107,song_b043916165762f3c25c7c14d,All for the Best,Godspell,pop,Struggle & Ambition,0.56887704
+1221,song_c29a1c55128ea13dc723ad42,Rock the Boat,The Hues Corporation,r&b,Unassigned,0.56935984
+1055,song_a9957657f450f602f6acabc2,Bongo Bong,Manu Chao,hip-hop,Rap Culture & Expression,0.5693653
+49,song_08f2a9a6b1aa7e4545a420b4,Reelin and Rockin,Chuck Berry,hip-hop,Unassigned,0.56954014
+794,song_7f7243768d9c9dedc2cd8ee3,We Bury the Hatchet,Garth Brooks,country,Unassigned,0.5695814
+145,song_169723602381d4048480e758,Home Is Where The Heart Is,Lady A,country,Unassigned,0.56962615
+670,song_6cda406a545b22b078b93c5b,San Sebastian,Sonata Arctica,pop,Unassigned,0.5700436
+952,song_98d475b8191f9fd9ea4f6472,Beyond the North Waves,Immortal,rock,Darkness & Spirituality,0.5701397
+1310,song_d17e7df4b63eee9d9a563eaf,Art of Seduction,Maxi Priest,r&b,Unassigned,0.5702441
+162,song_1997a40b4d49b8fd833f9ba4,Welcome To My World,Eddy Arnold,country,Unassigned,0.5702553
+230,song_2977adf538788d6b8d20dcf2,Cry Tough Remastered,Poison,rock,Unassigned,0.5702857
+863,song_8a016f43c02ca87581bec0fc,Guantanamera,Wyclef Jean,hip-hop,Rap Culture & Expression,0.570305
+940,song_96b3fd218592c6c1c4764b51,Much Too Young To Feel This Damn Old,Garth Brooks,country,Unassigned,0.5703662
+1562,song_fbc19d81a99f8d8b360c9f15,Planet of Women,ZZ Top,rock,Desire & Attachment,0.57060707
+1179,song_ba91146daa70364d7ed44eb9,Daisy Jane,America,rock,Desire & Attachment,0.5708407
+1269,song_c97777301e6eeab904d68c35,Remember the Name,Fort Minor,hip-hop,Rap Culture & Expression,0.57097065
+1052,song_a93b415c821c2312f3bd11e2,All There Is,Bad Religion,rock,Darkness & Spirituality,0.5711756
+160,song_196f1f27ab3c31dc55e76e42,Abstract Reality,Nasty Savage,pop,Darkness & Spirituality,0.57120013
+762,song_7ac9fd07c3a89e96a7cf4a42,I Heard It Through the Grapevine,Creedence Clearwater Revival,rock,Heartbreak & Longing,0.57138103
+993,song_9f2a7327ae2efdc9cad04f24,Thinking of You Live,A Perfect Circle,rock,Darkness & Spirituality,0.571787
+390,song_42cfd486efa022d1d11e886a,Inseparable,Natalie Cole,r&b,Love & Devotion,0.5719848
+854,song_888cf11d5f7afa9c5767a210,Brown Girl in the Ring,Boney M.,r&b,Rap Culture & Expression,0.5723107
+1494,song_ef7088cee58f5d1cbf8f3c55,Evangeline,Chad Brock,country,Unassigned,0.5724524
+1077,song_ac5cb23ce0a71a20898d37bb,New Song,Howard Jones,pop,Heartbreak & Longing,0.5725317
+809,song_80fadb7903e5d75bcf2303b1,Count on Me,Whitney Houston,r&b,Loss & Emotional Connection,0.5728597
+1020,song_a307d52619f295495af65a1f,We Can Work It Out,S Club 7,pop,Nightlife & Social Energy,0.5728621
+479,song_4e23589be705e98f03c56042,Pretend,Alvin Stardust,pop,Heartbreak & Longing,0.57294625
+138,song_15f650385f3a950c8ac7bd63,He Didnt Have To Be,Brad Paisley,country,Family & Generations,0.5729813
+1504,song_f0ad8c55be4a2b790547edd5,Dont Worry Be Happy,Bobby McFerrin,r&b,Unassigned,0.57302636
+452,song_4b79ae56101ca71eb2072057,Whose Bed Have Your Boots Been Under? Radio Edit,Shania Twain,country,Unassigned,0.57321197
+1535,song_f664432998080693fc20d287,Honky Tonk Hardwood Floor,Johnny Horton,country,Rap Culture & Expression,0.5733273
+132,song_14ee79126938c0483dc08981,Fallin Again,Alabama,country,Turbulent Relationships,0.57333434
+1370,song_db147dbfce56ce1a3ba1848b,Phenomenon,Thousand Foot Krutch,hip-hop,Unassigned,0.5739735
+843,song_8733f7fcaa09afa11e28f133,Sir Duke,Stevie Wonder,r&b,Unassigned,0.57418984
+746,song_782d29bafc3fe99adb945b35,Roll Another Number,Neil Young,pop,Struggle & Ambition,0.5742768
+1385,song_ddb7fd864d3ebd523b3ef141,Dont Drag Me Down,Social Distortion,rock,Rap Culture & Expression,0.5742938
+856,song_89110c9c18773f7c9fe90564,Cat scratch fever - live version,Ted Nugent,pop,Unassigned,0.5743765
+212,song_245ac37d07ef31214c4e273e,High Voltage,Linkin Park,hip-hop,Rap Culture & Expression,0.5744161
+193,song_211bb43348e62c0a4c86e185,Dixieland Delight,Alabama,country,Unassigned,0.57455885
+1018,song_a2e2b145bbc3c41062e09f4b,Coma of Souls,Kreator,rock,Darkness & Spirituality,0.57489574
+745,song_7824bac85acfcd1c9d4079b6,Maggie,Fay Lovsky,pop,Turbulent Relationships,0.5749053
+839,song_869375b9ef96bb89c865ca45,She-Wolf,Megadeth,rock,Darkness & Spirituality,0.5749779
+912,song_909001d139a8a465590773ea,No Good In Goodbye,The Script,rock,Loss & Emotional Connection,0.5750383
+1025,song_a446e6a471bbe21829a84e68,Just Another Star,Bullet for My Valentine,rock,Unassigned,0.57511824
+384,song_421af6a0ed5cf0aa79ff064e,If You Dont Know Me By Now Live,Patti LaBelle,r&b,Nightlife & Social Energy,0.5751769
+181,song_1ef36fc8fa8e9b734673268c,World of Lies,At the Gates,rock,Darkness & Spirituality,0.5752224
+898,song_8ea0d0e6a0588d0db7a0dd22,Queen Of Memphis,Confederate Railroad,country,Desire & Attachment,0.5753291
+130,song_14c59c67bbccda235a0ddbe7,Insane,Mercyful Fate,pop,Darkness & Spirituality,0.5754706
+97,song_0f48d23c74a9181b7082b446,You Got No Right,Velvet Revolver,pop,Unassigned,0.5756442
+168,song_1aa28cf6a6ddaf679ae0a422,Insomnia,Faithless,hip-hop,Unassigned,0.57584286
+1473,song_ec87c9f3785824d2147e6569,Diadems,Megadeth,rock,Darkness & Spirituality,0.576182
+1196,song_be52fb83318c3f9b6a39fa61,Change My Ways,Antiskeptic,rock,Life & Freedom,0.57622415
+1178,song_ba8615dddebf7f6b515c7f3c,Paradise,Sade,r&b,Unassigned,0.5762482
+459,song_4c2de2633bb649963465afcf,Without You,Vince Gill,country,Unassigned,0.5762927
+393,song_4323917589728244ee30239e,Shake,Otis Redding,r&b,Rap Culture & Expression,0.5764982
+476,song_4d5f553aab2242de7cbbe916,Wild Wild Water,Modern Talking,pop,Unassigned,0.5765995
+994,song_9f477b68ff34a01df68b6db4,I Wish,Skee-Lo,hip-hop,Unassigned,0.5766467
+1428,song_e5ffbc11e3a79622e11653b9,455 Rocket,Kathy Mattea,pop,Rap Culture & Expression,0.5768089
+465,song_4c998fece9bb8c2e3f28fc8b,Wanted,Alan Jackson,country,Unassigned,0.57691884
+157,song_1909ae88c031e991db86bb26,Running Away,Maze featuring Frankie Beverly,r&b,Unassigned,0.5770012
+1282,song_cc1765d527f05db874690df8,The Good Stuff,Kenny Chesney,country,Unassigned,0.5770408
+150,song_179d4282df533f6b9210de35,Beware of Darkness,Sheryl Crow,country,Darkness & Spirituality,0.57726467
+170,song_1b32c04c2b5466a6e08f3ac0,Buried Alive,Otep,rock,Darkness & Spirituality,0.5772935
+1285,song_cd17f9f072854a31bfd39083,Songs Like This,Carrie Underwood,country,Unassigned,0.57748157
+407,song_44e32f67b6ea3832c2c14290,Tennessee,Sugarland,country,Turbulent Relationships,0.57751876
+626,song_6609fc7eab25e479686267bc,Nightrider,Electric Light Orchestra,rock,Unassigned,0.5777214
+203,song_231d05cffad8d5646868f058,New York Rio Tokyo,Trio Rio,pop,Nightlife & Social Energy,0.5777607
+696,song_705ab8cff4f8d4ff9ac973fb,How Can I Leave You Again,John Denver,pop,Life & Freedom,0.57779086
+1023,song_a3f69c3760b424b04f550ff2,Black Helicopters,Non Phixion,hip-hop,Rap Culture & Expression,0.5781757
+457,song_4bf77448ab57bba59f601c9c,Every Baby,The Kelly Family,pop,Romantic Attraction,0.57841647
+1036,song_a625e04ed231ccaf7a647021,Where the Sidewalk Ends,George Strait,country,Unassigned,0.5789522
+377,song_40c7c5c6e88f381655224905,Lady of the Dancing Water Alternate Take,King Crimson,rock,Unassigned,0.57926273
+1590,song_ff17e3f081f749d2546d61eb,Keep On Movin,Soul II Soul,r&b,Unassigned,0.57947874
+1252,song_c769ac6e1c3396040dbdea21,Tough enough radio edit,Vanilla Ninja,pop,Desire & Attachment,0.57996684
+68,song_0ae75671777fdce3da5d1e64,Bring On The Rain,Jo Dee Messina,country,Unassigned,0.57998145
+1043,song_a7a7d03fb2accf5bba32b099,Big City Life,Mattafix,hip-hop,Struggle & Ambition,0.5800406
+680,song_6e599d22c731a2c3b1b5e75b,Men in Black,Will Smith,hip-hop,Rap Culture & Expression,0.5801066
+263,song_2e5988dfcd7f0fea3e146bb7,Someday Soon,Judy Collins,country,Family & Generations,0.5801373
+347,song_3bfe3ce1781ab2c5d03d30a2,Part of Me,Tool,rock,Unassigned,0.5802048
+548,song_589208aa3312c0d59fa34f0c,Moth Into Flame,Metallica,rock,Struggle & Ambition,0.58038247
+207,song_237f8d17db1f6f86451a35f2,Children of the Sea,Black Sabbath,rock,Darkness & Spirituality,0.58039504
+564,song_5a34060e814072a8375e1899,Doesnt Remind Me,Audioslave,rock,Struggle & Ambition,0.5805275
+1440,song_e761c45e3234549d92fcc466,When It Comes to You,John Anderson,country,Turbulent Relationships,0.58059734
+74,song_0bc4d0657711c3b71cd86036,Cool Change,Little River Band,rock,Unassigned,0.58084434
+103,song_0ff3a6f6e7219fa336c59083,Whenever You Come Around,Vince Gill,country,Unassigned,0.5810213
+527,song_55f82740121321023a0b7034,Im So Glad That Im a Woman,Love Unlimited,r&b,Unassigned,0.5812359
+191,song_20da21d252476013334cc1a0,Now I Know,Pennywise,pop,Struggle & Ambition,0.58127266
+1329,song_d5114b8cc372b8a729079edf,The Fly,U2,rock,Unassigned,0.58137953
+535,song_56c42b0ebe958c4a4ee3fa95,The Blessed Dead,Nile,rock,Darkness & Spirituality,0.58142173
+808,song_80e34011ddc995f72acc20b2,Fade Into You,Mazzy Star,rock,Heartbreak & Longing,0.58143103
+1075,song_ac4dd1926e289c2e3724ce3d,Time Marches On,Tracy Lawrence,country,Unassigned,0.5816032
+1482,song_ed63c3294baa1a5415147c7c,Play Me,Neil Diamond,rock,Unassigned,0.581679
+1071,song_ab5871dfeea908e99e504cf6,The Chance,Helloween,rock,Unassigned,0.5817713
+1464,song_eb2c7fdd567210323951280e,Suds in the Bucket,Sara Evans,country,Unassigned,0.5819861
+1363,song_da7b4134f76dc4b2b360e125,Taking a Chance on Love,Renee Olstead,pop,Turbulent Relationships,0.58218706
+820,song_834b00709ac925483fd0edfa,Angel,Chaka Khan,r&b,Unassigned,0.58243954
+1435,song_e6ddfbf71505ca2aa6878249,For My Lover,Tracy Chapman,r&b,Unassigned,0.5826021
+278,song_30ad7aeb6cbcf22043a38174,The Joker,Twiztid,hip-hop,Rap Culture & Expression,0.58267653
+210,song_2432d1962d6f7d739ba9d2e0,Runnin Behind,Tracy Lawrence,country,Struggle & Ambition,0.5827763
+1037,song_a63a313ef38458cb0eb90639,Touch Me,Willie Nelson,country,Heartbreak & Longing,0.582818
+1354,song_d92271caba0ec878cc49766b,Over You,Miranda Lambert,country,Unassigned,0.5828346
+135,song_15972ae9bfaafb32d43e7a95,Into the West,Annie Lennox,pop,Darkness & Spirituality,0.58294606
+907,song_903ff2d1975a90f93a0725b7,Papa,Prince,r&b,Family & Generations,0.5831567
+506,song_53d479f9fa46436c6cf2da00,Headless Cross,Black Sabbath,rock,Darkness & Spirituality,0.5832263
+1102,song_afaab767e812daa9c277c9c6,Fairground,Simply Red,pop,Unassigned,0.5832796
+15,song_02cdcd1eaa924e7aeb2fdc32,Im Qualified To Satisfy You,Barry White,r&b,Romantic Attraction,0.58331287
+1250,song_c71a525820ea75d487d922f5,Hand in Hand,KOREANA,pop,Life & Freedom,0.5834007
+223,song_2725ef85d744e812cc43768e,First Date edit version,Danko Jones,rock,Unassigned,0.58341885
+118,song_1370658f87eb64669cf00af2,Limbo Rock,Chubby Checker,rock,Rap Culture & Expression,0.58347005
+694,song_70336b361ff87d3d764dce28,21 Days,blink-182,rock,Turbulent Relationships,0.58367294
+933,song_93f3279b80a47367e5a12647,Except for Monday,Lorrie Morgan,country,Unassigned,0.5838425
+471,song_4cfc1712f6f56072c075a8b7,Two Doors Down,Dwight Yoakam,country,Unassigned,0.58393276
+1210,song_c04a9bfc2859601e60dd0ead,Scream,Misfits,rock,Unassigned,0.5840453
+172,song_1b7071fa4553e54fd9278114,Take a Letter Maria,R.B. Greaves,r&b,Unassigned,0.58433604
+480,song_4e270710fe7c87ab5b843b91,Redemption Song,Wyclef Jean,hip-hop,Unassigned,0.58434623
+1103,song_afb1b4931ae920757681ab94,I Dont Need Your Rockin Chair,George Jones,country,Nightlife & Social Energy,0.58462584
+1006,song_a0da758dfe3ad106ee7b2f68,To Be or Not to Be The Hitler Rap,Mel Brooks,hip-hop,Rap Culture & Expression,0.58486426
+50,song_0943801dc4675139d8ed4fdb,I Will Lead You,Filter,rock,Unassigned,0.5849539
+727,song_75d7363262f4cb61902338e1,Diary of a Working Man,Blackfoot,rock,Unassigned,0.5849969
+1021,song_a369c218fed0208d77bbc96c,Welcome To Tomorrow,Snap!,pop,Unassigned,0.5851498
+141,song_166885d23f89906b2c07c614,I Dont Think That Man Should Sleep Alone,Ray Parker Jr.,r&b,Romantic Attraction,0.5851762
+721,song_74c6c4adc28ea460f35fce3c,When We Were the New Boys,Rod Stewart,pop,Unassigned,0.5853031
+705,song_7201b458cc5d10a62ebe807a,Stop Living the Lie,David Sneddon,pop,Unassigned,0.5856075
+1477,song_ecdce32e073f2e0013ce65d7,Goddamn Electric,Pantera,rock,Struggle & Ambition,0.5860644
+1325,song_d4cacf682b9ae615070265ce,That Ol Wind,Garth Brooks,country,Unassigned,0.5862502
+1174,song_ba528d6fc68bd6c080dad1df,One Bourbon One Scotch One Beer,John Lee Hooker,r&b,Rap Culture & Expression,0.5863097
+11,song_02865c3da258271ddaea237b,I Stab People,Insane Clown Posse,hip-hop,Rap Culture & Expression,0.5863425
+1343,song_d7d8917dfbf607aac7ce9d5b,I Wanna Be Your Dog Live,Iggy Pop,pop,Romantic Attraction,0.5864881
+1060,song_aa3eb6c880996aa199f1a9d2,Cause I Said So,Ne-Yo,hip-hop,Unassigned,0.58676803
+1131,song_b3fd4ed8cc6ca95182a6665f,Rock the Beat,LMFAO,hip-hop,Rap Culture & Expression,0.5868368
+1275,song_ca6f1c63e18db206c01be6db,Will You Still Love Me Tomorrow?,Lorrie Morgan,country,Love & Devotion,0.5870634
+1330,song_d53b38941908dfec390179f3,Forsaken,Within Temptation,rock,Life & Freedom,0.58719397
+472,song_4d063889607d9a889a50e508,Memory,Dead to Fall,pop,Unassigned,0.5871987
+211,song_243538f527c72b66a6c6062a,Dig Up Her Bones,Misfits,rock,Darkness & Spirituality,0.5878588
+973,song_9c2eb65b2b00e5192a6c9859,Try Again,Aaliyah,r&b,Unassigned,0.58810455
+1529,song_f592101c6415bf77da38f56f,Check Yes or No,George Strait,country,Turbulent Relationships,0.58838785
+673,song_6d19a22f04b7f3e590fcd064,Write This Down,George Strait,country,Unassigned,0.5884946
+524,song_55da39679d30c94ffa061160,The Dance,Garth Brooks,country,Unassigned,0.58877295
+996,song_9f4f5b5be7718aac876fba83,This Old Guitar,John Denver,country,Unassigned,0.58900553
+70,song_0b2297ae153c852285b1e774,I Quit,Vince Gill,country,Turbulent Relationships,0.58913034
+382,song_41e5d9b86f8ae1715b3341bd,No Hard Feelings,Bloodhound Gang,hip-hop,Rap Culture & Expression,0.58964944
+1140,song_b56adbeffbb45c4ee513262b,Listen to What the Man Said,Paul McCartney,pop,Unassigned,0.589826
+429,song_48dae5cafda76afc56e5598c,My Foolish Heart,Rod Stewart,pop,Unassigned,0.5898763
+33,song_063355fe68127440f5610f8a,The Blue Channel,Taking Back Sunday,rock,Turbulent Relationships,0.59011656
+823,song_8376520469ae4da8af137d84,Man Overboard,blink-182,rock,Unassigned,0.59015894
+1089,song_adb8a6c0d344ec6f1a11853b,Good Morning Beautiful,Steve Holy,country,Romantic Attraction,0.5901998
+1384,song_ddb4c53ab8d99454e69f765b,There Goes My Everything,George Jones,country,Loss & Emotional Connection,0.59026074
+807,song_80e326345ae9dbbb2c229bc2,Yes,Chad Brock,country,Turbulent Relationships,0.5904054
+1009,song_a0ecf6983edc75c5200c8f74,7 Days,Craig David,r&b,Turbulent Relationships,0.5905226
+660,song_6b83405668dbaceef023c380,Plastic Saddle,Nat Stuckey,country,Unassigned,0.5906025
+1347,song_d80ebf018d49c49cba3227d9,Heaven Knows Demo,Rise Against,pop,Darkness & Spirituality,0.59076136
+769,song_7c4cb411f61b81ea1d9c142c,Kansas City,Wilbert Harrison,r&b,Nightlife & Social Energy,0.5908581
+1483,song_ed7b0ffdfbe4b5e43e781753,Im a Fool to Want You,Frank Sinatra,pop,Heartbreak & Longing,0.5910854
+751,song_78e2773c7547c4bf944e62ed,Oh Lonesome Me,Don Gibson,country,Unassigned,0.59109557
+1401,song_e0798b0fe46d67a7c7576758,Crash Boom Bang,Roxette,pop,Turbulent Relationships,0.59117395
+1453,song_e92a41514e44e44a292172fb,Pray for Forgiveness,Alicia Keys,r&b,Life & Freedom,0.5913024
+768,song_7c1ef93c8a942015fbffbe63,Snowblind,Black Sabbath,rock,Struggle & Ambition,0.59154755
+582,song_5dbddef80fd9c48c9fc89b5b,I See the Want to in Your Eyes,Conway Twitty,country,Unassigned,0.5917252
+436,song_49eaac66f519a6c00c29f2d6,What If I Stumble?,DC Talk,hip-hop,Life & Freedom,0.59173405
+1142,song_b5b5003b9a8174b039667035,Intergalactic,Beastie Boys,hip-hop,Rap Culture & Expression,0.59182364
+268,song_2f2407113f2bddfb72f51feb,Built to Last,Sick of It All,pop,Life & Freedom,0.591895
+1426,song_e5d91e5328505b871837dacb,Its Five OClock Somewhere,Alan Jackson,country,Unassigned,0.59193647
+617,song_6432c52649047e95b01a1789,U,Pearl Jam,rock,Turbulent Relationships,0.5919415
+946,song_97c333b750707eb9f93bde09,The Baby,Blake Shelton,country,Family & Generations,0.591993
+108,song_114e2977b0b7b43a91527cbd,Yesterday When I Was Mad,Pet Shop Boys,pop,Desire & Attachment,0.59207106
+133,song_1517f2f24070feaaa5a6c84f,Psycho Holiday Demo,Pantera,rock,Life & Freedom,0.5920939
+1344,song_d7e6ad80717feba5a13bc656,The World Is A Ghetto,War,hip-hop,Unassigned,0.59212995
+633,song_678d23727773c30203a55d98,Burning Hell,Tom Jones,pop,Struggle & Ambition,0.5924829
+398,song_43f1a98ce55036ff156617ee,When a Man Loves a Woman,Percy Sledge,r&b,Unassigned,0.5924897
+1446,song_e840878960c2633c56688247,Lucky Man,The Verve,rock,Unassigned,0.5925182
+917,song_918c7c557db68a2ac75e7cc8,Train on a Track,Kelly Rowland,rock,Unassigned,0.592608
+128,song_147e977dfea937f6e807a732,Rehab,Amy Winehouse,r&b,Rap Culture & Expression,0.5927044
+59,song_09b99fbd25dddc51abfe6070,Throughout Your Years,Kurtis Blow,hip-hop,Unassigned,0.59277284
+1406,song_e228e8fa3fd7cc7f0549be9e,Peggy Sue,Buddy Holly,country,Romantic Attraction,0.5928789
+943,song_975758d0b8d2aa3f49157e6f,Without You Im Nothing,Placebo,rock,Unassigned,0.5929606
+1122,song_b24f54877f20b12d4c2f62fd,Wax Museum,Insane Clown Posse,hip-hop,Rap Culture & Expression,0.5930823
+71,song_0b3aacddf701b92302fb77ba,Everybodys Somebodys Fool,Connie Francis,pop,Unassigned,0.5932704
+224,song_2808f528aa49a983d340a4cb,China Doll,Slim Whitman,country,Unassigned,0.59334683
+786,song_7ec59b341c527d34cbe6b689,All Alone Am I,Brenda Lee,country,Loss & Emotional Connection,0.59367263
+1233,song_c47104fa70a7aa885b05f24e,My Cherie Amour,Stevie Wonder,r&b,Romantic Attraction,0.5937252
+151,song_17c58c590228ae50ebc49977,Is Your Love Big Enough?,Lianne La Havas,r&b,Turbulent Relationships,0.5939473
+531,song_567ed834ca861fa19db8febc,Trouble,Iggy Azalea,hip-hop,Desire & Attachment,0.59401715
+602,song_60c5141b3b14fbd672fee71e,Boogie Down,Al Jarreau,r&b,Rap Culture & Expression,0.5942856
+1241,song_c5effe4b822c022cd4c1fd37,Foolish Pride,Travis Tritt,country,Unassigned,0.59441245
+449,song_4b5ed22ea064b504e34621b5,Lolene,Marty Robbins,country,Unassigned,0.5945219
+219,song_265ee1cb07aefa3b98674bf8,I Wanna Be Your Dog,Iggy Pop,rock,Romantic Attraction,0.594819
+1240,song_c5a91abcc60f6f2dc895a5df,Tell Mama,Etta James,hip-hop,Family & Generations,0.5950842
+1001,song_a009d92338893548499606f5,Redneck Woman,Gretchen Wilson,country,Rap Culture & Expression,0.59534967
+437,song_4a0578b767214a79fd332676,Hallowed Whores,Crionics,pop,Darkness & Spirituality,0.5953869
+372,song_4083d3ab4535e0eb025abd6a,Life aint gonna wait,Donots,pop,Unassigned,0.5954164
+1400,song_e06488b5663d723cfd14ba4a,Soul Serenade,Aretha Franklin,r&b,Unassigned,0.59561116
+648,song_697bfdab1d960d7287add28d,Backwards Acoustic,Rascal Flatts,country,Unassigned,0.5956537
+1452,song_e90b7a60c766a8a462df73c0,Everyone I Love Is Dead,Type O Negative,rock,Life & Freedom,0.5956921
+593,song_5f1c33132e7d0b0029dece00,I Can See Clearly Now,Johnny Nash,pop,Unassigned,0.59575903
+776,song_7d3112fcc2a5f654c723f816,Insomnia - Original Mix Radio Edit,Faithless,hip-hop,Unassigned,0.59658587
+710,song_72ca3e6e4fea9a72eed11731,True To Myself Live,Ziggy Marley,hip-hop,Unassigned,0.5965892
+1521,song_f433ca9adfda4be1b8ae593c,A Fire In Babylon,Shadows Fall,rock,Darkness & Spirituality,0.59659696
+998,song_9f972757b82491570e1eb577,In the Real World,Roy Orbison,pop,Life & Freedom,0.59677356
+919,song_91ef6bee65d8e15e3587d0d5,Good Is Good,Sheryl Crow,country,Life & Freedom,0.5967883
+153,song_17d849d46d6f9b45e4e81e6a,Never Be the Same Again,Melanie C,hip-hop,Unassigned,0.59694
+698,song_709724eba819ab40dac3f581,Tennessee Waltz,Roy Acuff,country,Unassigned,0.5970653
+824,song_8377f8274d4c1bb1bc7bc2be,Marry the Night,Lady Gaga,pop,Nightlife & Social Energy,0.59707814
+498,song_5240841f05f77ad838d23023,Wicked Dreams,Elton John,rock,Unassigned,0.5973088
+876,song_8b760280dd43dbce65408218,The Girl Is Mine,Michael Jackson,pop,Unassigned,0.59750456
+1442,song_e7c09e743a952af34170c7cf,Tennessee Waltz,Patti Page,country,Unassigned,0.5975992
+864,song_8a54185dedc4dd2df33e89b8,The Clarion Call,Falconer,rock,Darkness & Spirituality,0.5976837
+1277,song_caf5d10b903103273f6066a1,Are You Gonna Kiss Me or Not,Thompson Square,country,Unassigned,0.59801584
+968,song_9b967a43a781a6719c736c5f,I Got Lucky,Elvis Presley,country,Unassigned,0.5981153
+82,song_0d0ff2ec7de21906e6c2856e,Stranded,Rainbow,rock,Loss & Emotional Connection,0.59823334
+826,song_83986d71583177df61ba2dd4,Witching Hour,Slayer,pop,Darkness & Spirituality,0.5982477
+202,song_23181b1f7f5e484960b72826,Demons Of The Night,Demoniac,pop,Darkness & Spirituality,0.5984308
+1106,song_b03ef3bb069c2a95456bb55c,Rocky Top,Dolly Parton,country,Unassigned,0.598917
+225,song_2810c1115e7a4258483e3688,Selfsufficient Snake,Urban Dance Squad,pop,Unassigned,0.59919727
+1032,song_a5c12188a13370ca6ad7c1bb,Tennessee,Arrested Development,hip-hop,Unassigned,0.5992829
+554,song_595369e019290e36a0a3bb50,Burning Down the House,Talking Heads,rock,Struggle & Ambition,0.599481
+980,song_9d882db2f4014d1e42928e40,Stay Awhile,The Bells,pop,Romantic Attraction,0.5994959
+902,song_8f64d8982de499e05a6e1f56,Youve Changed,Diana Ross,r&b,Unassigned,0.599574
+122,song_13fb4398c402cff7ae815f75,Pink Maggit,Deftones,rock,Rap Culture & Expression,0.59970707
+1388,song_de65d5254d9d9a7eb09ea54d,The Race Is On,Sawyer Brown,country,Turbulent Relationships,0.599809
+205,song_23685eea260ad9e05e740cdd,Chicken Huntin,Insane Clown Posse,hip-hop,Rap Culture & Expression,0.5999006
+970,song_9bbae3d90dcfd9d3baa81ace,Rookie of the Year,Funeral for a Friend,rock,Loss & Emotional Connection,0.60022277
+835,song_86402c704b8b1b0cfd0731fb,Frankie And Johnny,Elvis Presley,country,Desire & Attachment,0.600407
+102,song_0fea05873fa56994091f5b61,Boogie On Reggae Woman,Stevie Wonder,r&b,Rap Culture & Expression,0.6004817
+124,song_14528062959bceff5caf54f3,Songbird,Oasis,rock,Unassigned,0.6010892
+1318,song_d3ba05a1dea92f0834cdcfe7,Boondocks,Little Big Town,country,Unassigned,0.601236
+1313,song_d29bdbd1f110f5e01f6c19a6,Feel Like Makin Love,Roberta Flack,r&b,Unassigned,0.6012477
+1548,song_f94636cc27f1276b1c6c2300,You  I,One Direction,pop,Unassigned,0.60134304
+343,song_3b3e2ab109d2e74528ea5bd7,Guerrilla Radio,Rage Against the Machine,rock,Rap Culture & Expression,0.60142916
+1379,song_dd6f327d53decfbe9510d5eb,Words By Heart,Billy Ray Cyrus,country,Unassigned,0.60154
+307,song_342e3e8d35268dc2ab7bf1f8,100000 Years Demo,Kiss,rock,Nightlife & Social Energy,0.6016975
+565,song_5a34378b042c6fb0ac674a0e,Make Me Bad,Korn,rock,Loss & Emotional Connection,0.60182
+1577,song_fdbfdf3ef962daa67cc18b7d,Big Love,Tracy Byrd,country,Heartbreak & Longing,0.6019495
+1303,song_d0254cd6a409cfe6812016c7,Batdance,Prince,r&b,Rap Culture & Expression,0.60196644
+530,song_562ccf2ac3e3de91b405eec6,Fast Car,Tracy Chapman,r&b,Unassigned,0.6020033
+1016,song_a2d7ad41f3959243bafd8caf,Everything That Glitters Is Not Gold,Dan Seals,country,Desire & Attachment,0.6020071
+1332,song_d5f99e49568285190d96f035,Concrete Angel,Martina McBride,country,Darkness & Spirituality,0.60211086
+627,song_6624dafb71f0f875449cd84f,Love on a Two-Way Street,The Moments,r&b,Loss & Emotional Connection,0.6022355
+611,song_6314f9a7692a215c83f79f7d,The Climb,Joe McElderry,pop,Unassigned,0.6022386
+1066,song_ab1b3eef57b66718a7523244,For the First Time,The Script,rock,Turbulent Relationships,0.6028539
+354,song_3e1582f69070b48c810f368f,Another Saturday Night,Sam Cooke,r&b,Desire & Attachment,0.60296166
+545,song_583da25c7cb592b422c8ac3f,Symphony,Clean Bandit,pop,Nightlife & Social Energy,0.60325515
+256,song_2cf2434d67f536b6038535b0,Dakota,Stereophonics,rock,Unassigned,0.6032628
+586,song_5e77adb042b17252081026a2,Destiny,Lenny Kravitz,rock,Life & Freedom,0.6033497
+1201,song_bf1a63eb6e2df2ff394c45ca,Viva Las Vegas,Elvis Presley,country,Unassigned,0.6034277
+1358,song_d9c6394b2cb4afc2c7aa1d7d,Farewell Party,Alan Jackson,country,Unassigned,0.6035092
+1575,song_fd94b81c21354eead1833e1d,How Do I Live,Trisha Yearwood,country,Loss & Emotional Connection,0.6035508
+1499,song_efe316d0a3d20b1326662ef6,Build Me Up Break Me Down,Dream Theater,rock,Loss & Emotional Connection,0.603588
+1095,song_ae5b42a4266c254cb03e8ae2,Good Morning Little Schoolgirl,Johnny Winter,pop,Unassigned,0.6036917
+813,song_81cc53d287a0df11efc18a4a,Dont Believe In Love,Dido,rock,Heartbreak & Longing,0.6038252
+979,song_9d87fa0098b26298c73facdd,Outshined,Soundgarden,rock,Struggle & Ambition,0.60424703
+178,song_1d7f11061cb7fdbb6f41ae15,Fine Weather Day,Siam Shade,pop,Unassigned,0.60429984
+1398,song_dff3a7d709d000ca7783b6e6,The Heat Is On Soundtrack Version,Glenn Frey,rock,Nightlife & Social Energy,0.60442823
+388,song_42a23af74fe6d45b0727989b,Got My Mojo Working,Elvis Presley,country,Nightlife & Social Energy,0.6044353
+1143,song_b5bfab56e538c9e4011a68b6,The Prince,Madness,r&b,Rap Culture & Expression,0.6047368
+63,song_0a37647ff1737e322aa0a5fe,Rock Steady,The Whispers,r&b,Unassigned,0.60500276
+1105,song_b037031a92748dcadc340643,Heretic,Symphony X,rock,Darkness & Spirituality,0.6050468
+332,song_37831424979e15652c0612e6,For All We Know,Shirley Bassey,pop,Love & Devotion,0.60541165
+423,song_4802fca413ae79c451bad35f,Are You Happy Now?,Michelle Branch,pop,Unassigned,0.6054925
+538,song_570f1d777da933ace80a7887,Last Resort,Papa Roach,rock,Life & Freedom,0.6055771
+163,song_19a9ab748d9a7b1a1d0512e3,I Feel For You,Chaka Khan,r&b,Romantic Attraction,0.6056098
+1427,song_e5db69cf2516e0391f652f83,P.S. I Love You,The Beatles,rock,Unassigned,0.605616
+107,song_114b7d41aca3e1fd4b575e4e,Miracle,Whitney Houston,r&b,Loss & Emotional Connection,0.6057426
+497,song_5211e853dea27e0924c6136a,First date - edit,Danko Jones,pop,Unassigned,0.60579985
+1002,song_a06a48567bb9d072da271520,I Just Wanna Live,Good Charlotte,rock,Struggle & Ambition,0.60588205
+2,song_00dce3d6cb9e7b9f0a2d52fc,More More More,Rachel Stevens,pop,Romantic Attraction,0.60595787
+460,song_4c4e9405241e501e1c9fcf4e,Diggin Up Bones,Randy Travis,country,Unassigned,0.60620606
+62,song_0a2646afc28dacafde9e69f1,Cooler Than Me Clean,Mike Posner,hip-hop,Unassigned,0.6062972
+954,song_996aea798ec3fb49b500a4ce,Testify Demo,Rage Against the Machine,hip-hop,Rap Culture & Expression,0.606327
+1423,song_e53857882a1b9de269063f31,Bom Bom,Sam and the Womp,hip-hop,Rap Culture & Expression,0.60636866
+1366,song_daedc7329c42ae8ea9a2a498,On Broadway,The Drifters,r&b,Unassigned,0.6063811
+421,song_47a01e955d9307bab7fb248d,Celebration Day Alternate Mix,Led Zeppelin,rock,Unassigned,0.6063932
+636,song_67dcff4593c1a20230e37f55,The Edge of Glory Live,Lady Gaga,pop,Unassigned,0.6063946
+1231,song_c45abc97ee120831df00b725,Fast As You,Dwight Yoakam,country,Heartbreak & Longing,0.60649526
+9,song_0268a02b006b4a88cfb2d546,Run to You,Whitney Houston,r&b,Unassigned,0.6067799
+747,song_7886ed5c0f10e8ab354357f3,Tight Fittin Jeans,Conway Twitty,country,Unassigned,0.6071052
+855,song_88fe91c7f559aebe4f4c6143,You Are,LeAnn Rimes,pop,Unassigned,0.60714185
+32,song_062f38d1dfb3b35c0428ee53,Let It Snow,Chris Isaak,pop,Romantic Attraction,0.60714996
+771,song_7ca6b793c6c9ee98f94799b0,Feels Like Summer,Childish Gambino,r&b,Unassigned,0.6072144
+1413,song_e38d7195c4564a9cd5960166,Fuck Your God,Deicide,rock,Darkness & Spirituality,0.6072898
+508,song_53fb5a2d01b9ed51ffab6769,...As the Future Repeats Today,In Flames,rock,Life & Freedom,0.6073933
+624,song_6591d18b542edee14f53b6d0,Easy Come Easy Go,George Strait,country,Turbulent Relationships,0.60755706
+754,song_799e55906a772ef6c6c0aefa,Bright Lights Bigger City,CeeLo Green,hip-hop,Nightlife & Social Energy,0.6076275
+272,song_2f6ec3bf700c67566ab37118,Drunken Lullabies,Flogging Molly,rock,Darkness & Spirituality,0.6076677
+791,song_7f2b8d95ddaee5b8c049e14c,Mama,Spice Girls,pop,Romantic Attraction,0.6077799
+1246,song_c66a382e419333fb22349c32,Walk Through This World With Me,George Jones,country,Unassigned,0.6078498
+1346,song_d7f4ddfcb4b9384863d0da57,It Must Be Love,Don Williams,country,Unassigned,0.60804546
+790,song_7f179212327075db3abd1925,Float On,The Floaters,r&b,Unassigned,0.6080717
+1261,song_c846f52881a29218adacd755,Hair,Lady Gaga,pop,Loss & Emotional Connection,0.60822946
+784,song_7e79b006c39d406abe4563d1,You Win My Love,Shania Twain,country,Unassigned,0.6082953
+1117,song_b1d087963848ac383f6de103,The Haunting,Misfits,rock,Darkness & Spirituality,0.60837066
+518,song_5518689adbc77069f581760e,I Like to Move It,Reel 2 Real,hip-hop,Rap Culture & Expression,0.60840124
+1128,song_b320e808c51f48470022b022,Here I Am Live,Bryan Adams,rock,Heartbreak & Longing,0.60865
+1253,song_c77c11f38943ac80c100994f,Where It Hurts,Pain of Salvation,rock,Unassigned,0.60866433
+289,song_31cb5adc93d35dd02a4d37f9,Im Gonna See You,that dog.,pop,Romantic Attraction,0.6087192
+757,song_7a42f1202ed0f0b458722b23,Anytime,Patsy Cline,country,Love & Devotion,0.60878956
+35,song_07358a659a8ae6ea9e06a424,Papa Was a Rollin Stone,The Temptations,r&b,Family & Generations,0.6090663
+868,song_8aa54d498aebc6440e68e06c,Thinking of You,Simply Red,r&b,Nightlife & Social Energy,0.60909075
+220,song_2677cf1c8abf0ce910d939ae,I Love The Way You Love Me,John Michael Montgomery,country,Romantic Attraction,0.60914385
+631,song_6728c3509e56272bb14fddd3,Father and Son,Boyzone,pop,Turbulent Relationships,0.6091501
+717,song_738a5773bb39c38d0a3e8b78,Do I Love You?,Peggy Lee,pop,Unassigned,0.60917366
+1528,song_f55c99c24f9f3c473ebb46fb,Hello Turn Your Radio On,Shakespears Sister,pop,Struggle & Ambition,0.6092118
+383,song_4210a4dc401a9b7f6ed5a445,Dont Tell a Soul,Katatonia,pop,Loss & Emotional Connection,0.6093648
+788,song_7ef7aad6be4217d15501d0ac,All Around the World,Lisa Stansfield,r&b,Unassigned,0.6095609
+235,song_2a552a249cc5c28fe51e0469,Strong Enough,Sheryl Crow,country,Turbulent Relationships,0.60964864
+1238,song_c50d2cb0d4d738028339d8d4,Right to Be Wrong,Joss Stone,r&b,Unassigned,0.60966504
+1369,song_db0f9c137d29e6660a7954b5,Silhouettes Original Radio Edit,Avicii,pop,Life & Freedom,0.60973084
+446,song_4b07426a7d5f85f97e797cd4,Harvester of Sorrow Live,Metallica,rock,Rap Culture & Expression,0.609765
+1166,song_b96400090997c1e3b1c0e49c,Trifixion,Deicide,rock,Darkness & Spirituality,0.61013067
+461,song_4c52d206c242188af6559cf9,Oh Atlanta,Alison Krauss,country,Unassigned,0.6103483
+31,song_06265f810079a35a82573c3e,Honky Tonk Heart,Keith Whitley,country,Rap Culture & Expression,0.6105348
+73,song_0b9030616536f3ca3f492329,What Cha Gonna Do For Me,Chaka Khan,r&b,Desire & Attachment,0.6106888
+775,song_7d114c89c92ffdfb4e0926c7,Yah Mo B There,James Ingram,r&b,Heartbreak & Longing,0.61085653
+1160,song_b89f1f18be9548f0efd1ac41,Blues Stay Away From Me,Delmore Brothers,country,Heartbreak & Longing,0.6109103
+422,song_47ad206f54db699295efc17d,Winner,Pet Shop Boys,pop,Unassigned,0.6109827
+987,song_9e7247f500406cd2dd98ff9a,I Dont Even Know Your Name,Alan Jackson,country,Unassigned,0.61103475
+28,song_0588bf27ed0e487b85869852,Township Rebellion,Rage Against the Machine,hip-hop,Rap Culture & Expression,0.61108404
+420,song_4795dfe9fc6155321c5a72d9,Fearless,Taylor Swift,country,Unassigned,0.6110848
+816,song_82586601724eec874696b8d2,The Rain Supa Dupa Fly,Missy Elliott,hip-hop,Unassigned,0.61109895
+650,song_69c036b1903efb44e3d2e548,Wild Child,Elen Levon,hip-hop,Heartbreak & Longing,0.611099
+83,song_0d7e19288fb5756b24a25444,River Of Tears,Highway 101,pop,Unassigned,0.6111719
+366,song_401ad8f14eee045cd15d9a63,Grey day - remastered,Madness,pop,Unassigned,0.61127627
+1200,song_bedafe5d777c7fbb55ddb483,I Saved the World Today,Eurythmics,pop,Unassigned,0.6116061
+1062,song_aa661cd567ae8e42721229c4,Away From Me,Evanescence,rock,Unassigned,0.61172426
+544,song_57f8dc55d29d613fc6f43b71,Crazy Arms,Patsy Cline,country,Heartbreak & Longing,0.61186755
+547,song_587415030bf75df3f4413433,Cathys Clown,The Everly Brothers,rock,Unassigned,0.61210454
+738,song_76d3cd9da7e66a84d46a6e71,Taxi Driver,Gym Class Heroes,hip-hop,Unassigned,0.61223996
+944,song_977559eb86efffa31e77f155,Kiss The Rain,Billie Myers,r&b,Unassigned,0.6122663
+1113,song_b0ea149708b87ff0700d7c29,Melancholy Holy Martyr,Iced Earth,rock,Unassigned,0.6123928
+1496,song_ef9ae6acb68adf92918b9a5e,Hope,Shaggy,hip-hop,Unassigned,0.612409
+115,song_133848a014e6fe98dfebeb8e,Secrets,Van Halen,rock,Unassigned,0.61249995
+960,song_9a9a41fa950aedff745eb296,It Only Takes a Minute,Tavares,r&b,Turbulent Relationships,0.6126543
+1410,song_e30fa99704e5dce01d9bd5d3,Check Out The Groove Instrumental,Bobby Thurston,r&b,Unassigned,0.6131831
+488,song_4ffecf5ba8fa962863cf39fd,Gangster of Love,"Johnny ""Guitar"" Watson",r&b,Rap Culture & Expression,0.61320037
+1100,song_af6d42cc35edfa8ac430a6c2,Lady - radio edit,Lenny Kravitz,pop,Desire & Attachment,0.6132129
+566,song_5a64b862f120870c67a3deef,Freedom Slaves,Tesla,pop,Rap Culture & Expression,0.61321336
+1458,song_e9f3f1705dff6d615d9eb656,Two Roads,Chris Rea,pop,Unassigned,0.61334765
+137,song_15db20e3c9d9bab57d82e2dc,Somebody Elses Moon,Collin Raye,pop,Love & Devotion,0.6133639
+379,song_4181311e41762fa621dacf18,A Little Less Conversation JXL Radio Edit Remix,Elvis Presley,country,Unassigned,0.61356384
+793,song_7f6896d59944097d58cd72ed,Spit on a Stranger,Pavement,rock,Unassigned,0.6138314
+1534,song_f64c0a124eb4eb5ee83fdcf5,Maximum Satan,Annihilator,rock,Darkness & Spirituality,0.61389506
+896,song_8e4c03b72b5246a428dcbd44,Three Point One Four,Bloodhound Gang,hip-hop,Unassigned,0.6139086
+84,song_0d7f7aab88d19789eb8c7745,Where Is the Love?,Black Eyed Peas,hip-hop,Life & Freedom,0.61394656
+1163,song_b8dd0b1bc2fb42155d11a86b,In the Light,DC Talk,hip-hop,Unassigned,0.6139841
+1351,song_d89a98e3dcd59fc592acd2b2,Cherry Pie,Sade,r&b,Heartbreak & Longing,0.61429894
+1123,song_b280c9b1f92f8bb9dc2e75ef,Help Me Make It Through The Night,Kris Kristofferson,country,Loss & Emotional Connection,0.61434287
+885,song_8cf22dc10af2f7820199faf5,Kiss Me in the Car,John Berry,country,Unassigned,0.6144664
+1407,song_e25298519c735aef2698178e,My Kind of Girl,Collin Raye,hip-hop,Unassigned,0.6145044
+732,song_7682ef563adcf739ff17381c,The Fight Song Live,Marilyn Manson,rock,Rap Culture & Expression,0.61482227
+945,song_97c29537d2e24dc405249e63,Golden Hour,Kacey Musgraves,country,Romantic Attraction,0.6149482
+1228,song_c34699b032e6fe69811d6c39,It Wasnt Me,Shaggy,hip-hop,Turbulent Relationships,0.615041
+932,song_93d863f7dfaa291ff660f8df,Come Early Morning,Don Williams,country,Unassigned,0.61534524
+380,song_41ddce8269ab866ff4e36a30,Rock Steady,Aretha Franklin,r&b,Nightlife & Social Energy,0.6155887
+761,song_7a95fd0dfc3d1843ac23d7f7,A Womans Worth,Alicia Keys,r&b,Unassigned,0.6157304
+233,song_2a163b71493d42e55d5a7ae3,Bet Your Heart On Me,Johnny Lee,country,Turbulent Relationships,0.6158667
+1184,song_bbd64c7b96234ee1294311df,Silly Ho,TLC,hip-hop,Rap Culture & Expression,0.61629075
+394,song_435ca07b8efc7cd7691d98aa,Slip Out the Back,Fort Minor,hip-hop,Unassigned,0.6163988
+975,song_9cb4a7dfbb7a3ecf29d9292f,Trailblazers,HammerFall,rock,Darkness & Spirituality,0.61685145
+850,song_886445dfe8d259cb9abf206b,If You Ever Have Forever In Mind,Vince Gill,country,Unassigned,0.6168775
+290,song_321a2d973ca4e8e33df86377,Girls,Beastie Boys,hip-hop,Unassigned,0.6171753
+599,song_5fdf81edc4b340f3862142c4,You Never Even Called Me By My Name,David Allan Coe,country,Desire & Attachment,0.6171839
+277,song_3093f9a7fe4b2650e2233006,Spanish Guitar,Toni Braxton,r&b,Romantic Attraction,0.61736673
+1323,song_d4817b1f9f4c804cf9c3f142,Slowly But Surely,Elvis Presley,country,Unassigned,0.61736923
+639,song_68602edb7f547aeed290e70b,Here,Pet Shop Boys,pop,Unassigned,0.6173967
+171,song_1b35748207808d71921501f2,Roadhouse Blues,The Doors,rock,Unassigned,0.61741483
+1472,song_ec5ea3b4c70a8cbf2f3f17f9,There Goes My Baby,Charlie Wilson,hip-hop,Unassigned,0.6176735
+536,song_56d600d4de8c9f30842052d2,Save Room,John Legend,r&b,Unassigned,0.61772525
+344,song_3bce421030ec339aac91d7b8,Has Anyone Ever Written Anything for You?,Stevie Nicks,rock,Loss & Emotional Connection,0.61809903
+241,song_2b8c171e3648570d0b8e4523,Return of the Mack,Mark Morrison,r&b,Unassigned,0.61811155
+417,song_473fcc9653712187a6c6a85a,Everybody Wants Some Live,Van Halen,rock,Rap Culture & Expression,0.61822015
+1225,song_c2fe04be121e903b3f7886e8,Everybody,DJ Bobo,hip-hop,Rap Culture & Expression,0.6183658
+700,song_7109ce88dee3d4823703ce58,San Francisco Youve Got Me,Village People,r&b,Nightlife & Social Energy,0.6184809
+1516,song_f3cc922a9f6c6804a909f1a5,Big Machine,Velvet Revolver,rock,Rap Culture & Expression,0.61861694
+542,song_57cfa2ab1f3aa5260d81a79b,Whats New Pussycat?,Burt Bacharach,pop,Nightlife & Social Energy,0.6187913
+308,song_343972fdadc2802308d6b7ea,Stressed Out,twenty one pilots,hip-hop,Unassigned,0.61895126
+513,song_54d67e13ec402ff75a902e66,The Rivalry,Running Wild,rock,Darkness & Spirituality,0.61940324
+740,song_772706826cb3bd987d9884c9,If Youre Reading This,Tim McGraw,country,Unassigned,0.6195011
+1251,song_c72aca70c280620a552c2ce6,Another Day In Paradise,Brandy,r&b,Unassigned,0.6195265
+109,song_11c675bff8162e8c640e362d,Who I Am Hates Who Ive Been,Relient K,rock,Unassigned,0.61980486
+1364,song_da80e9840c73866fa3fae453,This Time,Sawyer Brown,country,Heartbreak & Longing,0.6199179
+305,song_3403b665c57789a984f4e1bb,Miami,Will Smith,hip-hop,Unassigned,0.619923
+798,song_7f8494a4cf6b9c4797fb46ad,Sinners Swing,Van Halen,rock,Struggle & Ambition,0.62017
+182,song_1ef4dd5abe17c6bb89474fc8,At Last,Aretha Franklin,r&b,Unassigned,0.62031555
+1429,song_e63efc107f75e8f51340b7b5,Solace of the Shadows,Limbonic Art,pop,Darkness & Spirituality,0.6203741
+1554,song_fa10767981e0fc58322773b3,Understatement,New Found Glory,rock,Unassigned,0.62056917
+799,song_7f88f46d9c11a8c5891a8ad0,Back To Black Original Demo,Amy Winehouse,r&b,Turbulent Relationships,0.6206107
+1137,song_b4aef6d4e2ea717d55dc8ccc,Aint No Sunshine,Bill Withers,r&b,Loss & Emotional Connection,0.62067914
+984,song_9e3a58bdfba8f2decba5001d,One Night,Elvis Presley,rock,Love & Devotion,0.6208273
+1222,song_c2d3746de9dce82d5a525048,Some Old Side Road,Keith Whitley,country,Unassigned,0.62084234
+1468,song_eb72e70381b54898fd505ea1,Domino Live,Genesis,rock,Unassigned,0.6208434
+753,song_7949af3abe877a91486ff604,Sabotage,Beastie Boys,hip-hop,Rap Culture & Expression,0.6208548
+200,song_22abb7d3ec3ae7c21f9d2cd3,Not Enough Whiskey,Kiefer Sutherland,country,Unassigned,0.6208799
+311,song_34930d4ad6aaf95f3d3533bf,Swing Life Away,Rise Against,hip-hop,Unassigned,0.6213182
+341,song_3a7d92cac5312e222e7fa80a,Nans Song,Robbie Williams,pop,Loss & Emotional Connection,0.62139153
+550,song_58f756e6639b3aa541d47af4,Michael,Franz Ferdinand,rock,Unassigned,0.62153995
+100,song_0fa8e3a4513f3d4d17577bdc,Who Youd Be Today,Kenny Chesney,country,Unassigned,0.62159485
+695,song_70511a6a8d981f89dbee6819,Cant Live Without You,Scorpions,rock,Unassigned,0.62172604
+434,song_4959a1412ca35ac3857f7c65,Cant Get the Best of Me,Cypress Hill,hip-hop,Unassigned,0.62178195
+1319,song_d3d07e948b93ab73cad57385,Fools Paradise,Buddy Holly,country,Unassigned,0.6219393
+1004,song_a098e6612e54c217b2fe981d,Purple Haze Live,Jimi Hendrix,pop,Unassigned,0.62227887
+635,song_67d957c14516687b895d6f0a,Twilight,Cover Drive,r&b,Romantic Attraction,0.6224736
+240,song_2b7a9cd9b5d9ba412872f19f,Bullet Proof Soul,Sade,r&b,Turbulent Relationships,0.6224763
+1457,song_e9dcaf2e11d86d7dd427b356,Ride the Wild Wind,Queen,rock,Unassigned,0.622479
+1206,song_bfd06f821dc384964dbe54a9,Prayin,Plan B,hip-hop,Loss & Emotional Connection,0.62252223
+1489,song_ee9f7f8f3eb352d2ff8390e9,Caught Up in the Country,Rodney Atkins,country,Unassigned,0.6225344
+1305,song_d05fb224013894170b4b6a0a,Rescue Me,Fontella Bass,pop,Romantic Attraction,0.6226464
+282,song_3108a6cc62fecbc9ed2f44ed,My Way,Aaron Pritchett,country,Unassigned,0.62289685
+995,song_9f4d1d6372e414fa44a8c74b,Get Me Outta Here,Jet,rock,Rap Culture & Expression,0.62305117
+638,song_6839787bb9c9150e3322b495,Like the Angel Demo,Rise Against,pop,Unassigned,0.6231502
+342,song_3a82f7cf579ec41658bdce4a,Skin o My Teeth,Megadeth,rock,Loss & Emotional Connection,0.6233214
+528,song_560b6bcc1cbc93e10db7dda2,Dont Stop the Dance live,Bryan Ferry,pop,Nightlife & Social Energy,0.62366605
+314,song_34ebffd70ba6467c841fcf31,Love or Let Me Be Lonely,The Friends of Distinction,r&b,Unassigned,0.6237362
+1175,song_ba6705fc802a4594203455e2,I Will Believe,Oasis,rock,Life & Freedom,0.6238742
+487,song_4fa72fdc76bb5ad1aa7ceac9,Show and Tell,Al Wilson,r&b,Romantic Attraction,0.6240509
+1456,song_e9b677fa5720d5c4fdbed3a9,You Dont Fool Me,Queen,rock,Nightlife & Social Energy,0.6240879
+678,song_6e18af447fa4d56a4c32d753,A Scattered Me,Evergrey,pop,Darkness & Spirituality,0.6243334
+1309,song_d177a229f76fcd2d0b23e7f0,Im Every Woman,Chaka Khan,r&b,Unassigned,0.62436354
+1539,song_f774b2c95c2bc7c94bcf6e7c,Saturday Night,Suede,rock,Nightlife & Social Energy,0.6244345
+455,song_4bc036dd727a3a8a955c9f08,Bimbo,Jim Reeves,country,Unassigned,0.624692
+1292,song_ce23ef18c255cb6025cfb29c,Change,Daniel Merriweather & Wale,hip-hop,Struggle & Ambition,0.6247778
+953,song_98f7c0593c33651ec3676181,Heart of Steel,Manowar,rock,Darkness & Spirituality,0.6250732
+285,song_3159bd1523f14d34b97c050f,Good Night,The Beatles,pop,Romantic Attraction,0.6254686
+481,song_4e38936721b5f3e16b010b00,Forget My Name,Danko Jones,pop,Desire & Attachment,0.6254773
+1144,song_b62a0b7bf07b8736c16dd37f,I Miss A Lot Of Trains,Tom T. Hall,country,Unassigned,0.62569094
+720,song_742fd34afa24887a2a733bf1,Holes,Passenger,rock,Unassigned,0.6257187
+467,song_4cc28203ae5b5e1bc6196b2b,99 Ways to Die,Megadeth,rock,Struggle & Ambition,0.6258977
+1104,song_b031922825a0aacce6e20d11,Im Not In Love,Will to Power,pop,Heartbreak & Longing,0.6260358
+1560,song_fb6843c7b93759a6b90a474a,I Feel Loved,Depeche Mode,pop,Darkness & Spirituality,0.6260549
+1314,song_d2f6f65039c056cb5b86daea,Hello,Sugarland,country,Life & Freedom,0.6262535
+909,song_906bb8e8462ee26fd24302e5,In My Time of Need,Opeth,rock,Life & Freedom,0.626388
+718,song_73c1a1b5633111ea7d4bdd3e,Cry In Shame,Johnny Diesel And The Injectors,pop,Unassigned,0.62659556
+1335,song_d622c8fa47f3a8720e116c23,In your eyes - remastered,George Benson,pop,Unassigned,0.6266493
+37,song_0791ea97653d7dd891710646,In Search for I,In Flames,rock,Unassigned,0.6267198
+42,song_080caca7c0f0da30c4f4d9c0,Land of Confusion Live,Genesis,rock,Unassigned,0.6268344
+1381,song_dd8feb80a650f8513a233fb6,I Dont Care if Tomorrow Never Comes,Hank Williams,country,Loss & Emotional Connection,0.62687254
+1304,song_d05e6875d8e8fbd3d6660b87,Hounds of Love,Kate Bush,pop,Unassigned,0.62758446
+1512,song_f2b8a9a0f1cf9b0923d19d7c,I Wont Leave You Lonely,Shania Twain,country,Romantic Attraction,0.6277488
+1268,song_c96807516735ffc0f42d8b17,I Came as a Rat,Modest Mouse,rock,Nightlife & Social Energy,0.6277573
+486,song_4f66e58db026e374a231c3e2,First Time,Finger Eleven,pop,Unassigned,0.6279577
+683,song_6ec61fd9b3ac7f2c12f24ce4,Learning to Live Again,Garth Brooks,country,Unassigned,0.62810767
+1300,song_cf5476e0449e5993db5216b0,Born To Boogie,Hank Williams Jr.,country,Unassigned,0.62815887
+1059,song_aa12fbfa4932acf5bd1c3b41,Cheapskate,Supergrass,rock,Unassigned,0.6283947
+742,song_778231e960462faeda78f810,Back When,Tim McGraw,country,Rap Culture & Expression,0.6284365
+1232,song_c45cecb9fe830f9f63524e9a,Shout It Out Loud Live,Kiss,rock,Rap Culture & Expression,0.62849134
+30,song_0600a3ea3ad002d17ff741fe,Not One Truth,Hatebreed,rock,Darkness & Spirituality,0.628511
+60,song_09e837033a357c5f5baa2a5f,Societys Child,Janis Ian,rock,Family & Generations,0.6286061
+1136,song_b4981184e87af68d1694296b,Mamas Song,Carrie Underwood,country,Family & Generations,0.62867
+1591,song_ff3bbed3ec2ce7c2047271ff,Black Cat,Janet Jackson,r&b,Unassigned,0.62896734
+579,song_5d88433c8f8b069f40d2db9d,Alas My Love,DC Talk,hip-hop,Darkness & Spirituality,0.62914616
+1405,song_e1fe796c5e40fea88c8948dd,Black Country Woman,Led Zeppelin,rock,Unassigned,0.62914836
+286,song_31ac1cefcbcaa3bd50d5a5c7,No Doubt About It,Neal McCoy,country,Turbulent Relationships,0.6293
+183,song_1f3b82fe6e103ee5291b6399,The fallen - radio edit,Franz Ferdinand,pop,Rap Culture & Expression,0.62944037
+1431,song_e69ef169c5fefed3098315fe,She Doesnt Live Here Anymore,Roxette,pop,Loss & Emotional Connection,0.62946236
+1209,song_c048176c0443a6a5b70717c9,Long Gone Lonesome Blues,Hank Williams,country,Desire & Attachment,0.6298574
+1026,song_a465aea76415858cff488f1a,Left Behind Live Version,Slipknot,rock,Unassigned,0.62991905
+1341,song_d738bd07d5f1eb179776b922,I Just Call You Mine,Martina McBride,country,Unassigned,0.6299245
+1386,song_ddcd4fa8bf2274eaf49a80b9,Higher than Higher,Take That,pop,Heartbreak & Longing,0.63007474
+1419,song_e47b79f28b76e0f69ad5e1e8,Sunshine,Gabrielle,pop,Unassigned,0.6302
+1129,song_b380648166d4878f3f0178e3,Its Only Natural,Crowded House,rock,Unassigned,0.6302321
+1170,song_b9efda4ec514288b24f55ee7,Not Counting You,Garth Brooks,country,Heartbreak & Longing,0.6302916
+999,song_9fced1dd4a7d573f941eaacc,Pusherman,Curtis Mayfield,r&b,Rap Culture & Expression,0.6303803
+6,song_0213585503f8af725fe6efb8,Quintessence,Rotting Christ,pop,Darkness & Spirituality,0.6305239
+1526,song_f510ed879c0fe7ac36ff7477,The Mans Too Strong,Dire Straits,rock,Struggle & Ambition,0.63096076
+1307,song_d0e94fe410f801356a18fa52,Crawling Up a Hill,Katie Melua,r&b,Struggle & Ambition,0.6309783
+1582,song_fe134e9d18002432b1c4c5ed,Roar,Katy Perry,pop,Unassigned,0.63097936
+1182,song_bbc4c05c76b55637abe2da1c,Happy,Leona Lewis,pop,Life & Freedom,0.6311781
+414,song_46265ac95ebc078c90d373d2,ABC Alternate Version,The Jackson 5,r&b,Nightlife & Social Energy,0.63124853
+1082,song_ad2b83b486d58b03d2742a73,I Just Wanted You to Know,Mark Chesnutt,country,Unassigned,0.6314112
+1485,song_ee03869b31b83a642a90baad,Jika,Mi Casa,r&b,Romantic Attraction,0.63180035
+1022,song_a37ecbc09464c1d9962ade01,T-Shirt,Shontelle,r&b,Nightlife & Social Energy,0.63208586
+871,song_8afb22840ebc1c2200d9c9b6,My Heart To You,Don Williams,country,Unassigned,0.6321007
+741,song_7747ed1fc6468ad210ce998d,What If I Stumble? Live,DC Talk,rock,Life & Freedom,0.6321438
+1119,song_b209bdd891e01ad7f5f04ced,On the Down Low Live,Brian McKnight,r&b,Unassigned,0.63218313
+1357,song_d9b3871d2046a984871b8ee8,Your Love Has Lifted Me Higher And Higher,Rita Coolidge,pop,Heartbreak & Longing,0.63221234
+935,song_944219641193ed16ce98562b,Let It Out,Staind,pop,Unassigned,0.6323463
+707,song_723b314b83e000c4dcc8db80,Crushin It,Brad Paisley,country,Rap Culture & Expression,0.63245976
+921,song_9248c067522add0342935267,Fistful of Steel,Rage Against the Machine,rock,Rap Culture & Expression,0.6325301
+304,song_33fb8229aa1ebbfd25581bd5,Nights in White Satin,The Moody Blues,rock,Unassigned,0.6325428
+484,song_4ef074cfcb710df34b79b501,Gravity,Pixie Lott,r&b,Nightlife & Social Energy,0.632779
+424,song_481a14c128f793713be6c918,Love Dont Live Here Anymore,Rose Royce,r&b,Unassigned,0.63301426
+1087,song_ad52d191837ac342f61acd1e,Nobody Loves Me Like You Do,Anne Murray,country,Unassigned,0.6335346
+306,song_340e22fe80aa1f7d60dc570a,Good Feeling,Flo Rida,hip-hop,Struggle & Ambition,0.63360053
+1411,song_e343ab72de944f0ea03a2717,One Minute Man,Missy Elliott,hip-hop,Rap Culture & Expression,0.6336258
+1011,song_a14ec8213510bed4d27681da,Catch,Brett Young,country,Nightlife & Social Energy,0.6338442
+1399,song_e051e04ef1e557905789ca9d,It Almost Looked Human,Mourning Beloveth,pop,Darkness & Spirituality,0.63415504
+948,song_97db44ea2c6af96047ebce0d,On the Down Low,Brian McKnight,r&b,Unassigned,0.634232
+1290,song_cdc6e17f7c88654d265a3328,Doesnt Mean Anything,Alicia Keys,r&b,Loss & Emotional Connection,0.63429916
+281,song_31072614ed6c22dffc602fc3,Got Love for Sale,Kiss,rock,Unassigned,0.6343321
+301,song_33d190e8784c443d3e010b1e,Sign of the Cross,Iron Maiden,rock,Darkness & Spirituality,0.63454545
+1212,song_c075e6a15c9c90c6e5e29eb0,You Can Depend on Me,Brenda Lee,country,Loss & Emotional Connection,0.6349678
+1205,song_bfb1f2560ec648e618ca6dc6,Dust My Broom,Elmore James,country,Desire & Attachment,0.6353096
+72,song_0b47818eadc0fbb6de68b033,Wild Wild West,Will Smith,hip-hop,Rap Culture & Expression,0.6355708
+623,song_657acaa6c602b9ff897df971,Cold Sweat,James Brown,r&b,Romantic Attraction,0.6358984
+1525,song_f50e4e72631c636b96a7b3ad,The Last Laugh,Iced Earth,rock,Darkness & Spirituality,0.6364465
+1418,song_e46eab9a537703c21a305488,Night and Day,The Temptations,r&b,Unassigned,0.6365468
+46,song_084e5f9dd349c25e0972ff62,You Beat Me to the Punch,Mary Wells,r&b,Nightlife & Social Energy,0.6365524
+466,song_4c9da1eed87518cb124a9f91,Hell Yeah,Montgomery Gentry,country,Unassigned,0.6368434
+1215,song_c1c197575040f9946f953db8,It Only Hurts When Im Breathing,Shania Twain,country,Loss & Emotional Connection,0.636942
+1271,song_c9c3f15eaad1e9a5c34e96a8,Brown eyed girl - alternate version,Van Morrison,pop,Rap Culture & Expression,0.63725054
+878,song_8b8873d2f66e2b3ebfb0224b,Everything,Lifehouse,rock,Loss & Emotional Connection,0.6373474
+287,song_31b4bc52824166d8fd32feac,Hell Have To Go,Jim Reeves,country,Romantic Attraction,0.6373539
+709,song_72a578bed6b959fdb3d318f9,Love Is Stronger Than Pride,Sade,r&b,Unassigned,0.63739496
+204,song_2334d1370d992cb681cb0eae,The Forest Whispers My Name,Cradle of Filth,rock,Darkness & Spirituality,0.63739747
+643,song_68e6fe38cb4d23ce64b2202c,Respect,Otis Redding,r&b,Unassigned,0.63763094
+1449,song_e8c8cf4bb51fb929f1eb9472,I Melt,Rascal Flatts,country,Unassigned,0.63767725
+845,song_87814bae68dba2af8260d30d,Come Monday Live,Jimmy Buffett,country,Unassigned,0.63782907
+692,song_6fed48cec0d4c8d32a88bc16,A Place in the Sun,Stevie Wonder,r&b,Unassigned,0.63783485
+922,song_9250ed916a80ab19fbce4ddf,Wretches and Kings,Linkin Park,hip-hop,Rap Culture & Expression,0.638106
+1147,song_b64b8f3173df93b7dd3b522d,I Was Born to Love You,Freddie Mercury,pop,Love & Devotion,0.638148
+653,song_6aa1c0a3e8c2d65b5f2bef79,Im Ready,Fats Domino,r&b,Unassigned,0.6382898
+1414,song_e3c12fc1b28fc8a93937820d,Little Man,Sonny & Cher,pop,Romantic Attraction,0.63835764
+500,song_525e5fcdb5f52b5810c0b775,Right Now Na Na Na,Akon,hip-hop,Romantic Attraction,0.6384646
+607,song_6212a2c9e938c293a9dee9ed,Shes a Freak,Infinite Mass,hip-hop,Unassigned,0.6386056
+925,song_92e99f91e87f14f5ec9360e6,Hillbilly Highway,Steve Earle,country,Family & Generations,0.63864934
+336,song_39357ad50431b12345ba728e,Here You Come Again,Dolly Parton,country,Unassigned,0.63922656
+763,song_7b01b2484974ff1d6667bb36,Outcry,Dream Theater,rock,Darkness & Spirituality,0.6393842
+972,song_9c2d0778d5df45ca33382e11,Dress You Up,Madonna,pop,Romantic Attraction,0.639404
+1263,song_c8d2bd969db7d935a7eb198c,Sweet Is the Night,Electric Light Orchestra,rock,Unassigned,0.63940537
+587,song_5e8271082f7f94e302007f91,The Wedding La Novia,Julie Rogers,pop,Romantic Attraction,0.63950354
+1255,song_c78d99ed1e90f4eeea9eb5ad,Somebody Already Broke My Heart,Sade,r&b,Loss & Emotional Connection,0.63951117
+1556,song_fa536d04654cad9166fb2a45,Sweet Soul Music,Arthur Conley,r&b,Rap Culture & Expression,0.6396874
+886,song_8cff0fa1f31df8d6911c2a3e,Sunlit Nights,Racer X,pop,Unassigned,0.63972914
+20,song_03824dc23e2baa53ffe4d378,Get Up And Fight,Muse,rock,Unassigned,0.63980603
+1156,song_b7cab266a584f5c0d5b7719f,Anchor,Birds of Tokyo,pop,Loss & Emotional Connection,0.63996226
+146,song_16b0f4e44d85c317c8260603,My boyfriends back,The Angels,pop,Nightlife & Social Energy,0.6401364
+603,song_612892c5f598b4dfa4070797,What it Is Demo Version,Red Hot Chili Peppers,pop,Struggle & Ambition,0.64038813
+1266,song_c90eb20db0bd982212a31744,Picture To Burn Radio Edit,Taylor Swift,country,Desire & Attachment,0.64044523
+25,song_0456884852c16ff971ebea46,Try Again,Keane,pop,Unassigned,0.6405926
+929,song_9355cfdee383cc6f121d30d0,She Said,Plan B,hip-hop,Turbulent Relationships,0.6406379
+279,song_30d68097274fda3702d3034e,Counterfeit,Limp Bizkit,hip-hop,Rap Culture & Expression,0.640652
+443,song_4ab704cdd76b75a1edd919a3,Gettin Better,Tesla,rock,Unassigned,0.6407061
+253,song_2c74079772ac930b001a236c,White Men In Black Suits,Everclear,rock,Unassigned,0.6413898
+991,song_9ef76ad63ee9203ba443e9fe,Dont Let Him Steal Your Heart Away,Phil Collins,pop,Heartbreak & Longing,0.6419077
+295,song_3310b9f292c7a01546750706,Desiree,Neil Diamond,rock,Unassigned,0.64201355
+1455,song_e98162cf45ea39fba0057ac1,Out Of Sight,James Brown,r&b,Nightlife & Social Energy,0.6423491
+923,song_9272250e3e949a78b49d6fb5,Sympathy,Rare Bird,pop,Life & Freedom,0.6424359
+561,song_59e36b848c8495a8197c6a7a,Someday After a While,Eric Clapton,rock,Heartbreak & Longing,0.6425319
+1475,song_ecacc9f486b30b8d1e09f86c,Through the Fire,Chaka Khan,r&b,Turbulent Relationships,0.64283836
+1058,song_a9fbc5fc3698ce01932a0e04,Careless Whisper,Wham!,r&b,Unassigned,0.6428614
+114,song_12eebe9039c6c70810514c61,Hold Me Thrill Me Kiss Me Kill Me,U2,rock,Unassigned,0.6431044
+608,song_6222eb36732ef979abd9ad1c,I Walk The Line,Johnny Cash,country,Unassigned,0.6431271
+505,song_5375b7646710925dea8af20a,For Your Babies,Simply Red,pop,Unassigned,0.6433717
+190,song_205060fc068c0741440cfcac,Endlessly,Muse,rock,Heartbreak & Longing,0.6443716
+1478,song_ed011872091cb85beae105d2,Insanitys Crescendo,Dark Tranquillity,rock,Darkness & Spirituality,0.64466214
+1581,song_fe0109ec7642d7fc7f639351,Rain Your Love Down,Stevie Wonder,r&b,Darkness & Spirituality,0.64473236
+489,song_502e83234c5bad18a0120481,Cherish,Kool & the Gang,r&b,Love & Devotion,0.6448643
+1392,song_df064be2ca27cdc967f7af23,I Could Have Lied,Red Hot Chili Peppers,rock,Turbulent Relationships,0.6450476
+373,song_409b3989c6f905e9f0c2c43d,Without You,Keith Urban,country,Unassigned,0.64505094
+1444,song_e82cfef6c17fda6e11010876,Immortal Beloved,Inspection 12,pop,Life & Freedom,0.6450933
+371,song_407460ef0dcdf6a996eb14f0,High Wire,Badlands,pop,Unassigned,0.64510316
+1593,song_ff7247958ef0779dd6f08b15,Hit Em Up Style Oops,Blu Cantrell,r&b,Rap Culture & Expression,0.6451494
+774,song_7cc8673083db91c7c699f691,Juniors Wailing,Status Quo,pop,Romantic Attraction,0.6453668
+1298,song_ceff5389b6d3347966392c9d,Better Than I Used To Be,Tim McGraw,country,Nightlife & Social Energy,0.6454793
+870,song_8af954c06408b62432570fd6,Dance With U,Lemar,hip-hop,Nightlife & Social Energy,0.6465918
+779,song_7e30d18462b7ac2548f28cb9,Lose to Win,Fantasia,hip-hop,Turbulent Relationships,0.64663756
+266,song_2eb4dcf261009cba29359ec8,Sunday Girl,Blondie,rock,Unassigned,0.64675343
+615,song_641830997c72b49856f75f07,Finally Free,Dream Theater,rock,Life & Freedom,0.64688885
+893,song_8e019d53b8db9ce4251ca449,Joyful Joyful,Sister Act 2 Cast,hip-hop,Darkness & Spirituality,0.64720446
+17,song_030e4b8b5da1549fc618a73b,Just Older live,Bon Jovi,pop,Desire & Attachment,0.6473912
+1501,song_f015b8ce91292e405f2d8c0c,Get It Together,702,r&b,Unassigned,0.64777553
+80,song_0cf35eed19d205676cdd7b5e,Butterflies,Kacey Musgraves,country,Heartbreak & Longing,0.6478627
+848,song_87ccb941d866e03d2528acf8,Signed Sealed Delivered Im Yours Alternate Mix,Stevie Wonder,r&b,Unassigned,0.6479331
+967,song_9b937118b30756f4453eaade,Untitled Live,blink-182,rock,Unassigned,0.64838666
+703,song_71decfb9af5d88a04917b05d,Let It Play live,Poison,pop,Struggle & Ambition,0.64853346
+325,song_36be9af868b560d5035c6319,Dark Reflections,Candlemass,rock,Darkness & Spirituality,0.6487302
+1340,song_d71d1ebb4356401f74e4f902,Lady Hear Me Tonight,Modjo,pop,Nightlife & Social Energy,0.6487915
+570,song_5b05d557286a2210c53df54f,Just a Gigolo/I Aint Got Nobody,Louis Prima,r&b,Unassigned,0.64901274
+246,song_2be887a989b004c8c0f772cf,Maybe,Jay Sean,hip-hop,Unassigned,0.6490376
+61,song_09efb14e3f4900b9251aec77,Physical Attraction,Madonna,pop,Unassigned,0.6501212
+127,song_1470fe644da7a4f95b1dc637,Killing Me Killing You,Sentenced,rock,Darkness & Spirituality,0.65022933
+293,song_32fbd830ba625ff5b9321fb4,Last Night,Az Yet,r&b,Romantic Attraction,0.6502587
+976,song_9cc364fd24632930a89e2bfd,Take These Chains from My Heart,Hank Williams,country,Loss & Emotional Connection,0.6504081
+546,song_584962e6e1956eb359aa789f,Goodbye Elenore,Toto,pop,Heartbreak & Longing,0.6505822
+159,song_1936ca8b4552ef37380e957e,Send Me Some Lovin’,Otis Redding,r&b,Love & Devotion,0.6506358
+362,song_3f5d6e529e6c8f51824c937d,Home,Stephanie Mills,r&b,Life & Freedom,0.65065837
+614,song_63dee67d0343b7055ba87daf,Sweetest Goodbye Demo,Maroon 5,pop,Loss & Emotional Connection,0.6506957
+1589,song_fedf72b45946ade6fc3a5fcb,They Cant Take That Away From Me,Louis Armstrong,pop,Unassigned,0.6507269
+699,song_70a687459cb7565b8f4f29bf,Heartaches,Patsy Cline,country,Love & Devotion,0.6507389
+1172,song_ba29013cc9c62ecba85c20e2,Get Your Shine On,Florida Georgia Line,country,Rap Culture & Expression,0.65089643
+1569,song_fca556b4161a1cdf5a2f6cc5,I Love You Because,Jim Reeves,country,Love & Devotion,0.65095466
+493,song_5138652fc764d54566db8411,Tulsa Time,Don Williams,country,Unassigned,0.6510688
+1279,song_cba5722c5830d7e3f50e420c,Higher Than Hope Remastered,Nightwish,rock,Unassigned,0.65116036
+557,song_5987a10d7b4d1c1552a1f143,The Sweetest Taboo Extended Mix,Sade,r&b,Unassigned,0.65142745
+148,song_17683801b72db99f102f02e6,Who Wouldnt Wanna Be Me,Keith Urban,country,Desire & Attachment,0.6515344
+1167,song_b9a18bae723e4a681f6e30c0,A Groovy Kind of Love,The Mindbenders,rock,Unassigned,0.6515584
+291,song_327ae11ab85df5e54f0ab763,Piece by Piece,Katie Melua,pop,Unassigned,0.651667
+630,song_668e810572c4a3d611328b91,On Down The Line,Patty Loveless,country,Unassigned,0.65196854
+1127,song_b31fe31466503fcaa667f42e,Here for a Good Time,George Strait,country,Unassigned,0.65203166
+812,song_8164a4c32e177a114833c69e,Trick Me,Kelis,r&b,Unassigned,0.6520397
+580,song_5d8f3e2fcfe5f7aba7137ba8,Jaded,Aerosmith,rock,Nightlife & Social Energy,0.6520832
+1067,song_ab2264652e69c0c320d61e56,Against All Odds,Steve Brookstein,pop,Unassigned,0.65215504
+1505,song_f0b6a4ad412810138f903e8a,Enth E Nd,Linkin Park,hip-hop,Struggle & Ambition,0.65220296
+259,song_2d676d04e1f457ed58b35860,Better the Devil You Know Live,Kylie Minogue,pop,Unassigned,0.652269
+756,song_7a3e083e5eb99d76b2da0cfa,Ladies Night,Atomic Kitten,pop,Nightlife & Social Energy,0.6525695
+53,song_0968943a70d64bf2b25a3168,On My Own,Patti LaBelle,r&b,Unassigned,0.65274835
+1481,song_ed5740f1448804a8485fe6a9,Hooked On A Feeling,Vonda Shepard,pop,Heartbreak & Longing,0.65275776
+1312,song_d1f506d2de2be9947d8bc445,All for You acoustic,Sister Hazel,pop,Heartbreak & Longing,0.6527716
+397,song_43b5a77cb28c0c87aa490933,Blue Aint Your Color,Keith Urban,country,Unassigned,0.6528477
+1443,song_e7c62c4d4ce877d0f02bb088,Lets Get Retarded,Black Eyed Peas,hip-hop,Rap Culture & Expression,0.65301996
+1259,song_c82963d8cd5c83323980942f,Guitar Town,Steve Earle,country,Unassigned,0.65305126
+964,song_9b32501efa434a27250d1c1a,Androgyny,Garbage,rock,Unassigned,0.6531683
+1219,song_c2465c4187d101ddc22eb445,Body Like a Back Road,Sam Hunt,country,Unassigned,0.6532423
+1315,song_d30aefcdf1243265c710d0fa,My Hometown,Bruce Springsteen,rock,Unassigned,0.6532545
+817,song_82640d3ee63c31d80b320434,Never Speak Again,Strung Out,rock,Darkness & Spirituality,0.6533257
+1518,song_f3ef097114616b80a6430d77,Jump On It,Sir Mix-a-Lot,hip-hop,Rap Culture & Expression,0.6533557
+1139,song_b53df9ac1b5be817f7c1a52c,Be My Escape,Relient K,rock,Unassigned,0.6534092
+75,song_0c0394bbec8de08c2f749170,On The Radio,Martine McCutcheon,pop,Nightlife & Social Energy,0.6534876
+140,song_16675511059c1f3dc07ac874,Keeping the Love Alive,Air Supply,pop,Unassigned,0.6535486
+903,song_8f78dfdac49ea3d5936ebf96,You Bring Me Joy Live,Anita Baker,r&b,Romantic Attraction,0.6535958
+1076,song_ac4dec02c800ad840fa004c3,Tell Me Once Again,Light Reflections,rock,Love & Devotion,0.6537284
+1417,song_e444385dc5d6d00c8fb6f662,Do What You Like,French Affair,pop,Romantic Attraction,0.6538292
+1574,song_fd0c9dc3c42869f24d4da478,Rudebox,Robbie Williams,hip-hop,Rap Culture & Expression,0.6539536
+257,song_2d1a55a4a2c4e457347e6387,Heart Full of Rain,Collin Raye,country,Turbulent Relationships,0.65420014
+418,song_4782585c6d4875ce43c25fba,Remember What I Told You to Forget,Tavares,r&b,Unassigned,0.6545898
+822,song_83625429dcf1d1b839981b87,Joy.Discovery.Invention,Biffy Clyro,rock,Unassigned,0.65491045
+408,song_44e6b9945039a97034fa951b,Walking Shoes,Tanya Tucker,country,Nightlife & Social Energy,0.6549534
+1487,song_ee0eb11db51c46f8e49a0f4f,Hopelessly Devoted to You,Olivia Newton-John,rock,Heartbreak & Longing,0.65497905
+997,song_9f65a8649d0f97f557672692,Tougher Than the Rest,Chris LeDoux,country,Unassigned,0.6549803
+152,song_17c86d6f96d0ac62f4d75f8f,Love Gun,Kiss,rock,Romantic Attraction,0.6552878
+777,song_7d4c59cfea2402245ed2b2eb,You Lied To Me,Tracy Byrd,country,Unassigned,0.65539914
+1317,song_d39a25af5efdc3a5c7fccbae,Someday,Mariah Carey,pop,Heartbreak & Longing,0.65565455
+1564,song_fbc9b28ffa3cfb10fbf7263e,Where Are You Now,Janet Jackson,r&b,Unassigned,0.65580285
+665,song_6bed7e42370f5bcbc1685d49,Wagon Wheel,Darius Rucker,country,Unassigned,0.65601265
+1322,song_d44819d965503f9f31758d33,Mutant X,Twiztid,hip-hop,Rap Culture & Expression,0.6560599
+569,song_5b01cdda947ba9174af352b6,Everyday,Buddy Holly,country,Unassigned,0.6560698
+24,song_04143e59bca4ca2c8768af2f,Need You Now,Lady A,country,Unassigned,0.65607584
+598,song_5fc5064b936b98814b4d55a3,Blow Your Mind,Jamiroquai,r&b,Unassigned,0.6561209
+1404,song_e1d2324cc0e29f6c99382621,Drifting Sun,Scorpions,rock,Darkness & Spirituality,0.65636605
+1074,song_ac0ff944b7b0a1c8528c82b7,Get Out of My Head,Cypress Hill,hip-hop,Unassigned,0.6565041
+1181,song_bb4b43e7cf68564ea4c5023c,Shower Me with Your Love,Surface,r&b,Love & Devotion,0.6566354
+1331,song_d5c39aa4fe904b144f757728,Whatta Man,Salt-N-Pepa,hip-hop,Unassigned,0.6569013
+1432,song_e6af6950d3bb966f950e89eb,Nobodys Listening,Linkin Park,hip-hop,Unassigned,0.656994
+503,song_52d18a8a590c5326402839c7,Days Go By,Keith Urban,country,Unassigned,0.65724826
+143,song_16714f88188296e74e4006a5,Land of 1000 Dances,Wilson Pickett,r&b,Rap Culture & Expression,0.6573204
+209,song_240c358f8c2eb4c6f0d319fe,For Your Love,Stevie Wonder,r&b,Love & Devotion,0.6575107
+1155,song_b7ab6ad15e89fb9c4a4db887,Champagne Showers,LMFAO,hip-hop,Rap Culture & Expression,0.657556
+1173,song_ba35531666c48e86cdbbffac,Johnny B.,Down Low,hip-hop,Struggle & Ambition,0.65792924
+185,song_1f51833c4a7b47fefcc5514a,Thats My Job,Conway Twitty,country,Family & Generations,0.6583287
+315,song_34f0c10d260bfb5ad785b5c9,Like Lovers Do,Roxette,pop,Unassigned,0.6584535
+431,song_492206a7559ea62f59352b15,Diggin On You,TLC,r&b,Unassigned,0.65869546
+562,song_59e4020b08ab4314842bddc1,There Goes My Heart,The Mavericks,country,Heartbreak & Longing,0.6587146
+351,song_3cce7726af99c761008a304d,Into the Lake of Ghosts,My Dying Bride,rock,Darkness & Spirituality,0.65878594
+1118,song_b200d714b7efb9bfdff2b012,Because I Got High Radio Edit,Afroman,hip-hop,Unassigned,0.6587924
+299,song_337b23571188d4570c77d038,Dont Expect Me to Be Your Friend,Lobo,pop,Heartbreak & Longing,0.6590431
+1223,song_c2dbf1ea2596f0476f61d16d,These Boots Are Made For Walkin,Billy Ray Cyrus,country,Unassigned,0.65905577
+616,song_641f9b04fb7870d2848863af,World in My Eyes,Depeche Mode,pop,Unassigned,0.65922666
+592,song_5f122ce5710e6cf1c53a59ff,Mandy,Westlife,pop,Unassigned,0.65924275
+1030,song_a5544e1c8ecad42ac6bd3a46,I Will Get There,Boyz II Men,r&b,Unassigned,0.6593013
+1120,song_b220ceff33f72518bfba14af,Singing the Blues,Guy Mitchell,pop,Heartbreak & Longing,0.6593084
+1270,song_c9827d0fa14bf13612fc3159,Curious,Midnight Star,r&b,Unassigned,0.6593839
+391,song_42d5f8a0e525d7c8e8e97e70,Ladies Night,Kool & the Gang,r&b,Nightlife & Social Energy,0.6595728
+158,song_192c171836190ca373ae8b3e,The More We Live – Let Go,Yes,pop,Life & Freedom,0.65964234
+57,song_098b46b5fae880b0ccb84622,Hey Hey What Can I Do,Led Zeppelin,rock,Unassigned,0.6596521
+65,song_0a70813ec17006cf7f1b03c4,Born of Fire,Slayer,rock,Darkness & Spirituality,0.65971386
+90,song_0dec350ba2fda1c31f857cd6,5 Steps,Dru Hill,r&b,Loss & Emotional Connection,0.65996754
+1515,song_f3a29baaba543219e7d5959d,When We Collide,Matt Cardle,hip-hop,Heartbreak & Longing,0.66001046
+330,song_372377ef85d71fbbe28451a8,Fire,Bruce Springsteen,rock,Nightlife & Social Energy,0.6601037
+376,song_40ad009a417e3bcc36865d11,Can You Feel It,Scotty McCreery,country,Unassigned,0.6602327
+173,song_1bb76f097a875903e705b6a8,Bodyrock,Moby,hip-hop,Rap Culture & Expression,0.6603817
+217,song_25e6ce9e16911ba3f5286696,Eternal Grace,C-Block,hip-hop,Darkness & Spirituality,0.6603856
+227,song_2893395496e7bce9d363f878,Not a Moment Too Soon,Tim McGraw,country,Unassigned,0.66039425
+1286,song_cd704d2d866c0590c15aacc2,Fireball,Pitbull,hip-hop,Unassigned,0.66064227
+657,song_6b0255a97af04429517338cf,Up On the Roof,Carole King,pop,Struggle & Ambition,0.6606597
+462,song_4c5520e9afd147ac1dc15e88,The End of This Chapter,Sonata Arctica,rock,Unassigned,0.6606743
+283,song_31323f9135ed7ddd4002de42,Im Jealous,Shania Twain,pop,Romantic Attraction,0.6608432
+187,song_2001a63e9189246984cbbf6b,King Heroin,James Brown,r&b,Rap Culture & Expression,0.66087556
+879,song_8b8a79bbe56a19b2472cdd0f,Keep It Comin Love,KC and the Sunshine Band,pop,Unassigned,0.6609129
+1224,song_c2e2bc81e72431548d66c70f,Wooly,Breathe Carolina,rock,Heartbreak & Longing,0.66098386
+1264,song_c8de2c2e5aa44873b66d70b4,Broken Hearted Me,Anne Murray,country,Loss & Emotional Connection,0.6610884
+155,song_181b0878220ae11b777bed85,Together Again,Glen Campbell,country,Love & Devotion,0.661339
+198,song_22889e6da978a0ec170e4b4d,Get Down Saturday Night,Oliver Cheatham,r&b,Nightlife & Social Energy,0.66136783
+96,song_0f30b63ee2e972919bdcfa6e,To Make Her Love Me,Rascal Flatts,country,Unassigned,0.66146076
+920,song_92091b5a07a7171daf681b0f,Around and Around,The Animals,r&b,Rap Culture & Expression,0.66200984
+271,song_2f5c7ff0c943d28a13ac31f1,Think About Love,Dolly Parton,country,Love & Devotion,0.6620245
+649,song_697f71c8f08297feca6c1905,Patches,Clarence Carter,r&b,Family & Generations,0.66208047
+139,song_16042fc6fd29fe707b5586ff,Do You Know What It Takes,Robyn,pop,Turbulent Relationships,0.6627111
+846,song_87a5693c3ab311a7cf8b3285,Someday Somewhere Somehow,Billy Ray Cyrus,country,Love & Devotion,0.6627395
+1365,song_da90d7743dc38964d0f93fe0,Ready for the Times to Get Better,Crystal Gayle,country,Unassigned,0.66301435
+4,song_0158799d1b81062013145bac,Blink,Twiztid,hip-hop,Darkness & Spirituality,0.66333115
+1069,song_ab3a245039e20a7dac003d4d,Take Me There,Blackstreet,hip-hop,Unassigned,0.66337574
+927,song_93281a326ec3b55fc38be0c8,No More Drama,Mary J. Blige,r&b,Unassigned,0.6636142
+1448,song_e8c89d0c56ec478762ab25b8,I Never Came,Queens of the Stone Age,rock,Turbulent Relationships,0.66366196
+1537,song_f6df13e32fd660148a3de7ff,You Light Up My Life,LeAnn Rimes,country,Unassigned,0.66372347
+645,song_69580776df664c39da989fdb,Paradise Lost,Symphony X,rock,Darkness & Spirituality,0.66400653
+5,song_015a253f77b54b2a7f6b5688,Deep River Woman,Lionel Richie,r&b,Unassigned,0.6641269
+982,song_9dfc976382a69ab019bc0d35,Ms. Jackson,OutKast,hip-hop,Family & Generations,0.66416335
+529,song_5610be40a77416692eb71cca,Together again - remastered,Emmylou Harris,pop,Love & Devotion,0.66433495
+543,song_57f78bd323d1c0c076210674,Believe Me Baby I Lied,Trisha Yearwood,country,Heartbreak & Longing,0.6645437
+1045,song_a7e8dc8cc75c6d87aec56f54,Up to My Ears in Tears,Alan Jackson,country,Unassigned,0.6645483
+1176,song_ba67948176228cdd4a42c68c,Nevermind,Dennis Lloyd,r&b,Nightlife & Social Energy,0.6645949
+726,song_75d72165e73e786ac7a29370,A Boy Named Sue,Johnny Cash,country,Family & Generations,0.6648496
+10,song_028644d5899bc91a6cfaaf56,Aint Too Proud to Beg Alternate Version,The Temptations,r&b,Unassigned,0.6648668
+427,song_4880b410c783d3e8a04f5b19,Good Intentions,Mad Caddies,rock,Unassigned,0.66495246
+458,song_4c010690ca79286fdaee5872,Whats Your Number?,Cypress Hill,hip-hop,Turbulent Relationships,0.6650181
+1164,song_b901465878500c584732424c,Tonight the Streets Are Ours,Richard Hawley,hip-hop,Unassigned,0.6650313
+905,song_90140a5027c18f4644fa3079,U Remind Me,Usher,r&b,Turbulent Relationships,0.665038
+174,song_1bd12b44f1628312f50bd3a6,Say You Love Me,Simply Red,pop,Unassigned,0.66556036
+195,song_2160011335a5677ee0603b64,If You Ever Come Back,The Script,rock,Unassigned,0.6656553
+1500,song_f006681fb30cfa8098f3d4d9,ABC,The Jackson 5,r&b,Nightlife & Social Energy,0.6657372
+1372,song_dba74ee1304761b39ac74bc5,Fallin,Alicia Keys,r&b,Romantic Attraction,0.66606396
+1355,song_d98a7de1139919939f5827da,Thats the Way Love Goes,Janet Jackson,r&b,Romantic Attraction,0.6660685
+359,song_3ece63a422eef9de72a163d7,I Want To Be With You Always,Lefty Frizzell,country,Heartbreak & Longing,0.6661448
+361,song_3f55707761e29cbd93cbe31d,Id Rather Go Blind,Etta James,r&b,Unassigned,0.66635185
+1565,song_fbd6fbc5d329be86ef7fa532,Looking for love - original version,Karen Ramirez,pop,Unassigned,0.6665112
+782,song_7e64f8d1f2dc43b130d16c0f,The Sweetest Days,Vanessa Williams,r&b,Life & Freedom,0.66689146
+1434,song_e6cf909ad2be6da2264c1ddf,Just a Dream,Nelly,hip-hop,Unassigned,0.66693676
+1450,song_e90a408a63ed147f34e4f126,I Luv U,The Ordinary Boys,pop,Unassigned,0.66728574
+937,song_95fda42f3f2dd37403ce3c4b,Waking Up in Vegas,Katy Perry,pop,Rap Culture & Expression,0.66732776
+329,song_370b07141ef3037b1df4b030,Straight Up,Paula Abdul,hip-hop,Romantic Attraction,0.6677996
+1492,song_ef5361d44532ed71a21a8a62,Too Hot,Coolio,hip-hop,Rap Culture & Expression,0.66809493
+411,song_4575f4496c50fe411d36f5cf,Dead,Norther,pop,Darkness & Spirituality,0.66810167
+1283,song_cc1bf604a024e5685f7ef4a5,Time,Angra,rock,Life & Freedom,0.66832745
+1376,song_dca211bf5f50abdb1ef6925a,Youre Gonna Make Me Lonesome When You Go,Madeleine Peyroux,r&b,Unassigned,0.66843
+736,song_76aaa425a114ba99d73c524a,Tearing the Veil from Grace,Cradle of Filth,rock,Darkness & Spirituality,0.6684356
+986,song_9e6c55d20ccb114ac9d06585,Straight from the Heart,Bryan Adams,rock,Heartbreak & Longing,0.6685191
+238,song_2aac3235bd9d56d57eb320f5,I May Be Used But Baby I Aint Used Up,Waylon Jennings,country,Unassigned,0.6686602
+392,song_43157be6b36b4339f1e302ce,Mosh,Eminem,hip-hop,Rap Culture & Expression,0.6690758
+288,song_31c75888f633d1f2a64fa8fd,Pledging My Love,Elvis Presley,country,Love & Devotion,0.66911125
+322,song_36826c19bb234977b7c47c5a,These Boots Are Made For Walking,Billy Ray Cyrus,pop,Unassigned,0.6694387
+974,song_9c8abcacc2553ccc778424a6,Im In Love Again,Fats Domino,r&b,Romantic Attraction,0.6694522
+1412,song_e35dc694317bc84b9dff2048,Prepare for War,DragonForce,rock,Darkness & Spirituality,0.6696511
+1033,song_a5da078a613516c6c945a657,Save the Last Dance for Me,The Drifters,r&b,Nightlife & Social Energy,0.66967815
+1133,song_b426f371badc37518bc06ecc,Classic,MKTO,hip-hop,Unassigned,0.6697353
+1462,song_ea9172c78181b7ef665c8483,Little Things,One Direction,pop,Unassigned,0.66976655
+7,song_02260b26120f41de88f91361,And Then We Kiss Junkie XL Remix,Britney Spears,pop,Unassigned,0.66984737
+104,song_10b6e85f6eb136c76abeacc8,Hit the Road Jack,Ray Charles,r&b,Unassigned,0.66999614
+934,song_9427eb2000b763200f4733a1,Hello Darlin,Conway Twitty,country,Heartbreak & Longing,0.67002004
+1012,song_a15310c608f88cf8e0bafa14,Something More,Train,rock,Unassigned,0.67020273
+85,song_0d8a102932a18d4bf97be1e9,Fiesta Remix,R. Kelly,r&b,Rap Culture & Expression,0.6703033
+440,song_4a5261fcb289b4ab288d369f,Nightshift instrumental,Commodores,pop,Nightlife & Social Energy,0.67057264
+1561,song_fb80b1aec339655be7c48460,sic Live Version,Slipknot,rock,Rap Culture & Expression,0.6707093
+829,song_83eb9b0b2cd950965203bb86,Thank You Baby For Makin Someday Come So Soon,Shania Twain,country,Romantic Attraction,0.670995
+691,song_6fc92c20e8d3506fef11ce32,I Love Your Smile,Shanice,r&b,Unassigned,0.6711149
+502,song_52a46fef155a35c0c87da4bc,At Last Live,Aretha Franklin,r&b,Romantic Attraction,0.6718372
+729,song_760b3429d1ce45fade30ce7e,For You I Will,Monica,r&b,Heartbreak & Longing,0.6718647
+1578,song_fdcd6b7e27153bad5db42eaa,What Do You Say to That,George Strait,country,Love & Devotion,0.67202276
+45,song_08381d78a5c346c3d1719b03,Brand New Day,Sting,rock,Unassigned,0.6721835
+381,song_41e2a3d6d26758bd9799bdd4,Touch Me When Were Dancing,Alabama,country,Romantic Attraction,0.6722034
+913,song_9124721dea4c4379cd938139,Mean,Taylor Swift,country,Nightlife & Social Energy,0.67235243
+658,song_6b2cd647b827c03b23dbfa9c,The Bitch Song,Bowling for Soup,pop,Nightlife & Social Energy,0.6724016
+574,song_5c92b90f4db211d0b2f182d8,Rock Superstar,Cypress Hill,hip-hop,Rap Culture & Expression,0.6725036
+1321,song_d427890232199b663742d3ac,Drivin My Life Away,Eddie Rabbitt,country,Unassigned,0.67251956
+869,song_8ae8d7bfad6c0930e91df700,Too Much Love Will Kill You,Queen,rock,Turbulent Relationships,0.67258686
+395,song_4372b2285f09cd9502f49912,The One Live,Backstreet Boys,pop,Heartbreak & Longing,0.67271554
+1284,song_cc7f407d4358b7e46e78c583,Request  Line,Black Eyed Peas,hip-hop,Rap Culture & Expression,0.67276376
+735,song_769cd700ac0f79eaf7327adb,Until You Come Back To Me Demo,Aretha Franklin,r&b,Unassigned,0.6728156
+834,song_863f5eff5892febaab3493ce,Oh My Goodness,Olly Murs,pop,Heartbreak & Longing,0.6728648
+98,song_0f87687f13477898f4aab6f1,Beautiful Girls,Van Halen,rock,Unassigned,0.673141
+197,song_2238a2b0b2951c4658cb1310,At This Moment,Marco Borsato,pop,Unassigned,0.6732526
+248,song_2c3ac495d3b9d0c0543e53b4,Magic Touch,Rose Royce,r&b,Unassigned,0.6734746
+901,song_8ef310b2fc59e3acbd0e18fd,Lose Yourself Original Demo Version,Eminem,hip-hop,Struggle & Ambition,0.6735491
+275,song_2fe0b8d07b3ae469c8ff259e,Always Wanting You,Merle Haggard,country,Love & Devotion,0.67417985
+496,song_51ab798832f28b2bad405a8e,Touch It,Monifah,r&b,Unassigned,0.67436653
+749,song_78cca9e0668065d746886687,Lonely,Akon,r&b,Unassigned,0.6743823
+1242,song_c60675e2f9c4aeffbf070510,Confessions Part II,Usher,r&b,Turbulent Relationships,0.6744945
+403,song_44937397172d48869e35b212,Million Dollar Bill,Whitney Houston,r&b,Romantic Attraction,0.67487013
+795,song_7f767ee0c4e5a3a3b2c78417,Breathe,Delilah,hip-hop,Loss & Emotional Connection,0.6751479
+303,song_33de585f2a31d1edfe93a6de,Clint Eastwood CLEAN VERSION,Gorillaz,hip-hop,Struggle & Ambition,0.67537564
+895,song_8e36cc8d3e4f98496b5cfe7d,Hips Dont Lie,Shakira,r&b,Rap Culture & Expression,0.67545253
+597,song_5f921156b8f0dcae79efd5d6,Playing Your Game Baby,Barry White,r&b,Romantic Attraction,0.675659
+1110,song_b09f99d0f885b40a8519406f,Rolling in the Deep,Adele,r&b,Unassigned,0.6757412
+588,song_5ea928fec428a24a6d2369ed,Never Can Say Goodbye,The Jackson 5,r&b,Romantic Attraction,0.6760534
+1527,song_f54c545fa6fd98fbbf616520,Secret,Absolom,pop,Love & Devotion,0.67674506
+231,song_29b43e288b7685b3fd518d8b,Tie My Hands,Lil Wayne,hip-hop,Struggle & Ambition,0.6768163
+1522,song_f43a72eadf4132a273aaaef5,Dirty Ol Man,The Three Degrees,r&b,Unassigned,0.6768241
+454,song_4bb173a214289414451ae717,Way Out West,Kurtis Blow,hip-hop,Rap Culture & Expression,0.67690194
+19,song_034a28825f40d0a4323db2b3,If I Could Teach the World,Bone Thugs-N-Harmony,hip-hop,Rap Culture & Expression,0.6770126
+888,song_8d12101737fc6f8161354647,What Youre Made Of,Lucie Silvas,hip-hop,Turbulent Relationships,0.6772958
+136,song_15cac626b84152827fb77a4d,Fantasy,"Earth, Wind & Fire",r&b,Life & Freedom,0.6776143
+1216,song_c217b7491ce22ded7d37928f,Let Me Down Easy,Sheppard,rock,Unassigned,0.6778672
+867,song_8a8d28b4a4fa673783791ca4,I Need You Radio Edit,LeAnn Rimes,country,Loss & Emotional Connection,0.67805
+164,song_19b3dc33b113e2f37e08dfb2,You Are the Reason,Calum Scott,pop,Heartbreak & Longing,0.67846715
+825,song_837d051ad315dd96d84d9a35,Burning My Soul demo Version,Dream Theater,pop,Darkness & Spirituality,0.6785901
+938,song_96653ed0c5ba8fa70a394cdd,God Only Knows,MKTO,hip-hop,Heartbreak & Longing,0.67877203
+439,song_4a2c90cc50cd201641d5ee65,Im a One Woman Man,George Jones,country,Unassigned,0.679161
+654,song_6aabb0c8d56fa95906281d1e,I Just Want to Make Love to You,Etta James,r&b,Romantic Attraction,0.67936754
+1070,song_ab3c52045a3c29f63c822f8c,Thats What Friends Are For Live,Dionne Warwick,r&b,Romantic Attraction,0.6795677
+990,song_9ef4027e952c14fca1e43100,You Make Me Wanna... Extended Version,Usher,r&b,Unassigned,0.6796264
+1394,song_df4248b945f317f230f077d4,Toms Party,T-Spoon,pop,Nightlife & Social Energy,0.6797452
+91,song_0e36f6bec63d0f31941e1d04,Pledging My Love,Emmylou Harris,country,Love & Devotion,0.6797525
+674,song_6d1a9ed59be02ec60a8e44a5,Fuck You,CeeLo Green,pop,Rap Culture & Expression,0.6801247
+664,song_6be3e035064892e7ff78dd3b,All Around The World,Lionel Richie,r&b,Unassigned,0.68020403
+661,song_6ba4df11b8aad98fa15208e1,Faith,Limp Bizkit,hip-hop,Unassigned,0.68023956
+1408,song_e27a1a9947335275abca0b29,Overnight Celebrity,Twista,hip-hop,Rap Culture & Expression,0.68031013
+206,song_237a853508ce6f6236676307,The Walls of the World,Katie Melua,pop,Unassigned,0.6805786
+43,song_080fd132caf1d3de6d8f3dc6,DJ Got Us Fallin in Love,Usher,r&b,Nightlife & Social Energy,0.6806532
+404,song_44a3af012fd2d6024ce3d87a,People Everyday,Arrested Development,hip-hop,Rap Culture & Expression,0.6808454
+622,song_654c5fb216619a7bd098d350,21 Questions,50 Cent,hip-hop,Unassigned,0.6811395
+767,song_7bf9913181cb7399d5d6f916,Anytime,Brian McKnight,r&b,Loss & Emotional Connection,0.68143
+1153,song_b72f5310d9c04e6eb7e8a226,Cross My Heart And Hope To Die,Sentenced,rock,Unassigned,0.6815112
+634,song_67c2aecc2690a235b23f75a2,Angel,Shaggy,r&b,Nightlife & Social Energy,0.68158925
+1031,song_a57e46544899e5bb5b8b4790,Forever and Ever Amen,Randy Travis,country,Unassigned,0.6816741
+432,song_492f7bb20dfad5f55358c630,Watch Me Drown,Scars Of Life,pop,Loss & Emotional Connection,0.68177617
+353,song_3df2be621b8ffbdfa34c9e6c,Try and Love Again,Eagles,country,Turbulent Relationships,0.68188703
+58,song_09aa5644c5ef4b39dc5f2e89,Wild Ones,Flo Rida,hip-hop,Rap Culture & Expression,0.68202513
+482,song_4e7ed83ce985f5150a3f7e0d,You Cant Change That,Raydio,r&b,Heartbreak & Longing,0.68214077
+832,song_85571d976e07066673dda1b9,Sparks Fly,Taylor Swift,country,Unassigned,0.6821607
+983,song_9e2d5200c9779fce1cb4e1f9,Hard to Handle,Otis Redding,r&b,Unassigned,0.6823881
+1378,song_dd19a0e1286737463d21090e,Dont,Jewel,pop,Heartbreak & Longing,0.6828911
+962,song_9ac66fae97d2e8e9f053a566,Take Me Down,Alabama,country,Romantic Attraction,0.6829215
+1459,song_ea2d7842be5843fe08cbcbc7,So Help Me God,DC Talk,hip-hop,Loss & Emotional Connection,0.68310314
+1177,song_ba691648b5811d19a6bc86be,I Dont Want to Miss a Thing,Aerosmith,rock,Unassigned,0.68328714
+1180,song_ba9c456b69b4c2925c4f8545,Jeepster acoustic,T. Rex,rock,Romantic Attraction,0.68332136
+619,song_6490c5640a9280e0082581fb,Low,Flo Rida,hip-hop,Rap Culture & Expression,0.68343985
+1280,song_cbba96dd99cf04b3a83ac619,Give Me the Night,George Benson,r&b,Nightlife & Social Energy,0.683508
+194,song_215d4cbf6ff0720438dfbace,Constantly,Cliff Richard,pop,Unassigned,0.6838531
+889,song_8d8d03095efb5687547accee,Top of the World,Brandy,r&b,Unassigned,0.68412113
+345,song_3bdf978cfcc7447a10798d39,I Can Hardly Wait,Isley Jasper Isley,r&b,Romantic Attraction,0.68433774
+120,song_13f02c6adc007de869411324,Check It Out,Tavares,r&b,Romantic Attraction,0.6844065
+810,song_811e2dfd9f6c74b0bc6f9dec,To Love Somebody,Bee Gees,rock,Unassigned,0.68442047
+651,song_6a6ef480db4a3634581881e9,Forget Me Nots,Patrice Rushen,r&b,Heartbreak & Longing,0.6846309
+796,song_7f81817274e165641abc89f4,Oh Carol,Boyzone,pop,Romantic Attraction,0.68475074
+872,song_8b09efa15b673703c83a1daf,Respect Stereo Version,Aretha Franklin,r&b,Nightlife & Social Energy,0.68509424
+781,song_7e42c232b6d40523fad110d5,Sex Rap,Red Hot Chili Peppers,hip-hop,Rap Culture & Expression,0.6851232
+743,song_77aaf922c7e1a0a306c7eb53,Aint No Mountain High Enough,Sister Act 2 Cast,hip-hop,Heartbreak & Longing,0.68522966
+1149,song_b66de69ecc2470099bbc7c12,Natural High,Bloodstone,r&b,Unassigned,0.6852659
+399,song_440e9d2cfa6de478b506588b,Hey Porsche,Nelly,hip-hop,Unassigned,0.6856035
+358,song_3ebfcf9457a6be1f93f0416d,If You Go Away,Julio Iglesias,pop,Unassigned,0.68566835
+1587,song_fecdb9a4313e7fd03aa24606,Breaking Up the Girl,Garbage,rock,Unassigned,0.68574
+270,song_2f30f76f36e5ba3958162008,Bed of Roses edit,Bon Jovi,pop,Unassigned,0.6860321
+733,song_768a90727023e1a16caeda4b,How Sweet It Is To Be Loved by You,Marvin Gaye,rock,Romantic Attraction,0.6865412
+988,song_9eaea153009e3eaf9ca13038,Because I Got High Extended Version,Afroman,hip-hop,Unassigned,0.6865703
+766,song_7b66dc9717d9b7fc8fddb62a,Stereo Hearts,Gym Class Heroes,hip-hop,Nightlife & Social Energy,0.6869782
+313,song_34da066bae76b5732d59b3eb,Tears Always Win,Alicia Keys,r&b,Unassigned,0.68725127
+1132,song_b41e6727cb7a23684f69b6ba,When I Said I Do,Clint Black,country,Unassigned,0.68735546
+1584,song_fe3447a1129cb15c032ce0cc,Rock the House,Gorillaz,hip-hop,Rap Culture & Expression,0.68775034
+560,song_59dd7ee06e680a8a9d1d5d27,Jellygoose,Millencolin,rock,Turbulent Relationships,0.6885086
+1558,song_faf7eff21566cfe07274482c,You Needed Me,Anne Murray,country,Loss & Emotional Connection,0.68886167
+1295,song_ce76f0d43652b33bbd343553,Think,Aretha Franklin,r&b,Nightlife & Social Energy,0.68941665
+1503,song_f06fd7183fe233b196612c50,I Hear a Symphony Stereo Version,The Supremes,r&b,Romantic Attraction,0.68953043
+881,song_8c5107451f68a1b56ce253ea,I Got the Hook-Up,Master P,hip-hop,Unassigned,0.6895515
+260,song_2dd01a0c1e454f6897533cdd,Firecracker,Mass Production,r&b,Nightlife & Social Energy,0.69012177
+29,song_05b64c19c83999ce031edc24,It Keeps Right On A-Hurtin,Johnny Tillotson,country,Loss & Emotional Connection,0.69052786
+1274,song_ca556903ea91a705629c8334,Give Me Just a Little More Time,Chairmen of the Board,r&b,Turbulent Relationships,0.69056404
+18,song_033b34bb6232e28a197ee1b2,Will 2K,Will Smith,hip-hop,Rap Culture & Expression,0.6905899
+1237,song_c4f07adb1b71c364aa6852ab,Never Too Much,Luther Vandross,r&b,Heartbreak & Longing,0.69059503
+1126,song_b2f81dc491f1dc7a9241f65f,Angel of Mine,Monica,r&b,Unassigned,0.69081247
+760,song_7a8a5e89f560ada5e1690aea,Brighter Day,Kirk Franklin,r&b,Love & Devotion,0.69081426
+821,song_83577ee8c213efab28322ed4,Surrender,Diana Ross,r&b,Loss & Emotional Connection,0.69090545
+594,song_5f203902581c55ed83d55935,PMS,Mary J. Blige,r&b,Turbulent Relationships,0.6909138
+280,song_30f2aa6cad97e76a4934b78d,Back to December,Taylor Swift,country,Unassigned,0.6914271
+1186,song_bc5dd29291fb2b5ba6e79136,Butterfly,Crazy Town,hip-hop,Nightlife & Social Energy,0.69156176
+1057,song_a9b24b7f6cac9cef5998b19c,Everlasting Love,U2,rock,Loss & Emotional Connection,0.6917484
+1538,song_f700ae7eca729a0e37dd8bd4,Of Mist and Midnight Skies,Cradle of Filth,pop,Darkness & Spirituality,0.69202864
+1034,song_a5e413d8a7063afe75648087,Dance with Me,Debelah Morgan,r&b,Nightlife & Social Energy,0.6921353
+154,song_17e74be43854afbdf742d2a7,You Dont Know Love,Olly Murs,r&b,Unassigned,0.69221324
+1258,song_c7ccd923cd803912046150b2,Front Row,Alanis Morissette,rock,Desire & Attachment,0.69248426
+416,song_466db8d97c70b6eb40b2dcee,Rain Man,Eminem,hip-hop,Rap Culture & Expression,0.6926607
+551,song_58f9d67530545fac3afb5ff5,Half on a Baby,R. Kelly,r&b,Unassigned,0.69318235
+1367,song_dafb6c305c74ec15b9a0f9fe,Giving You The Best That I Got,Anita Baker,r&b,Unassigned,0.6932135
+490,song_50664f54077f8e693125723d,X,Xzibit,hip-hop,Rap Culture & Expression,0.693363
+16,song_02df9c14b5294b54f1c944e7,Clint Eastwood Live,Gorillaz,hip-hop,Struggle & Ambition,0.6939605
+730,song_7666abef001badf796ea6fe4,Take This Life,In Flames,rock,Loss & Emotional Connection,0.6940084
+637,song_6820a9854587425f4dd80409,Once Upon A Time,Down Low,hip-hop,Loss & Emotional Connection,0.69427097
+214,song_247eca33fc5e6c52c2b54616,By Your Side,Sade,r&b,Romantic Attraction,0.694346
+125,song_14586f6cf5b30dcbec01d689,I Get Lonely,Janet Jackson,r&b,Heartbreak & Longing,0.6944068
+642,song_68a867cee2be13dd699a8be7,Lion,Toto,pop,Desire & Attachment,0.6944779
+1065,song_ab04bd208d48c40defe5f9e6,Street Life,Beenie Man,hip-hop,Turbulent Relationships,0.69475657
+402,song_4426e6ca51db3c63c6309d8e,Because I Got High,Afroman,hip-hop,Unassigned,0.69488263
+811,song_81611c30836a30f4d3e2f274,Call Me,Aretha Franklin,r&b,Romantic Attraction,0.6949296
+1567,song_fc336c6e30484293fd91032c,Right Here Departed,Brandy,r&b,Heartbreak & Longing,0.6954424
+247,song_2c2be6959e91ded4ba1d645a,Be Mine,David Gray,pop,Unassigned,0.6954522
+765,song_7b5d443220dd80f73d19248f,Remember Me,Diana Ross,r&b,Unassigned,0.6956224
+1150,song_b671fb9ae151738c6cfa8353,Weekends,Black Eyed Peas,hip-hop,Rap Culture & Expression,0.6958374
+77,song_0c8cc7281daaa01b03a64fad,Ghetto,Akon,hip-hop,Unassigned,0.69599164
+1511,song_f2923f6b35d7b7601d23f1fb,Move Over,Janis Joplin,rock,Romantic Attraction,0.6964875
+129,song_14ba9a7a837c9b8a0cfcaef0,Everything I Own,Boy George,pop,Loss & Emotional Connection,0.6965538
+430,song_48ef055be2b2ca598653df8e,Kim,Eminem,hip-hop,Unassigned,0.6966557
+827,song_83a7d4e26b0caca768b0ff40,You should be sad Acoustic,Halsey,pop,Turbulent Relationships,0.69682604
+715,song_7380d828c9967566a8fdf6fd,Endless Summer Nights,Richard Marx,pop,Unassigned,0.6971981
+755,song_7a0fb0a8ee39ce3744f3993e,I Wanna Dance with Somebody Who Loves Me,Whitney Houston,r&b,Nightlife & Social Energy,0.6980616
+267,song_2ee758886f13e31ab52fd02b,Say My Name,Destiny's Child,r&b,Nightlife & Social Energy,0.6981095
+352,song_3cff29051230403db60cc175,I Remember You,Skid Row,rock,Unassigned,0.6982721
+116,song_133ff2db570e4efc5c9198c4,Last night - radio edit,Az Yet,pop,Romantic Attraction,0.69832534
+323,song_368512edec8e45b6931940a6,The Glow of Love,Change,r&b,Romantic Attraction,0.69843173
+601,song_60744767b65b0c4743b1dedb,Gimme That,Chris Brown,r&b,Rap Culture & Expression,0.6985538
+149,song_179c42212ac3a24988a40422,Ignition,R. Kelly,r&b,Unassigned,0.6985663
+1010,song_a0f6c6c74202ca28ffcf9d3d,U Got It Bad,Usher,r&b,Turbulent Relationships,0.69891125
+76,song_0c7c470abdc92b75e9236dc5,Maybe,Enrique Iglesias,pop,Heartbreak & Longing,0.6989893
+621,song_65299480b9a86048638b0964,I Say A Little Prayer Live,Aretha Franklin,r&b,Love & Devotion,0.6992803
+859,song_89a63763b1f1291268c01a12,Thats What I Like,Bruno Mars,r&b,Unassigned,0.69948894
+852,song_8879c8de7d07a4a10e138268,The Walk,Mayer Hawthorne,r&b,Nightlife & Social Energy,0.6995002
+106,song_111e55dbd6b5452d32a1821a,Empire State of Mind,JAY-Z,hip-hop,Unassigned,0.6998216
+981,song_9dfc87bd769c7d45d3120128,Its OK,CeeLo Green,r&b,Heartbreak & Longing,0.70002663
+67,song_0adc210906795b98b86e1f26,Just Cruisin,Will Smith,hip-hop,Unassigned,0.7000468
+1517,song_f3cee47f811201e729613285,Again,Janet Jackson,r&b,Loss & Emotional Connection,0.70011556
+1260,song_c83b5fefc7d8c7d6766f05ca,Superstar Punani,Sublime,hip-hop,Unassigned,0.7001312
+789,song_7f109c0cafc255cf8e1a0e8b,Twinkle Toes,Roy Orbison,pop,Nightlife & Social Energy,0.70029014
+1531,song_f5d41a9b6036d053c128f3f1,Freak Me,Another Level,hip-hop,Unassigned,0.7004106
+576,song_5cdc6e5f5ee4b95643fa7181,Candy - radio edit,Paolo Nutini,pop,Unassigned,0.7005838
+1080,song_ad1595043af23691baca1dbd,Right Here Human Nature Radio Mix,SWV,r&b,Heartbreak & Longing,0.700874
+236,song_2a5a5cd7361624dd6afecdec,Vivrant Thing,Q-Tip,hip-hop,Rap Culture & Expression,0.7009969
+1042,song_a75f83eb07d27c4b4153d1c4,Whistle,Flo Rida,hip-hop,Unassigned,0.7010511
+1125,song_b2f1807558c35d41e92a51f4,Baby Luv,Groove Theory,r&b,Romantic Attraction,0.70129466
+1154,song_b780beba15dbba2d1ed0bfe4,TIME IS TICKIN AWAY,C-Block,hip-hop,Struggle & Ambition,0.70139253
+1502,song_f02004a97b856f5af16c20b5,Gettin Jiggy wit It,Will Smith,hip-hop,Rap Culture & Expression,0.70154417
+509,song_540e24d0ceff7e27b611e45c,Long As I Live,Toni Braxton,r&b,Heartbreak & Longing,0.70172685
+591,song_5ef3c4931f5a87de248d0282,Take Me Away,Insane Clown Posse,hip-hop,Rap Culture & Expression,0.7018907
+300,song_33879df9676dad5650341810,Love X Love,George Benson,r&b,Love & Devotion,0.7020513
+1543,song_f7fe456144c82e660125c694,My Life,12 Stones,pop,Unassigned,0.7020663
+1015,song_a259b2c2df87303110851d9c,The Silence,Gamma Ray,rock,Life & Freedom,0.7022726
+451,song_4b734331d9483dcd5e4920eb,You Make Me Wanna... Live,Usher,r&b,Unassigned,0.70233953
+435,song_49c694ea3d88426bbd1c64cd,Come Baby Come,K7,hip-hop,Rap Culture & Expression,0.7023718
+1361,song_da439f96841b6e5ebc7c3072,Push It,Salt-N-Pepa,hip-hop,Rap Culture & Expression,0.7024104
+951,song_989e7404ea044dec6ab750b4,Im In Love,Ne-Yo,hip-hop,Unassigned,0.703029
+965,song_9b346403b547c15724c4203f,Ignition Remix,R. Kelly,r&b,Rap Culture & Expression,0.7035466
+1451,song_e90a4a2e6454b5d101449006,Live For Loving You,Gloria Estefan,pop,Romantic Attraction,0.70391405
+1165,song_b90a8111069c1ef91739cc33,​god is a woman live,Ariana Grande,pop,Unassigned,0.704198
+731,song_767f53bbaa06945f444a4813,U Know Whats Up,Donell Jones,r&b,Nightlife & Social Energy,0.704294
+1229,song_c3505683232665952e262a57,Better Now,Post Malone,hip-hop,Nightlife & Social Energy,0.7043704
+957,song_9a001dc9c348a78929aad9d5,Suddenly You Love Me,The Tremeloes,rock,Romantic Attraction,0.7044653
+1540,song_f793a24058a6b456a801a31b,Hailies Song,Eminem,hip-hop,Family & Generations,0.704875
+318,song_354c9232064df3b934199dfd,Get With Me,3rd Storee,hip-hop,Unassigned,0.70528907
+739,song_772158d54a40d1c6ad9b33f1,You Touched My Life,Gwen Guthrie,pop,Unassigned,0.7057198
+519,song_556c9e722673a13dee057509,The Greatest Show,Insane Clown Posse,hip-hop,Rap Culture & Expression,0.70591784
+899,song_8eb3e0bbfb660e508f38a945,Doo Wop That Thing,Lauryn Hill,hip-hop,Desire & Attachment,0.7061744
+1169,song_b9bf8a0a925f80f02701db04,In My Dreams with You,Steve Vai,rock,Unassigned,0.70638704
+764,song_7b22598398a1d8f99f8b4a43,Summer Day,Sheryl Crow,r&b,Romantic Attraction,0.706483
+1333,song_d60362f6eef7a4d3a3e348f0,Suspicious Minds,Elvis Presley,country,Unassigned,0.7066023
+1476,song_ecdab44d04bfe1896e3fc465,More Than a Woman,Tavares,r&b,Unassigned,0.7066997
+1141,song_b57c7c8678efb1b65654e1f5,Broken Wings,C-Block,hip-hop,Rap Culture & Expression,0.7080799
+1479,song_ed4ba437dd013c9ab9544c30,Business,Eminem,hip-hop,Rap Culture & Expression,0.7080936
+169,song_1b0c2fb2d40718377c883c8c,Dont Let It Go to Your Head,Jordin Sparks,pop,Nightlife & Social Energy,0.708147
+1013,song_a180839298b70a11ee90403d,Happy People,R. Kelly,r&b,Rap Culture & Expression,0.7083703
+469,song_4cd7bbf181592f35ebfef482,Straight to the Heart,Crystal Gayle,country,Heartbreak & Longing,0.70872164
+656,song_6afa69f47a8947bf699227de,You to Me Are Everything,The Real Thing,r&b,Romantic Attraction,0.70876706
+406,song_44d917c2e7cfe868844d6d41,The Monster,Eminem,hip-hop,Unassigned,0.70892
+589,song_5eda0acf931d20d70527a6b0,Shout Live,The Isley Brothers,r&b,Nightlife & Social Energy,0.70907265
+1061,song_aa4f99cf26d7d6a2309de5d5,The Way I Are Radio Edit,Timbaland,pop,Nightlife & Social Energy,0.7093005
+693,song_702ab2b32a4654c14d48b29b,I Cant Love You Back,Easton Corbin,country,Heartbreak & Longing,0.70944333
+533,song_5699d9b489449d094706d431,No One Acoustic,Alicia Keys,r&b,Unassigned,0.70954263
+883,song_8cb2c26d6d2c757197779637,Even in Death acoustic,Evanescence,pop,Unassigned,0.70958966
+1014,song_a236d443bc8fa9f6bcdc2a2e,Always and Forever,Heatwave,r&b,Love & Devotion,0.70965195
+978,song_9d71298998414062c09bf3db,Yellow Brick Road,Eminem,hip-hop,Rap Culture & Expression,0.7104984
+723,song_750808e8400df9e585c7f81d,When a Womans Fed Up,R. Kelly,r&b,Turbulent Relationships,0.7110071
+573,song_5b8db2357b336f7b47f1a3bd,Splash Waterfalls,Ludacris,hip-hop,Romantic Attraction,0.7111238
+606,song_6201d01e205bef4266f7f7ba,Love Goes Down,Plan B,hip-hop,Romantic Attraction,0.711161
+875,song_8b4684d34508c24e1b259ee4,Jumpin Jumpin’,Destiny's Child,r&b,Rap Culture & Expression,0.711312
+668,song_6c788d1315d79d8450e14521,Trouble,Cypress Hill,hip-hop,Struggle & Ambition,0.71154803
+1092,song_ae36bc5a1917212d38bae609,Its Not Right But Its Okay,Whitney Houston,r&b,Nightlife & Social Energy,0.7116186
+511,song_54aa78b81fdbd58db9829a57,Let the Music Play,Barry White,r&b,Nightlife & Social Energy,0.71163714
+113,song_12c46c376cbb3860535fda2c,You Are My Lady,Freddie Jackson,r&b,Romantic Attraction,0.71170104
+1583,song_fe17d58bc955c4bb94a4ec7d,Stay With Me,Sam Smith,r&b,Romantic Attraction,0.71197265
+501,song_52a3eaed5b152459b3be697b,Home Alone,R. Kelly,r&b,Rap Culture & Expression,0.7121159
+1415,song_e3d3a9bd7df58f6c6f52b983,Touch Me in the Morning,Diana Ross,r&b,Unassigned,0.71246827
+1083,song_ad396fcb1c4758ba77c88d0e,Nobody Else,Take That,pop,Unassigned,0.71274
+337,song_399156271c3819c8e9164650,Where the Party At,Jagged Edge,r&b,Rap Culture & Expression,0.7127826
+426,song_4868cf34897ba4393046c49d,Good Lovin’,Blackstreet,r&b,Nightlife & Social Energy,0.713041
+1484,song_eddcf39ef042d64a83a287a3,Best of My Love,The Emotions,r&b,Romantic Attraction,0.7131831
+910,song_906f253426786fb43b690904,It Goes Like This,Thomas Rhett,country,Nightlife & Social Energy,0.7133337
+949,song_97ff32e5af82de752e93a954,Dont Lie,Black Eyed Peas,hip-hop,Unassigned,0.71370107
+180,song_1e985ef606225a007bfb94cd,Bad Weather,The Supremes,r&b,Turbulent Relationships,0.7140006
+339,song_3a4622ae3f1d567292c6bada,Crack Addict,Limp Bizkit,hip-hop,Rap Culture & Expression,0.71407163
+1337,song_d6636f365dbc1e4871884c9d,Hot Dog,Limp Bizkit,hip-hop,Rap Culture & Expression,0.7143407
+346,song_3bfaf46a0868811dacaa71ec,Ass Like That,Eminem,hip-hop,Rap Culture & Expression,0.7144604
+1437,song_e715e7875f3003b664aa0ae5,Fly Away,Black Eyed Peas,hip-hop,Unassigned,0.7146492
+892,song_8dc58c5f8cb2ca05e1a11604,Dont Let Me Down,The Chainsmokers,pop,Unassigned,0.7147675
+677,song_6de3f6d8dd2c467875e9edf4,Turn Your Love Around,George Benson,r&b,Romantic Attraction,0.7149215
+1383,song_dda25d8e7f1a2c008b141233,Right Here,SWV,r&b,Heartbreak & Longing,0.71494585
+572,song_5b583442e754312b8dda35c4,Alright,Jamiroquai,r&b,Romantic Attraction,0.71497285
+1509,song_f1d4e801b7cd6c78c907d5b2,Purple Hills,D12,hip-hop,Rap Culture & Expression,0.7151231
+463,song_4c5ea5b5ba9cf5923f062e47,Club Cant Handle Me,Flo Rida,hip-hop,Rap Culture & Expression,0.71554255
+590,song_5edf9ca7d3f20bcc85b9ac95,Bury Me Alive,Twiztid,hip-hop,Rap Culture & Expression,0.7164717
+297,song_332d42e7ba49231d1631591d,The Walk Explicit,Mayer Hawthorne,hip-hop,Nightlife & Social Energy,0.71651685
+189,song_2041d34352ca1413c236ba77,Get Ur Freak On,Missy Elliott,hip-hop,Rap Culture & Expression,0.71665573
+1469,song_eb9f3678d91c07f610d9b9c3,Karma,Alicia Keys,r&b,Nightlife & Social Energy,0.71682394
+243,song_2bb0678dfa6eb4058bb98477,Reach Out Ill Be There,The Four Tops,r&b,Unassigned,0.7168997
+1204,song_bfa1b659cca96f3008d769c2,Anniversary Waltz Part 2,Status Quo,pop,Unassigned,0.7171959
+412,song_45af15246cb54784a8a5dc48,Whoomp There It Is,Tag Team,hip-hop,Rap Culture & Expression,0.71788514
+1391,song_dece284e8a8c3c9e54b53ae0,I Can Love You Like That,All-4-One,r&b,Love & Devotion,0.7179673
+55,song_097f244dcf1a0516dcb63140,Scandalous,Mis-Teeq,r&b,Nightlife & Social Energy,0.71801126
+1580,song_fded5ef1f175231bb4ebb8d5,One Shot 2 Shot,Eminem,hip-hop,Rap Culture & Expression,0.7180729
+583,song_5dbf12d720c0c08a3f9abae2,Smack That,Akon,hip-hop,Rap Culture & Expression,0.7180816
+575,song_5ccf2d426f0a9810b11c5b37,Baby I Love You,Ramones,rock,Romantic Attraction,0.7181791
+712,song_731e202f5576dceb2ee2f87f,New Sensation,INXS,rock,Unassigned,0.71851695
+410,song_450036cfad1d0b98f6cec432,Fancy,Iggy Azalea,hip-hop,Rap Culture & Expression,0.718905
+752,song_792baa08250e8a84303dadf5,Hands Up,Black Eyed Peas,hip-hop,Rap Culture & Expression,0.71978635
+596,song_5f4bebf83b310e6be6694930,Aint Nobody,LL Cool J,hip-hop,Unassigned,0.72030884
+805,song_8018aa83692b7a7019dc4f55,Angel,Amanda Perez,hip-hop,Unassigned,0.7204709
+682,song_6eb87fc8f46c1c75b14ec5ae,Switch,Will Smith,hip-hop,Rap Culture & Expression,0.72176844
+1007,song_a0de936cbad84f089de5b875,Shake Your Body Down to the Ground,The Jacksons,r&b,Nightlife & Social Energy,0.72202766
+1486,song_ee0a3c6028e324a8fd9f49a4,Dangerous Woman,Ariana Grande,r&b,Nightlife & Social Energy,0.72230124
+728,song_75e0d498a6b543636258ce6b,Stan,Eminem,hip-hop,Desire & Attachment,0.72233784
+1396,song_dfa5375869bc2689378e6667,Sing for the Moment,Eminem,hip-hop,Rap Culture & Expression,0.7226378
+758,song_7a763317a3f678eb95c18580,The Way You Move,OutKast,hip-hop,Nightlife & Social Energy,0.72278136
+780,song_7e31a962e225a3ee1577412d,Are You That Somebody?,Aaliyah,r&b,Unassigned,0.72312295
+667,song_6c17a4b65cfd2273484fe7ca,Put It in a Love Song,Alicia Keys,r&b,Romantic Attraction,0.723211
+1194,song_bda61fbbaf227a713f0e30dd,Say My Name Radio Edit,Destiny's Child,r&b,Unassigned,0.7236572
+956,song_99e4afabab2c0bbbe2b44c01,Without Me,Eminem,hip-hop,Rap Culture & Expression,0.7238039
+1557,song_fa6128f038f0e8a374a43939,Understanding,Evanescence,pop,Loss & Emotional Connection,0.72389
+708,song_72405a201730434598dbfc19,Casanova,Levert,r&b,Romantic Attraction,0.7241654
+1116,song_b19893ce50531f7d06f44e56,For the Love of You,The Isley Brothers,r&b,Romantic Attraction,0.72436047
+483,song_4e89b06ebe8800c735a9dc30,Right Round,Flo Rida,hip-hop,Rap Culture & Expression,0.72464645
+525,song_55e87f4cf70a1f73ba83452d,Excuse Me Miss,JAY-Z,hip-hop,Rap Culture & Expression,0.72487104
+521,song_55754b66d54821bb731d974d,Sexy Love,Ne-Yo,hip-hop,Romantic Attraction,0.7254635
+99,song_0f99e3e91d6463e3059490c4,Bully,Eminem,hip-hop,Rap Culture & Expression,0.72564924
+326,song_36e22509742fea59b801987f,How Deep is Your Love,Dru Hill,hip-hop,Unassigned,0.726018
+1375,song_dc170c8e6624a9b33153f1ce,Everything Will Be Okay,Home Free,country,Unassigned,0.7272309
+1436,song_e6e5b4f174bc8d9679b09d62,For The Good Times,Elvis Presley,country,Loss & Emotional Connection,0.72745717
+378,song_4106578be450e488930eb258,Power Of Love,Joe Simon,r&b,Romantic Attraction,0.7274634
+321,song_36692e263807eae4baa411b5,All Good?,De La Soul,hip-hop,Unassigned,0.7275235
+499,song_5245d9f12a84fdf7b4a30726,Always on Time,Ja Rule,hip-hop,Desire & Attachment,0.727542
+218,song_264f1d8e57fdaa5900cde74f,U Cant Touch This,MC Hammer,hip-hop,Rap Culture & Expression,0.72754735
+891,song_8dbc0852a58b93562fbc2eb3,Hold On Were Going Home,Drake,r&b,Romantic Attraction,0.7275553
+23,song_03c86ccf499db3b1969a9d16,The Show Goes On,Lupe Fiasco,hip-hop,Unassigned,0.72766626
+1308,song_d1638fc388d159316d06119e,The Only One,Lionel Richie,r&b,Heartbreak & Longing,0.7277659
+773,song_7cadba1ef12ade8df95b8d14,The Hills,The Weeknd,r&b,Unassigned,0.72788846
+1063,song_aadc49b2941f08bd1b004c8d,This Is Real Demo,Jax Jones,pop,Heartbreak & Longing,0.72819245
+1421,song_e4f101600f3c28f2b2d54f3b,Mockingbird,Eminem,hip-hop,Family & Generations,0.72837794
+1551,song_f96e26ef60b48b18b5e4cdf0,Me And My Gang,Rascal Flatts,country,Rap Culture & Expression,0.7285883
+803,song_8000f3d575918b145730c63c,Da Ya Think Im Sexy? radio edit,N-Trance,pop,Unassigned,0.7287414
+1463,song_eac38b9cab51fe38c408fffb,Bananza Belly Dancer,Akon,hip-hop,Rap Culture & Expression,0.7292145
+312,song_34aa7acaecd3f3e6ffc84847,Kids,Robbie Williams,pop,Rap Culture & Expression,0.72928154
+553,song_594959058cafbe5d751edfc0,Shut Up,Black Eyed Peas,hip-hop,Nightlife & Social Energy,0.7295295
+1544,song_f80889226ed305a022b34c90,Move Bitch,Ludacris,hip-hop,Rap Culture & Expression,0.7299644
+38,song_07bfbdff642cf016fdcb4693,Casket,Blaze Ya Dead Homie,hip-hop,Rap Culture & Expression,0.7302013
+1183,song_bbd00aaf5c137f6ae027402d,Mr. Jinx,Quarashi,hip-hop,Unassigned,0.7303303
+818,song_82a9c44826cf7451fbbf0536,Mysterious Girl,Peter Andre,pop,Romantic Attraction,0.7305969
+828,song_83a9750c31bc8d9d872980ca,Slow Ride,Beastie Boys,hip-hop,Rap Culture & Expression,0.7313903
+356,song_3e7a81a37e3625daa6f2db5b,Tell Me,Groove Theory,r&b,Romantic Attraction,0.7314221
+1162,song_b8b59f1d497793dd2a2b7633,Lose Yourself,Eminem,hip-hop,Struggle & Ambition,0.7318502
+884,song_8cc17ee9ca72579c1125bdac,Dont Make Me Wait Too Long,Barry White,r&b,Romantic Attraction,0.7322129
+1586,song_fe7804ca94dfe6b05a93ccf3,Catastrophe,Cypress Hill,hip-hop,Rap Culture & Expression,0.73256457
+400,song_4416c060ac27cd782f818d2d,Bad Meets Evil,Eminem,hip-hop,Rap Culture & Expression,0.73279893
+177,song_1cfacfa9d7319086fe157d38,Love the Way You Lie,Eminem,hip-hop,Turbulent Relationships,0.73290586
+222,song_27108b8466f131d70e2d9207,Together Again Radio Edit,Janet Jackson,r&b,Romantic Attraction,0.73291636
+251,song_2c6631ac6f4e749de0f5523e,My Way Live,Usher,r&b,Unassigned,0.73295516
+261,song_2e22680980e86a29a275a59d,Do Me Baby Demo,Prince,r&b,Romantic Attraction,0.73357874
+1470,song_ebc9b7af93e74f99b1844068,Ill Be There,The Jackson 5,r&b,Heartbreak & Longing,0.73361015
+1243,song_c61323b38aaac2d962dad790,Between Me and You,Ja Rule,hip-hop,Unassigned,0.73419815
+121,song_13f84932c77230bf2d284806,Best Behaviour,N-Dubz,hip-hop,Unassigned,0.7346796
+88,song_0dae2fb89440b31ac6f290dc,Best Behaviour Radio Edit,N-Dubz,hip-hop,Unassigned,0.7355077
+1559,song_fb324ea37754092c2178968c,The Way To Your Heart,Soulsister,pop,Unassigned,0.7356169
+1151,song_b7026106356ccd13f0ece594,Slim Anus,Insane Clown Posse,hip-hop,Rap Culture & Expression,0.73638856
+1350,song_d88b63c241e5e9fe01cda0a5,Who Am I Whats My Name?,Snoop Dogg,hip-hop,Rap Culture & Expression,0.73646563
+1097,song_aebbd1724f02975b30cab0e7,Love,Keyshia Cole,r&b,Heartbreak & Longing,0.7368232
+906,song_902c978df3bf7b42ceb5a4ae,Photograph,Ed Sheeran,pop,Unassigned,0.73686635
+719,song_73ca3d30b60ff8b5275780ad,Cold Rock a Party,MC Lyte,hip-hop,Rap Culture & Expression,0.73689264
+105,song_10f52203e255ae6f3ce7a03d,No Diggity Radio Version,Blackstreet,r&b,Rap Culture & Expression,0.73717165
+348,song_3c5db6e9665230b7dd4a9079,Got to Have Your Love,Mantronix,r&b,Romantic Attraction,0.73755664
+1497,song_efb41ec9974389c1a6432fdf,The Anniversary Waltz Part 1,Status Quo,pop,Nightlife & Social Energy,0.73764277
+549,song_58f5e47b0c268dd97515d7d3,Change Clothes,JAY-Z,hip-hop,Rap Culture & Expression,0.7380649
+559,song_59d9051864857a4e2a08cd40,I Wanna Sex You Up,Color Me Badd,r&b,Unassigned,0.738094
+877,song_8b7d5edda1fb04c66182d85f,Lets Get It On,Marvin Gaye,r&b,Romantic Attraction,0.73872554
+1390,song_debe719116faf32de1e6de21,If You Go Away,New Kids on the Block,r&b,Heartbreak & Longing,0.7387981
+447,song_4b41b5f3dfad745847404fb0,Regulate,Warren G,hip-hop,Rap Culture & Expression,0.7389601
+1254,song_c787e48ff0907d4460b69935,Beggin,Madcon,hip-hop,Nightlife & Social Energy,0.7390257
+671,song_6ce9aa9884fec00e04d8aa37,My Humps,Black Eyed Peas,hip-hop,Rap Culture & Expression,0.73913056
+1227,song_c3293306a4a38508a3e853ee,Any Time Any Place,Janet Jackson,r&b,Unassigned,0.73943055
+1491,song_ef4d47acfcc10106fc47963c,Candy Shop,50 Cent,hip-hop,Rap Culture & Expression,0.73997295
+186,song_1f9fa38f91b8a6ec416ca026,All Falls Down Original,Kanye West,hip-hop,Rap Culture & Expression,0.7399918
+1416,song_e3dc5c20c07f08250bb62d9c,Balla Baby,Chingy,hip-hop,Rap Culture & Expression,0.7401991
+1441,song_e7724f75256e192efac61d83,Sing,Ed Sheeran,pop,Nightlife & Social Energy,0.7402599
+1185,song_bc4fe6d44304641eeaaae98d,Shoulda Let You Go,Keyshia Cole,r&b,Heartbreak & Longing,0.7402677
+1084,song_ad3994da8f97e11eb6669fdf,The Way I Are,Timbaland,hip-hop,Nightlife & Social Energy,0.7404389
+294,song_33077592297149096b166988,Cant Hold Us,Macklemore & Ryan Lewis,hip-hop,Unassigned,0.74061346
+797,song_7f82eb1d170b3a570fd6cc19,Nasty,Blaze Ya Dead Homie,hip-hop,Rap Culture & Expression,0.7418376
+265,song_2ea37548352e9d85c5184851,Cant Take My Eyes Off You,Muse,rock,Romantic Attraction,0.74187654
+571,song_5b4be933166edd29c13c0a99,Like Toy Soldiers,Eminem,hip-hop,Rap Culture & Expression,0.7422643
+950,song_9881ef17bec3c573a602e226,Give Me You,Mary J. Blige,r&b,Romantic Attraction,0.74261546
+517,song_55168a041aa06277479029cc,Never Make A Promise,Dru Hill,r&b,Unassigned,0.74294436
+840,song_86b97510adad5a69f3d17ff2,Never Forget You Extended,Mariah Carey,pop,Heartbreak & Longing,0.7433972
+1088,song_ad8787cc5664e46ac8491c33,1 2 3 4 Sumpin New,Coolio,hip-hop,Rap Culture & Expression,0.7438095
+585,song_5e482c51acf337b7aadba407,Every Little Step,Bobby Brown,r&b,Desire & Attachment,0.74519527
+69,song_0af228387a22fe85603a7311,Beautiful,Snoop Dogg,hip-hop,Nightlife & Social Energy,0.74589753
+806,song_808924bb41649a04138c2048,Bye Bye Baby,Mary Wells,r&b,Romantic Attraction,0.74600136
+112,song_12ae3c3666db4d34a5552239,Almost Doesnt Count,Brandy,r&b,Heartbreak & Longing,0.7462695
+1536,song_f6b046cea4e4718fd99895d6,Public Service Announcement,JAY-Z,hip-hop,Rap Culture & Expression,0.7471815
+367,song_4027ddfad58f9c62956f862a,Ice Ice Baby,Vanilla Ice,hip-hop,Rap Culture & Expression,0.7474736
+1064,song_aaf178d69f1ea847af0da453,Baby Boy Demo Version,Beyonc,r&b,Unassigned,0.74751246
+1121,song_b224634572c104aed8746816,Rock Bottom,Eminem,hip-hop,Struggle & Ambition,0.7477337
+977,song_9ce2933a68ec0f87ad5c226d,Crazy In Love,Eminem,hip-hop,Desire & Attachment,0.74831045
+1422,song_e50763aa29f819df65cff997,Westside,TQ,hip-hop,Unassigned,0.74854696
+1003,song_a0808a37426b08c9b9936b94,Keep It Between Us,Kelly Rowland,r&b,Heartbreak & Longing,0.7486539
+1239,song_c5289139e8455bc79ce8c3dd,I Have Nothing,Whitney Houston,r&b,Unassigned,0.7494689
+1198,song_bea5eedab67009f76d37195a,Who Am I Whats My Name ? Clean,Snoop Dogg,hip-hop,Rap Culture & Expression,0.7494981
+612,song_6362da9c1bba97edd9527074,Cleanin Out My Closet,Eminem,hip-hop,Family & Generations,0.7502061
+1262,song_c8a01b9f5ecd580fa3009e11,Right Thurr,Chingy,hip-hop,Rap Culture & Expression,0.7503945
+1024,song_a40a69e9b9304b64c25c8ba3,All I Have,Jennifer Lopez,r&b,Unassigned,0.7504381
+685,song_6ed924bbf6e9cb8552a16aa5,American Bad Ass,Kid Rock,hip-hop,Rap Culture & Expression,0.75078446
+385,song_422275821233457387b558a2,In My Bed,Dru Hill,r&b,Romantic Attraction,0.7508974
+1328,song_d5032127ab2c59250d6e9de1,Lollipop,Lil Wayne,hip-hop,Rap Culture & Expression,0.7518344
+1550,song_f9548e1b239b57a06d69eecf,Jump Then Fall,Taylor Swift,country,Romantic Attraction,0.75226754
+78,song_0ce412f868589fc2d28142d7,Hard to Say Im Sorry,Az Yet,r&b,Heartbreak & Longing,0.752339
+175,song_1c2632e0f4034ccfc29684f9,Holiday,Naughty By Nature,hip-hop,Rap Culture & Expression,0.75256
+971,song_9bc6f91e1fc3542342fc31bd,Ready to Die,The Notorious B.I.G.,hip-hop,Rap Culture & Expression,0.7527242
+475,song_4d5beef83140e2339727f071,Love Never Felt So Good Original Version,Michael Jackson,r&b,Romantic Attraction,0.7528752
+1234,song_c49a02f2871715998a327d68,Lose Control,Missy Elliott,hip-hop,Rap Culture & Expression,0.75453675
+1091,song_ae2bea4e7742eee9c30252de,Hound Dogs,Twiztid,hip-hop,Rap Culture & Expression,0.7556659
+725,song_756a8edb6669bb5c8e9e3e92,Through the Wire,Kanye West,hip-hop,Rap Culture & Expression,0.7563442
+51,song_09582c4d1f4ab29a14b7b6ac,Whoa Clean Version,Black Rob,hip-hop,Rap Culture & Expression,0.7565836
+1377,song_dcd413c207370a02489335ae,Juggalo Anthem,Blaze Ya Dead Homie,hip-hop,Rap Culture & Expression,0.7577049
+516,song_55145cdda10e1a8a684b8d53,Beautiful Girls,Sean Kingston,r&b,Turbulent Relationships,0.75781024
+199,song_228a11580ec9e177b3295a97,So Sexy,Twista,hip-hop,Unassigned,0.7578665
+1108,song_b073b2c4ff73e8801e387f2b,Danger Radio Edit,Mystikal,hip-hop,Rap Culture & Expression,0.7579101
+523,song_55cd95155d9496874d8d0e60,All Falls Down,Kanye West,hip-hop,Rap Culture & Expression,0.75792855
+1098,song_aedcaab1deff2973f9ea2390,Da Dip,Freak Nasty,hip-hop,Rap Culture & Expression,0.7582053
+890,song_8d8f0cdf8c1c77d69e41b19a,99 Problems,JAY-Z,hip-hop,Rap Culture & Expression,0.75841177
+861,song_89e00e012cabc45349ad9921,Never Enough,Eminem,hip-hop,Unassigned,0.7590944
+833,song_85aee3da67b9ce4e2d20fef0,Loosen Control,Snoop Dogg,hip-hop,Desire & Attachment,0.7594268
+1044,song_a7aff28d9a24e9a2a8cff0d1,Whats the Difference,Dr. Dre,hip-hop,Rap Culture & Expression,0.75960505
+192,song_210c2322873d92eaf92aba05,Beautiful Girls Radio Edit,Sean Kingston,hip-hop,Turbulent Relationships,0.7599024
+704,song_71f80476e378ae583765b7b4,Youre the Only Woman,Ambrosia,rock,Heartbreak & Longing,0.7600837
+1027,song_a49a430ba8d9f899118090a6,Hey Mama,Black Eyed Peas,hip-hop,Rap Culture & Expression,0.7601293
+368,song_40618126c94897f82a46f763,Im Real,Ja Rule,hip-hop,Desire & Attachment,0.76028526
+662,song_6bab23ec861004b9fcc6eab8,Space Bound,Eminem,hip-hop,Turbulent Relationships,0.76063126
+1073,song_ac0a3f0d6e2a1b9d565a43da,Crack a Bottle,Eminem,hip-hop,Rap Culture & Expression,0.76283914
+989,song_9ece8e882d04273985b4c8ed,Record Company Pimpin,Ice Cube,hip-hop,Rap Culture & Expression,0.7637845
+1336,song_d65ebd54ee7ea1fea5993763,Marshall Mathers,Eminem,hip-hop,Rap Culture & Expression,0.7638296
+237,song_2a82e94db16837715caee93c,I Want My Shit,Insane Clown Posse,hip-hop,Rap Culture & Expression,0.7656297
+577,song_5cf0cfc0503f68f56bd76f74,Gangstas Paradise,Coolio,hip-hop,Unassigned,0.76786274
+787,song_7ed4f70e41a7e6be7009a9df,Thugz Cry,Bizzy Bone,hip-hop,Rap Culture & Expression,0.7690819
+8,song_022e5765982061358c7fa10d,I Go to Work,Blaze Ya Dead Homie,hip-hop,Rap Culture & Expression,0.77039367
+413,song_45f33004fa67ec5ba33a4d29,Do for Love,2Pac,hip-hop,Turbulent Relationships,0.7706622
+595,song_5f2c354125574e83a08d8539,Gangstas Paradise Radio Edit,Coolio,hip-hop,Unassigned,0.77105224
+640,song_6873e2b7dfce6311ce97c3ea,Role Model Clean Version,Eminem,hip-hop,Rap Culture & Expression,0.7711614
+802,song_7ff3ee09f3a64529ecab9c79,My Name Is Original,Eminem,hip-hop,Rap Culture & Expression,0.77203953
+556,song_59802e560b1f842a8157e32a,End of the Road,Boyz II Men,r&b,Heartbreak & Longing,0.77245474
+647,song_696629081665a35ef57a830d,Murder Was the Case Remix,Snoop Dogg,hip-hop,Rap Culture & Expression,0.7724887
+1211,song_c058671b518e1121c32518cb,I Want it All,Warren G,hip-hop,Rap Culture & Expression,0.77304465
+166,song_1a50917194092633a1bf2a7a,Fantastic Voyage,Coolio,hip-hop,Unassigned,0.77315277
+1454,song_e94387f0dd1695b43aac7b9f,Feelin It,JAY-Z,hip-hop,Struggle & Ambition,0.7739428
+1387,song_de12b824b70cd990a381dab8,N 2 Gether Now,Limp Bizkit,hip-hop,Rap Culture & Expression,0.7741853
+959,song_9a90be66d1e5db8fb2fc85a2,Berzerk,Eminem,hip-hop,Rap Culture & Expression,0.7764371
+815,song_8232ac4ee5c17833807e03e8,Crack a Bottle Original Demo,Eminem,hip-hop,Rap Culture & Expression,0.77690923
+1099,song_af61cee041fed19e07c4b4b6,Goodbye Girl,David Gates,pop,Heartbreak & Longing,0.7771049
+916,song_9178d50ca114f1109606e4d5,Role Model Demo,Eminem,hip-hop,Rap Culture & Expression,0.7771399
+1256,song_c79497e893c4df1f7de674fd,Forgot About Dre,Dr. Dre,hip-hop,Rap Culture & Expression,0.7791691
+1046,song_a7f9b4666ad94d6705f2733b,Jamboree,Naughty By Nature,hip-hop,Rap Culture & Expression,0.7805251
+338,song_39ccde2b2196dd43d3c75fcb,Never Let Me Down,Kanye West,hip-hop,Struggle & Ambition,0.78077394
+1190,song_bd332f835305f3f78a09634c,Never Again,Ja Rule,hip-hop,Struggle & Ambition,0.78190994
+269,song_2f2ff8529a05b2373578b730,Can I Get A…,JAY-Z,hip-hop,Rap Culture & Expression,0.78209054
+1230,song_c3df1bd1623f35abf6836cf3,In da Club Radio Edit,50 Cent,hip-hop,Rap Culture & Expression,0.7829089
+1248,song_c6cd6d30d8c5430bf23d7729,Ghetto Vet,Ice Cube,hip-hop,Rap Culture & Expression,0.78312325
+552,song_592bbdb0b3a976ec18f37fcc,You and Me,LL Cool J,hip-hop,Desire & Attachment,0.78477764
+750,song_78d04c88281ff1dbeea3315f,Miss U,The Notorious B.I.G.,hip-hop,Rap Culture & Expression,0.7847861
+1324,song_d4b1a6cd1dcc882979f75889,Bad Intentions,Dr. Dre,hip-hop,Rap Culture & Expression,0.7848374
+229,song_2957faf2c4dbb2e7a6c75bee,My Name Is Original Version,Eminem,hip-hop,Rap Culture & Expression,0.78534305
+39,song_07c3fcc17daef4b363ff2089,The Next Episode Clean Radio Version,Dr. Dre,hip-hop,Rap Culture & Expression,0.7855015
+568,song_5ae213ba5ee7cc9a64dbc308,Mo Money Mo Problems,The Notorious B.I.G.,hip-hop,Rap Culture & Expression,0.7856619
+1573,song_fd0bcccd98b724a18ce4e102,Dirt Off Your Shoulder,JAY-Z,hip-hop,Rap Culture & Expression,0.7861136
+1068,song_ab36a70d0c352b567bfe4bc1,Baby Come to Me,Patti Austin,r&b,Romantic Attraction,0.78649807
+81,song_0d0d7db7cda36e29c6f4cebe,Death Around the Corner,2Pac,hip-hop,Rap Culture & Expression,0.7871459
+464,song_4c7e92575a3373b5d25b49d7,Murder Ink,Dr. Dre,hip-hop,Rap Culture & Expression,0.7871841
+1048,song_a85e889b9de9afe78c1052a2,Its All Good,DMX,hip-hop,Rap Culture & Expression,0.7876916
+1096,song_ae869af2bd4630bb257d4948,My Name Is,Eminem,hip-hop,Rap Culture & Expression,0.79027927
+918,song_91e68fbcec9e8865a99f91e8,Ruff Ryders Anthem Live,DMX,hip-hop,Rap Culture & Expression,0.7917396
+442,song_4aa3384f201c62f0f18acf90,Big Pimpin,JAY-Z,hip-hop,Rap Culture & Expression,0.7938316
+1245,song_c649bd051f6224b2c2fc950a,Patiently Waiting,50 Cent,hip-hop,Rap Culture & Expression,0.7973677
+724,song_7523c4a19edce7ea36d7085f,Slim Anus Demo,Insane Clown Posse,hip-hop,Rap Culture & Expression,0.7979838
+1187,song_bc7e35626f1af351e3f5d22e,Shake Ya Ass,Mystikal,hip-hop,Rap Culture & Expression,0.79827654
+801,song_7fb84ac771747e25e2b921de,One More Chance,The Notorious B.I.G.,hip-hop,Rap Culture & Expression,0.7986572
+684,song_6ed3594b81aabecc3a081386,In da Club,50 Cent,hip-hop,Rap Culture & Expression,0.79918814
+702,song_713915f4aabde303788d0f53,Shit On You,D12,hip-hop,Rap Culture & Expression,0.80242693
+1152,song_b70a7c58d386602b05a4ec23,Right Above It,Lil Wayne,hip-hop,Rap Culture & Expression,0.8029257
+1430,song_e687bb985fc02a6873de9670,Whoa,Black Rob,hip-hop,Rap Culture & Expression,0.8031572
+1213,song_c10b4a69704f9a8cb039f1e5,Big Poppa,The Notorious B.I.G.,hip-hop,Rap Culture & Expression,0.8039508
+1439,song_e75486dd1a13a5ad1e4f0c0a,Rap God,Eminem,hip-hop,Rap Culture & Expression,0.8050841
+1555,song_fa18ac5773992ea1f54e2dc4,Xxplosive,Dr. Dre,hip-hop,Rap Culture & Expression,0.80706584
+453,song_4b88b38e52c80ad8d82ba92b,Role Model,Eminem,hip-hop,Rap Culture & Expression,0.80829895
+534,song_56b795a57a7bdae24bce29bc,Look Into My Eyes Clean Version,Bone Thugs-N-Harmony,hip-hop,Rap Culture & Expression,0.8104143
+1301,song_cfa621af815d8f8a29875872,The Next Episode,Dr. Dre,hip-hop,Rap Culture & Expression,0.8140063
+228,song_2943760d3705901ef322aeaa,Im Supposed to Die Tonight,50 Cent,hip-hop,Rap Culture & Expression,0.8207036
+1247,song_c693a3dc400aba7dc682741d,Ruff Ryders Anthem,DMX,hip-hop,Rap Culture & Expression,0.82352096
+254,song_2cb82e087194d83223374e6f,Under the Influence,Eminem,hip-hop,Rap Culture & Expression,0.8313999
+1571,song_fcfd6d136c05f41199a3e5c9,Look Into My Eyes,Bone Thugs-N-Harmony,hip-hop,Rap Culture & Expression,0.84132606

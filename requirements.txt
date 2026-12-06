@@ -13,4 +13,7 @@ bertopic
 sentence-transformers
 umap-learn
 hdbscan
-ipykernel
+
+# Similarity analysis and interactive visualization
+plotly
+nbformat>=5
