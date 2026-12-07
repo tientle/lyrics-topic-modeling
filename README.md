@@ -7,7 +7,7 @@ The project combines shared data preparation and LDA, embedding-based BERTopic m
 | Contribution | Contributor | Implementation |
 | --- | --- | --- |
 | Data preparation, EDA, and LDA | Kanan Gurbanov | `src/person1_pipeline.py`, `notebooks/01_person1_results.ipynb` |
-| Embeddings and BERTopic | Tien | `notebooks/02_bertopic.ipynb` |
+| Embeddings and BERTopic | Tien Le | `notebooks/02_bertopic.ipynb` |
 | Song/artist similarity and visualization | Sneha Malakar | `notebooks/03_song_similarity.ipynb` |
 
 ## Open and run in VS Code
